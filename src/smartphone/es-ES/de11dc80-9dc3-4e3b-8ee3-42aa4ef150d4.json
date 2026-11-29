@@ -1,5 +1,5 @@
 {
-   "title": "Tabla de multiplicar",
+   "title": "Tabla de Multiplicar con Ábaco",
    "index": "AbacusScreen",
    "sources": [],
    "license": [
@@ -7,7 +7,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1790553114"
+      "1795958609"
    ],
    "authors": "",
    "reviewers": "",
@@ -15,13 +15,13 @@
    "type": "sm_game",
    "content": [
       {
-         "id": "7494a605-e145-4860-b105-f8d968de4659",
+         "id": "b0baa7e3-cdd2-4c9d-9fae-067286e8da10",
          "audio": "",
          "smile": "happy",
          "source_menu": [],
          "text": [
             {
-               "text": "#### Tabla de multiplicar\n\nSelecciona un número. Luego, toca Automático para ver en el ábaco cada paso de la multiplicación, o toca Siguiente Paso para avanzar manualmente. Completa los 10 pasos para finalizar.",
+               "text": "#### Tabla de Multiplicar con Ábaco\n\nSelecciona un número, luego toca Automático para ver el ábaco mostrar cada paso de la multiplicación, o toca Siguiente Paso para avanzar manualmente. Completa los 10 pasos para finalizar.",
                "source": null,
                "date_time": null,
                "isTable": false,

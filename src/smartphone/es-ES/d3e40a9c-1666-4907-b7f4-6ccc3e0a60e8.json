@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1790553114"
+      "1795958609"
    ],
    "authors": "",
    "reviewers": "",
@@ -17,7 +17,7 @@
    "type": "sm_game",
    "content": [
       {
-         "id": "8b6c2dbf-a0b1-4ac2-a429-784f956fbf89",
+         "id": "7bd66559-6319-47cc-9a34-a5a1c20a2eed",
          "audio": "",
          "smile": "happy",
          "source_menu": [
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Multiplicando sin límites\n\nConfigura el ábaco para mostrar cada producto intermedio tocando las cuentas. Primero, multiplica por el dígito de las decenas. Luego, multiplica por el dígito de las unidades y súmalo al resultado.",
+               "text": "#### Multiplicando sin Límites\n\nConfigura el ábaco para mostrar cada producto intermedio tocando las cuentas. Primero multiplica por el dígito de las decenas, luego multiplica por el dígito de las unidades y suma al resultado.",
                "source": null,
                "date_time": null,
                "isTable": false,
