@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1793394581"
+      "1795958609"
    ],
    "authors": "",
    "reviewers": "",
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "Subtract two three-digit numbers column by column, from the units. Use the down and up buttons to remove and restore squares; if the top digit is smaller, the column borrows ten.",
+               "text": "#### Practicing Subtraction\n\nSubtract two three-digit numbers column by column, from the units. Use the down and up buttons to remove and restore squares; if the top digit is smaller, the column borrows ten.",
                "source": [],
                "date_time": null,
                "isTable": false,
