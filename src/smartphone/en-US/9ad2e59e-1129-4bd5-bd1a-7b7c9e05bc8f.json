@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1790777406"
+      "1795958609"
    ],
    "authors": "",
    "reviewers": "",
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Practicing with the Yupana (Addition)\n\nIn this game you will practice addition with the Yupana Inka Tawa Pukllay method. The game uses a Yupana with 4 rows to add two numbers, so it represents values up to 4,999. You can add more rows to represent larger numbers without limits.\n\nThe first example shows the addition of 512 + 513. First, switch between the three options to understand the Yupana Inka Tawa Pukllay. Each option does the following:\n- Values: shows how the numbers are written on the Yupana;\n- Result: shows the final result of the addition operation;\n- Step by Step: performs the addition row by row.\n\nYou can also change the values in the example. After changing them, first click the Values button to display the numbers. Then see how they are represented on the Yupana.",
+               "text": "#### Practicing with the Yupana (Addition)\n\nTap the Yupana columns to place or remove markers. When the row is correct, click \"Next Step\". Use \"New Exercise\" to restart or \"Next Level\" to advance.",
                "source": null,
                "date_time": null,
                "isTable": false,

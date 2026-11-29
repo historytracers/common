@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1790777406"
+      "1795958609"
    ],
    "authors": "",
    "reviewers": "",
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Exercitando com a Yupana (Adição)\n\nPara compreender o método Yupana Inka Tawa Pukllay, você vai somar dois números em uma Yupana com 4 linhas. Essa configuração representa valores de até 4.999. Para somar números maiores, acrescente mais linhas.\n\nNo exemplo a seguir, a soma de 512 + 513 aparece primeiro. Alterne entre as três opções para compreender melhor o método. Cada opção faz o seguinte:\n- Valores: mostra como os números são escritos na Yupana;\n- Calcular: mostra o resultado final da operação de soma;\n- Passo a Passo: executa a soma linha por linha.\n\nVocê também pode modificar os valores do exemplo para reforçar o aprendizado. Depois de alterá-los, clique no botão Valores para exibir os números e veja em seguida como eles são representados na Yupana.",
+               "text": "#### Exercitando com a Yupana (Adição)\n\nToque nas colunas da Yupana para colocar ou remover marcadores. Quando a linha estiver correta, clique em \"Próximo passo\". Use \"Novo exercício\" para reiniciar ou \"Próximo nível\" para avançar.",
                "source": null,
                "date_time": null,
                "isTable": false,
