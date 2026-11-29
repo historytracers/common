@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1790553114"
+      "1795958609"
    ],
    "authors": "",
    "reviewers": "",
@@ -17,7 +17,7 @@
    "type": "sm_game",
    "content": [
       {
-         "id": "bb521ee8-7c95-4e8e-86ab-a4218c2fc506",
+         "id": "d4b3ba87-f9c5-4f9a-8f49-80c843f48942",
          "audio": "",
          "smile": "happy",
          "source_menu": [
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Sumando números grandes\n\nVamos a sumar dos números del 1 al 49 usando solo las dos primeras columnas del ábaco: la de las decenas y la de las unidades. Primero, representa el primer número. Luego, suma el segundo número. Cuando la suma de una columna pase de 9, usa el complemento para llevar 1 a la columna siguiente.",
+               "text": "#### Sumando Números Grandes\n\nVamos a sumar dos números del 1 al 49 usando solo las dos primeras columnas del ábaco: la columna de las decenas y la columna de las unidades. Primero, representa el primer número; luego, suma el segundo número. Cuando la suma de una columna supere 9, usamos el complemento para llevar 1 a la siguiente columna.",
                "source": null,
                "date_time": null,
                "isTable": false,

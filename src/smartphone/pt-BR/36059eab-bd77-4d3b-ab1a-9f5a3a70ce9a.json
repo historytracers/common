@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1793664000"
+      "1795958609"
    ],
    "authors": "",
    "reviewers": "",
@@ -159,6 +159,15 @@
             },
             {
                "text": "Temos quatro linhas de três gatos: 4 × 3 = 12 gatos no total. Você também pode vê-los como grupos de seis: cada duas linhas têm seis gatos.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "🐱🐱🐱🐱🐱🐱\n🐱🐱🐱🐱🐱🐱",
                "source": [],
                "date_time": null,
                "isTable": false,

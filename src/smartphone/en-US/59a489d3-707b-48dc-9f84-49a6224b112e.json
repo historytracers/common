@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1793471482"
+      "1795958609"
    ],
    "authors": "",
    "reviewers": "",
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "Choose two numbers, then subtract them column by column from the units. Type the adjusted digit on the top row, the borrowed 1 above the next order, and the digit that stays. The second number cannot be greater than the first.",
+               "text": "#### Practicing Subtraction with Chosen Numbers\n\nChoose two numbers, then subtract them column by column from the units. Type the adjusted digit on the top row, the borrowed 1 above the next order, and the digit that stays. The second number cannot be greater than the first.",
                "source": [],
                "date_time": null,
                "isTable": false,

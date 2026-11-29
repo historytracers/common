@@ -1,5 +1,5 @@
 {
-   "title": "Multiplication Table",
+   "title": "Multiplication Table with Abacus",
    "index": "AbacusScreen",
    "sources": [],
    "license": [
@@ -7,7 +7,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1790553114"
+      "1795958609"
    ],
    "authors": "",
    "reviewers": "",
@@ -21,7 +21,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Multiplication Table\n\nFirst, select a number. Then tap Auto to watch the abacus show each multiplication step, or tap Next Step to advance manually. Complete all 10 steps to finish.",
+               "text": "#### Multiplication Table with Abacus\n\nSelect a number, then tap Auto to watch the abacus display each multiplication step, or tap Next Step to advance manually. Complete all 10 steps to finish.",
                "source": null,
                "date_time": null,
                "isTable": false,

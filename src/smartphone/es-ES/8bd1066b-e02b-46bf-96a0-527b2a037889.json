@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1793394581"
+      "1795958609"
    ],
    "authors": "",
    "reviewers": "",
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "Resta dos números de tres cifras columna por columna, desde las unidades. Usa los botones hacia abajo y hacia arriba para quitar y devolver cuadrados; si la cifra superior es menor, la columna pide diez.",
+               "text": "#### Practicando Resta\n\nResta dos números de tres cifras columna por columna, desde las unidades. Usa los botones hacia abajo y hacia arriba para quitar y devolver cuadrados; si la cifra superior es menor, la columna pide diez.",
                "source": [],
                "date_time": null,
                "isTable": false,

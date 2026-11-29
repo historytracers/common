@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1793453205"
+      "1795958609"
    ],
    "authors": "",
    "reviewers": "",
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "Subtraia dois números de três algarismos coluna por coluna, a partir das unidades. Digite o algarismo ajustado na linha de cima, o 1 emprestado acima da próxima ordem e o algarismo que fica na coluna. Valores errados mostram uma dica.",
+               "text": "#### Praticando Subtração com Valores Digitados\n\nSubtraia dois números de três algarismos coluna por coluna, a partir das unidades. Digite o algarismo ajustado na linha de cima, o 1 emprestado acima da próxima ordem e o algarismo que fica na coluna. Valores errados mostram uma dica.",
                "source": [],
                "date_time": null,
                "isTable": false,
