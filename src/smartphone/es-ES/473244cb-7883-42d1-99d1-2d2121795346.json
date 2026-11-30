@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1790553114"
+      "1796060124"
    ],
    "authors": "",
    "reviewers": "",
@@ -17,7 +17,7 @@
    "type": "sm_game",
    "content": [
       {
-         "id": "61f668ce-8ef1-455e-8f44-549952e8ecf3",
+         "id": "71d7066d-94c6-4ad5-a14c-12cb75e49772",
          "audio": "",
          "smile": "happy",
          "source_menu": [
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Practicando la resta\n\nPrimero, coloca en el ábaco el número inicial. Luego, resta cada dígito del sustraendo tocando las cuentas. Completa todos los pasos para finalizar.",
+               "text": "#### Practicando la Resta\n\nColoca el ábaco para mostrar el número inicial y resta cada dígito del sustraendo tocando las cuentas. Completa todos los pasos para finalizar la resta.",
                "source": null,
                "date_time": null,
                "isTable": false,
