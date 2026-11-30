@@ -1,0 +1,326 @@
+{
+   "title": "Returning with Abacus",
+   "index": "AbacusScreen",
+   "sources": [
+      "954d7638-3994-4c9b-a075-b2f9b343a098"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1796056317"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "1f0a2b3c-4d5e-4f60-8a7b-9c1d2e3f4a51",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "2ae0993a-4338-42f6-982e-14ebd64209d3",
+               "text": "History Tracers Team",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2ae0993a-4338-42f6-982e-14ebd64209d3",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "954d7638-3994-4c9b-a075-b2f9b343a098",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=954d7638-3994-4c9b-a075-b2f9b343a098",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Introduction\n\nWe have already studied subtraction as a return along a road. We have also learned that, whatever abacus we use, it shows a number by the way we move its beads.\n\nIn this class, we are going to move the beads back and see how those movements are connected to subtraction.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "2a1b3c4d-5e6f-4a70-8b8c-0d1e2f3a4b52",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "2a1b3c4d-5e6f-4a70-8b8c-0d1e2f3a4b52",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "954d7638-3994-4c9b-a075-b2f9b343a098",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=954d7638-3994-4c9b-a075-b2f9b343a098",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Visualizing\n\nLet us use a simple abacus and see what moving back means.\n\nFirst, set any number on the abacus below. Then move the beads back, one by one, until the abacus shows zero.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "3b2c4d5e-6f70-4b81-9c9d-1e2f3a4b5c53",
+         "prev": "1f0a2b3c-4d5e-4f60-8a7b-9c1d2e3f4a51",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "3b2c4d5e-6f70-4b81-9c9d-1e2f3a4b5c53",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### Let Us Think!\n\nIf I set 5 on the abacus, and when I return it, it goes back to 0, does that mean that returning the beads to their original position means subtracting?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "4c3d5e6f-7081-4c92-8d0e-2f3a4b5c6d54",
+         "prev": "2a1b3c4d-5e6f-4a70-8b8c-0d1e2f3a4b52",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "4c3d5e6f-7081-4c92-8d0e-2f3a4b5c6d54",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "1adedc53-a246-49d1-aa42-cee0fd3aa553",
+               "text": "History Tracers Team",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=1adedc53-a246-49d1-aa42-cee0fd3aa553",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "954d7638-3994-4c9b-a075-b2f9b343a098",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=954d7638-3994-4c9b-a075-b2f9b343a098",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Borrowing\n\nWhen we subtract and a digit is smaller than the one we want to remove, we need to borrow: we rearrange the numbers to do the math.\n\nBefore doing it on the abacus, let us do it step by step with 25 − 7:\n\n```\n25 − 7 = 18\n(15 + 10) − 7 = 18\n15 + (10 − 7) = 18\n15 + 3 = 18\n18 = 18\n```",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "5d4e6f70-8192-4da3-9e1f-3a4b5c6d7e55",
+         "prev": "3b2c4d5e-6f70-4b81-9c9d-1e2f3a4b5c53",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "5d4e6f70-8192-4da3-9e1f-3a4b5c6d7e55",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "1adedc53-a246-49d1-aa42-cee0fd3aa553",
+               "text": "History Tracers Team",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=1adedc53-a246-49d1-aa42-cee0fd3aa553",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "2ae0993a-4338-42f6-982e-14ebd64209d3",
+               "text": "History Tracers Team",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2ae0993a-4338-42f6-982e-14ebd64209d3",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "954d7638-3994-4c9b-a075-b2f9b343a098",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=954d7638-3994-4c9b-a075-b2f9b343a098",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### On the Abacus\n\nWhen we use the abacus, we follow the same steps:\n\n- Set 25.\n- Move one bead down in the tens column: this gives us 15.\n- Set 8 in the units column (5 + 3, the complement of 7).\n- We reach 18.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "6e5f7081-92a3-4eb4-8f20-4b5c6d7e8f56",
+         "prev": "4c3d5e6f-7081-4c92-8d0e-2f3a4b5c6d54",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "6e5f7081-92a3-4eb4-8f20-4b5c6d7e8f56",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "954d7638-3994-4c9b-a075-b2f9b343a098",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=954d7638-3994-4c9b-a075-b2f9b343a098",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Visualizing\n\nClick Play to watch the subtraction 25 − 7 on the abacus, step by step.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "7f608192-a3b4-4fc5-9031-5c6d7e8f9a57",
+         "prev": "5d4e6f70-8192-4da3-9e1f-3a4b5c6d7e55",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "7f608192-a3b4-4fc5-9031-5c6d7e8f9a57",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "1adedc53-a246-49d1-aa42-cee0fd3aa553",
+               "text": "History Tracers Team",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=1adedc53-a246-49d1-aa42-cee0fd3aa553",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "954d7638-3994-4c9b-a075-b2f9b343a098",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=954d7638-3994-4c9b-a075-b2f9b343a098",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusion\n\nIn this class we learned that subtracting with the abacus means moving the beads back to their original position.\n\nWe also learned that when a place has a small value, we can rearrange the number and use the complement to reach the expected result.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "6e5f7081-92a3-4eb4-8f20-4b5c6d7e8f56",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}

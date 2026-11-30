@@ -1,0 +1,326 @@
+{
+   "title": "Retornando com Ábaco",
+   "index": "AbacusScreen",
+   "sources": [
+      "954d7638-3994-4c9b-a075-b2f9b343a098"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1796056317"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "1f0a2b3c-4d5e-4f60-8a7b-9c1d2e3f4a51",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "2ae0993a-4338-42f6-982e-14ebd64209d3",
+               "text": "History Tracers Team",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2ae0993a-4338-42f6-982e-14ebd64209d3",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "954d7638-3994-4c9b-a075-b2f9b343a098",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=954d7638-3994-4c9b-a075-b2f9b343a098",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Introdução\n\nJá estudamos a subtração como um retorno por uma estrada. Também aprendemos que, seja qual for o ábaco que usamos, ele mostra um número pela forma como movemos as contas.\n\nNesta aula, vamos mover as contas para trás e ver como esses movimentos estão ligados à subtração.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "2a1b3c4d-5e6f-4a70-8b8c-0d1e2f3a4b52",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "2a1b3c4d-5e6f-4a70-8b8c-0d1e2f3a4b52",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "954d7638-3994-4c9b-a075-b2f9b343a098",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=954d7638-3994-4c9b-a075-b2f9b343a098",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Visualizando\n\nVamos usar um ábaco simples e ver o que significa mover para trás.\n\nPrimeiro, coloque qualquer número no ábaco abaixo. Depois mova as contas para trás, uma a uma, até o ábaco mostrar zero.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "3b2c4d5e-6f70-4b81-9c9d-1e2f3a4b5c53",
+         "prev": "1f0a2b3c-4d5e-4f60-8a7b-9c1d2e3f4a51",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "3b2c4d5e-6f70-4b81-9c9d-1e2f3a4b5c53",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### Vamos Pensar!\n\nSe eu colocar 5 no ábaco e, quando o retorno, ele voltar a 0, isso significa que devolver as contas à posição original quer dizer subtrair?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "4c3d5e6f-7081-4c92-8d0e-2f3a4b5c6d54",
+         "prev": "2a1b3c4d-5e6f-4a70-8b8c-0d1e2f3a4b52",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "4c3d5e6f-7081-4c92-8d0e-2f3a4b5c6d54",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "1adedc53-a246-49d1-aa42-cee0fd3aa553",
+               "text": "History Tracers Team",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=1adedc53-a246-49d1-aa42-cee0fd3aa553",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "954d7638-3994-4c9b-a075-b2f9b343a098",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=954d7638-3994-4c9b-a075-b2f9b343a098",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Emprestando\n\nQuando subtraímos e um algarismo é menor que o que queremos tirar, precisamos emprestar: reorganizamos os números para fazer a conta.\n\nAntes de fazer no ábaco, vamos fazer passo a passo com 25 − 7:\n\n```\n25 − 7 = 18\n(15 + 10) − 7 = 18\n15 + (10 − 7) = 18\n15 + 3 = 18\n18 = 18\n```",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "5d4e6f70-8192-4da3-9e1f-3a4b5c6d7e55",
+         "prev": "3b2c4d5e-6f70-4b81-9c9d-1e2f3a4b5c53",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "5d4e6f70-8192-4da3-9e1f-3a4b5c6d7e55",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "1adedc53-a246-49d1-aa42-cee0fd3aa553",
+               "text": "History Tracers Team",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=1adedc53-a246-49d1-aa42-cee0fd3aa553",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "2ae0993a-4338-42f6-982e-14ebd64209d3",
+               "text": "History Tracers Team",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2ae0993a-4338-42f6-982e-14ebd64209d3",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "954d7638-3994-4c9b-a075-b2f9b343a098",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=954d7638-3994-4c9b-a075-b2f9b343a098",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### No Ábaco\n\nQuando usamos o ábaco, seguimos os mesmos passos:\n\n- Coloque 25.\n- Mova uma conta para baixo na coluna das dezenas: assim temos 15.\n- Coloque 8 na coluna das unidades (5 + 3, o complemento de 7).\n- Chegamos a 18.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "6e5f7081-92a3-4eb4-8f20-4b5c6d7e8f56",
+         "prev": "4c3d5e6f-7081-4c92-8d0e-2f3a4b5c6d54",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "6e5f7081-92a3-4eb4-8f20-4b5c6d7e8f56",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "954d7638-3994-4c9b-a075-b2f9b343a098",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=954d7638-3994-4c9b-a075-b2f9b343a098",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Visualizando\n\nToque em Reproduzir para ver, passo a passo, a subtração 25 − 7 no ábaco.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "7f608192-a3b4-4fc5-9031-5c6d7e8f9a57",
+         "prev": "5d4e6f70-8192-4da3-9e1f-3a4b5c6d7e55",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "7f608192-a3b4-4fc5-9031-5c6d7e8f9a57",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "1adedc53-a246-49d1-aa42-cee0fd3aa553",
+               "text": "History Tracers Team",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=1adedc53-a246-49d1-aa42-cee0fd3aa553",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "954d7638-3994-4c9b-a075-b2f9b343a098",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=954d7638-3994-4c9b-a075-b2f9b343a098",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusão\n\nNesta aula aprendemos que subtrair com o ábaco significa mover as contas de volta à posição original.\n\nTambém aprendemos que, quando uma ordem tem um valor pequeno, podemos reorganizar o número e usar o complemento para chegar ao resultado esperado.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "6e5f7081-92a3-4eb4-8f20-4b5c6d7e8f56",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
