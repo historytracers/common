@@ -1,0 +1,42 @@
+{
+   "title": "About Us",
+   "index": "",
+   "sources": [],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1796083200"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "26c1add1-8fd7-4657-8a9b-87db399f90f4",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### About Us\n\nHistory Tracers is an open-source project created to help people understand what they learn, rather than simply memorize information. We believe learning should be an active journey of discovery, curiosity, and understanding.\n\nJoin our community on social media! There, you can follow our latest publications and updates, share your interests, suggest subjects you'd like to see in History Tracers apps, and discuss ideas for new features and improvements. We want to hear from you!\n\nHistory Tracers is a project that grows with its community. Your questions, suggestions, and conversations help us understand what people really need and shape the future of our apps. Come be part of it!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
