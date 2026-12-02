@@ -21,7 +21,16 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Is It Free?\n\nYes! This project is completely free, and we also share its source code so you can explore, learn, and discover how to build something similar yourself.\n\nHowever, free to use doesn't mean free to maintain. Keeping the project running, improving its features, creating new content, and making it better for everyone requires time, effort, and resources. Your contributions, whether through ideas, feedback, or financial support, help us grow faster and ensure that this project remains free and accessible to everyone:\n\nIf you find this project valuable and would like to help us make it even better, you can support us through one of our donation channels below. Every contribution makes a difference, no matter how small. If you are unable to contribute financially, that's absolutely fine! Your participation and support already mean a lot to us. You can also follow us in the section below and stay connected with our journey:",
+               "text": "#### Is It Free?\n\nYes! This project is completely free, and we also share its source code so you can explore, learn, and discover how to build something similar yourself.\n\nHowever, free to use doesn't mean free to maintain. Keeping the project running, improving its features, creating new content, and making it better for everyone requires time, effort, and resources. Your contributions, whether through ideas, feedback, or financial support, help us grow faster and ensure that this project remains free and accessible to everyone.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "If you find this project valuable and would like to help us make it even better, you can support us through one of our donation channels below. Every contribution makes a difference, no matter how small. If you are unable to contribute financially, that's absolutely fine! Your participation and support already mean a lot to us. You can also follow us in the section below and stay connected with our journey:",
                "source": [],
                "date_time": null,
                "isTable": false,
