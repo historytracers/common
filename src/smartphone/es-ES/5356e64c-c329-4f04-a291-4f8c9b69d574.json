@@ -21,7 +21,16 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### ¿Es gratuito?\n\n¡Sí! Este proyecto es completamente gratuito y, además, compartimos su código fuente para que puedas explorarlo, aprender y descubrir cómo crear algo similar por tu cuenta.\n\nSin embargo, que sea gratuito no significa que no tenga costos de mantenimiento. Mantener el proyecto en funcionamiento, mejorar sus funcionalidades, crear nuevos contenidos y hacerlo cada vez mejor para todos requiere tiempo, esfuerzo y recursos. Tus contribuciones, ya sea mediante ideas, comentarios o apoyo económico, nos ayudan a crecer más rápido y a garantizar que este proyecto siga siendo gratuito y accesible para todos:\n\nSi consideras que este proyecto es valioso y te gustaría ayudarnos a mejorarlo, puedes apoyarnos a través de alguno de nuestros canales de donación. Cada aporte hace la diferencia, por pequeño que sea. Si no puedes colaborar económicamente, ¡no te preocupes! Tu participación y apoyo ya significan mucho para nosotros. También puedes seguirnos en la sección de abajo y acompañarnos en este camino:",
+               "text": "#### ¿Es gratuito?\n\n¡Sí! Este proyecto es completamente gratuito y, además, compartimos su código fuente para que puedas explorarlo, aprender y descubrir cómo crear algo similar por tu cuenta.\n\nSin embargo, que sea gratuito no significa que no tenga costos de mantenimiento. Mantener el proyecto en funcionamiento, mejorar sus funcionalidades, crear nuevos contenidos y hacerlo cada vez mejor para todos requiere tiempo, esfuerzo y recursos. Tus contribuciones, ya sea mediante ideas, comentarios o apoyo económico, nos ayudan a crecer más rápido y a garantizar que este proyecto siga siendo gratuito y accesible para todos.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Si consideras que este proyecto es valioso y te gustaría ayudarnos a mejorarlo, puedes apoyarnos a través de alguno de nuestros canales de donación. Cada aporte hace la diferencia, por pequeño que sea. Si no puedes colaborar económicamente, ¡no te preocupes! Tu participación y apoyo ya significan mucho para nosotros. También puedes seguirnos en la sección de abajo y acompañarnos en este camino:",
                "source": [],
                "date_time": null,
                "isTable": false,
