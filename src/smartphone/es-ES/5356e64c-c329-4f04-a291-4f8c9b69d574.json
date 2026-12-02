@@ -1,0 +1,42 @@
+{
+   "title": "¿Es gratuito?",
+   "index": "",
+   "sources": [],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1796083200"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "a539b1c4-2b34-4e34-aa8c-0c1b86aefc7b",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### ¿Es gratuito?\n\nEste proyecto no solo es gratuito, sino que también compartimos el código contigo, permitiéndote aprender a crearlo también.\n\nPero el hecho de que sea gratuito no significa que no tenga costos para nosotros. Tenemos gastos para mantenerlo, y puede crecer más rápido cuando contribuyes con ideas y, si es posible, con apoyo financiero.\n\nPara apoyarnos, usa uno de nuestros canales de donación:\n\nSi no puedes, no te sientas mal, ve a la sección de abajo y síguenos:",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}

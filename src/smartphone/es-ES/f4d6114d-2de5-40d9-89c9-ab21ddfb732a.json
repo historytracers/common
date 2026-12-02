@@ -1,0 +1,42 @@
+{
+   "title": "Sobre nosotros",
+   "index": "",
+   "sources": [],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1796083200"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "26c1add1-8fd7-4657-8a9b-87db399f90f4",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### Sobre nosotros\n\nHistory Tracers es un proyecto de código abierto creado para ayudar a las personas a comprender el contenido, en lugar de solo ejercitar la memorización.\n\nÚnete a nuestra red social y comparte con nosotros qué tema te gustaría tener en todas las aplicaciones de History Tracers.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}

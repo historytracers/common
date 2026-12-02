@@ -1,0 +1,42 @@
+{
+   "title": "Is It Free?",
+   "index": "",
+   "sources": [],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1796083200"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "a539b1c4-2b34-4e34-aa8c-0c1b86aefc7b",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### Is It Free?\n\nThis project is not only free, but we also share the code with you, allowing you to learn how to create it as well.\n\nBut the fact that it is free does not mean it has no costs for us. We have expenses to maintain it, and it can grow faster when you contribute with ideas and, if possible, with financial support.\n\nTo support us, you can use one of our donation channels:\n\nIf you cannot, you do not need to feel bad, go to section below and follow us:",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
