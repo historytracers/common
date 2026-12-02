@@ -1,0 +1,42 @@
+{
+   "title": "É gratuito?",
+   "index": "",
+   "sources": [],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1796083200"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "a539b1c4-2b34-4e34-aa8c-0c1b86aefc7b",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### É gratuito?\n\nSim! Este projeto é completamente gratuito e, além disso, compartilhamos seu código-fonte para que você também possa explorá-lo, aprender e descobrir como criar algo semelhante por conta própria.\n\nNo entanto, ser gratuito não significa que não existam custos de manutenção. Manter o projeto funcionando, aprimorar seus recursos, criar novos conteúdos e torná-lo cada vez melhor para todos exige tempo, esforço e recursos. Suas contribuições, seja por meio de ideias, sugestões ou apoio financeiro, nos ajudam a crescer mais rapidamente e a garantir que este projeto continue sendo gratuito e acessível a todos:\n\nSe você considera este projeto valioso e gostaria de nos ajudar a torná-lo ainda melhor, pode nos apoiar por meio de um dos nossos canais de doação. Toda contribuição faz a diferença, por menor que seja. Se não puder contribuir financeiramente, não se preocupe! Sua participação e seu apoio já significam muito para nós. Você também pode nos acompanhar na seção abaixo e fazer parte dessa jornada:",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
