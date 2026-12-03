@@ -50,18 +50,18 @@ Execute o binário a partir da raiz do repositório:
 
 ### Opções
 
-| Opção | Descrição |
-| --- | --- |
-| `-minify` | Reescreve e minifica todos os arquivos JSON dos smartphones no diretório de conteúdo. |
-| `-audio` | Gera os arquivos de entrada para a síntese de voz de cada tela no diretório de áudio. |
-| `-validate` | Verifica os arquivos JSON dos smartphones sem produzir saída; termina com status diferente de zero quando um arquivo é inválido. |
-| `-verbose` | Imprime mensagens de informação durante o processamento. |
-| `-compilation` | Mostra os diretórios usados por esta compilação. |
-| `-src` | Diretório que contém os arquivos de origem (padrão: `.`). |
-| `-www` | Diretório para o conteúdo gerado (padrão: `build/www/`). |
-| `-audiodir` | Diretório para os arquivos de texto de áudio gerados (padrão: `audio/`). |
-| `-logfile` | Redireciona toda a saída para o arquivo informado. |
-| `-db` | Caminho para o banco de dados SQLite de fontes acadêmicas (opcional). |
+| Opção          | Descrição                                                                                                                        |
+|----------------|----------------------------------------------------------------------------------------------------------------------------------|
+| `-minify`      | Reescreve e minifica todos os arquivos JSON dos smartphones no diretório de conteúdo.                                            |
+| `-audio`       | Gera os arquivos de entrada para a síntese de voz de cada tela no diretório de áudio.                                            |
+| `-validate`    | Verifica os arquivos JSON dos smartphones sem produzir saída; termina com status diferente de zero quando um arquivo é inválido. |
+| `-verbose`     | Imprime mensagens de informação durante o processamento.                                                                         |
+| `-compilation` | Mostra os diretórios usados por esta compilação.                                                                                 |
+| `-src`         | Diretório que contém os arquivos de origem (padrão: `.`).                                                                        |
+| `-www`         | Diretório para o conteúdo gerado (padrão: `build/www/`).                                                                         |
+| `-audiodir`    | Diretório para os arquivos de texto de áudio gerados (padrão: `audio/`).                                                         |
+| `-logfile`     | Redireciona toda a saída para o arquivo informado.                                                                               |
+| `-db`          | Caminho para o banco de dados SQLite de fontes acadêmicas (opcional).                                                            |
 
 Quando o banco de dados de fontes opcional (`lang/sources/history_tracers.db`
 por padrão) está presente, os dados de citação referenciados pelos arquivos dos
