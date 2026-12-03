@@ -4,12 +4,12 @@ Este diretório contém o código-fonte do pacote `common`.
 
 ## Conteúdo
 
-| Diretório    | Linguagem         | Descrição |
-|--------------|-------------------|-----------|
-| `android/`   | Java (Android)    | Biblioteca Android com modelos de dados, utilitários de carimbo de data/hora e auxiliares de criação para aplicativos History Tracers |
-| `go/`        | Go                | Tipos, utilitários e configuração compartilhados usados em projetos do History Tracers |
-| `smartphone/` | JSON              | Conteúdo das lições para smartphones, um diretório por idioma |
-| `publisher/`  | Go                | Publicador local que reescreve e minifica os arquivos JSON dos smartphones |
+| Diretório     | Linguagem      | Descrição                                                                                                                             |
+|---------------|----------------|---------------------------------------------------------------------------------------------------------------------------------------|
+| `android/`    | Java (Android) | Biblioteca Android com modelos de dados, utilitários de carimbo de data/hora e auxiliares de criação para aplicativos History Tracers |
+| `go/`         | Go             | Tipos, utilitários e configuração compartilhados usados em projetos do History Tracers                                                |
+| `smartphone/` | JSON           | Conteúdo das lições para smartphones, um diretório por idioma                                                                         |
+| `publisher/`  | Go             | Publicador local que reescreve e minifica os arquivos JSON dos smartphones                                                            |
 
 ### android/
 

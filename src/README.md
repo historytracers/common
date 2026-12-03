@@ -4,12 +4,12 @@ This directory contains the source code for the `common` package.
 
 ## Contents
 
-| Directory     | Language        | Description |
-|---------------|-----------------|-------------|
-| `android/`    | Java (Android)  | Android library with data models, timestamp utilities, and creator helpers for History Tracers apps |
-| `go/`         | Go              | Shared types, utilities, and configuration used across History Tracers projects |
-| `smartphone/` | JSON            | Smartphone lesson content, one directory per language |
-| `publisher/`  | Go              | Local publisher that rewrites and minifies the smartphone JSON files |
+| Directory     | Language       | Description                                                                                         |
+|---------------|----------------|-----------------------------------------------------------------------------------------------------|
+| `android/`    | Java (Android) | Android library with data models, timestamp utilities, and creator helpers for History Tracers apps |
+| `go/`         | Go             | Shared types, utilities, and configuration used across History Tracers projects                     |
+| `smartphone/` | JSON           | Smartphone lesson content, one directory per language                                               |
+| `publisher/`  | Go             | Local publisher that rewrites and minifies the smartphone JSON files                                |
 
 ### android/
 

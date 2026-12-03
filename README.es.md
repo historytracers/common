@@ -68,7 +68,7 @@ documentación completa.
 
 ## Contribuir
 
-Vea [CONTRIBUTING.md](./CONTRIBUTING.md) si está presente; de lo contrario, consulte la guía de contribución en el repositorio principal.
+Vea `CONTRIBUTING.md` si está presente; de lo contrario, consulte la guía de contribución en el repositorio principal.
 
 Todas las contribuciones deben seguir el [Código de Conducta](./CODE_OF_CONDUCT.md).
 
