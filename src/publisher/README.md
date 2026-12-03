@@ -48,18 +48,18 @@ Run the binary from the repository root:
 
 ### Options
 
-| Flag | Description |
-| --- | --- |
-| `-minify` | Rewrite and minify all smartphone JSON files into the content directory. |
-| `-audio` | Generate text-to-speech input files for every smartphone screen into the audio directory. |
-| `-validate` | Validate smartphone JSON files without producing output; exits non-zero when a file is invalid. |
-| `-verbose` | Print information messages during processing. |
-| `-compilation` | Show the directories used by this build. |
-| `-src` | Directory containing the source files (default: `.`). |
-| `-www` | Directory for the generated content (default: `build/www/`). |
-| `-audiodir` | Directory for the generated audio text files (default: `audio/`). |
-| `-logfile` | Redirect all output to the given file. |
-| `-db` | Path to the academic sources SQLite database (optional). |
+| Flag           | Description                                                                                     |
+|----------------|-------------------------------------------------------------------------------------------------|
+| `-minify`      | Rewrite and minify all smartphone JSON files into the content directory.                        |
+| `-audio`       | Generate text-to-speech input files for every smartphone screen into the audio directory.       |
+| `-validate`    | Validate smartphone JSON files without producing output; exits non-zero when a file is invalid. |
+| `-verbose`     | Print information messages during processing.                                                   |
+| `-compilation` | Show the directories used by this build.                                                        |
+| `-src`         | Directory containing the source files (default: `.`).                                           |
+| `-www`         | Directory for the generated content (default: `build/www/`).                                    |
+| `-audiodir`    | Directory for the generated audio text files (default: `audio/`).                               |
+| `-logfile`     | Redirect all output to the given file.                                                          |
+| `-db`          | Path to the academic sources SQLite database (optional).                                        |
 
 When the optional sources database (`lang/sources/history_tracers.db` by
 default) is present, citation data referenced by the smartphone files is

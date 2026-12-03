@@ -67,7 +67,7 @@ documentation.
 
 ## Contributing
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md) if present, otherwise refer to the contributing guide in the main repository.
+See `CONTRIBUTING.md` if present, otherwise refer to the contributing guide in the main repository.
 
 All contributions are expected to follow the [Code of Conduct](./CODE_OF_CONDUCT.md).
 
