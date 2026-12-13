@@ -1,0 +1,278 @@
+{
+   "title": "¿Qué método?",
+   "index": "physics",
+   "sources": [
+      "a86f373e-c908-4796-8a96-427ba5d4c889"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1797100000"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "3f1c2251-d2fa-4dd7-9f80-b5e2442bdee1",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¿Por qué sucede?\n\nTodos los días, nos hacemos preguntas sobre lo que sucede a nuestro alrededor. ¿Por qué llueve? ¿Por qué una flor tiene colores? Nuestra respuesta a un \"¿por qué?\" se llama **explicación**.\n\nAlgunas explicaciones suenan bonitas, pero, cuando las ponemos a prueba, descubrimos que están equivocadas. Otras explicaciones superan todas las pruebas, una y otra vez.\n\nEntonces, ¿cómo podemos saber si una explicación es realmente buena? En esta clase, lo vamos a descubrir.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "a10ca1ce-fa86-4a6d-94a5-1828975d9b5e",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "a10ca1ce-fa86-4a6d-94a5-1828975d9b5e",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¿Es verdad porque está escrito?\n\nImagina que alguien escribe en un cuaderno: \"La Luna está hecha de queso\".",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 240 170\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:220px\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"170\" rx=\"16\" fill=\"#1B2A4A\"/><circle cx=\"28\" cy=\"26\" r=\"2\" fill=\"#FFFFFF\"/><circle cx=\"210\" cy=\"34\" r=\"2.5\" fill=\"#FFFFFF\"/><circle cx=\"200\" cy=\"140\" r=\"2\" fill=\"#FFFFFF\"/><circle cx=\"40\" cy=\"132\" r=\"1.5\" fill=\"#FFFFFF\"/><circle cx=\"58\" cy=\"70\" r=\"1.5\" fill=\"#FFFFFF\"/><circle cx=\"186\" cy=\"88\" r=\"1.5\" fill=\"#FFFFFF\"/><circle cx=\"120\" cy=\"85\" r=\"70\" fill=\"#F4F1DE\" fill-opacity=\"0.15\"/><circle cx=\"120\" cy=\"85\" r=\"60\" fill=\"#F4F1DE\" stroke=\"#D9D3B5\" stroke-width=\"3\"/><circle cx=\"96\" cy=\"64\" r=\"12\" fill=\"#DCD5B2\"/><circle cx=\"146\" cy=\"100\" r=\"16\" fill=\"#DCD5B2\"/><circle cx=\"108\" cy=\"118\" r=\"8\" fill=\"#DCD5B2\"/><circle cx=\"150\" cy=\"58\" r=\"7\" fill=\"#DCD5B2\"/><circle cx=\"84\" cy=\"98\" r=\"5\" fill=\"#DCD5B2\"/><circle cx=\"126\" cy=\"80\" r=\"4\" fill=\"#DCD5B2\"/></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Dibujo de la Luna llena en el cielo nocturno.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "La frase está escrita, pero escribirla no la hace verdadera. ¡Cualquier persona puede escribir cualquier cosa!\n\nPara entender la naturaleza, escribir no basta. Necesitamos una forma de comprobar si una idea es verdadera. Una forma de comprobar, con pasos claros, se llama **método**.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "bbca1a16-5f08-4920-b2b4-b7ead2e61efe",
+         "prev": "3f1c2251-d2fa-4dd7-9f80-b5e2442bdee1",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "bbca1a16-5f08-4920-b2b4-b7ead2e61efe",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¡Pensemos!\n\nUn libro muy antiguo dice que las piedras pesadas flotan en el aire cuando nadie las está mirando.\n\nAntes de responder, piensa: ¿alguien lo comprobó? ¿Podemos comprobarlo nosotros mismos?\n\n¿Leer esto en un libro es suficiente para estar seguros de que es verdad?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "4706c067-f6a4-4a0e-a2b6-1f9ed8a29221",
+         "prev": "a10ca1ce-fa86-4a6d-94a5-1828975d9b5e",
+         "jumpTo": "",
+         "answer": "no",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "4706c067-f6a4-4a0e-a2b6-1f9ed8a29221",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Un método es como una receta\n\nUn método es un conjunto de pasos claros que cualquier persona puede seguir y comprobar. Una receta de pastel es un buen ejemplo.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 240 170\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:220px\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"170\" rx=\"16\" fill=\"#FFF4E6\"/><ellipse cx=\"120\" cy=\"148\" rx=\"92\" ry=\"10\" fill=\"#D6D6D6\"/><rect x=\"48\" y=\"96\" width=\"144\" height=\"50\" rx=\"8\" fill=\"#C98B4F\"/><rect x=\"48\" y=\"114\" width=\"144\" height=\"8\" fill=\"#F6D7E0\"/><circle cx=\"70\" cy=\"134\" r=\"3\" fill=\"#E85D75\"/><circle cx=\"100\" cy=\"104\" r=\"3\" fill=\"#5DADE2\"/><circle cx=\"132\" cy=\"136\" r=\"3\" fill=\"#F4D03F\"/><circle cx=\"168\" cy=\"106\" r=\"3\" fill=\"#58D68D\"/><rect x=\"60\" y=\"62\" width=\"120\" height=\"38\" rx=\"8\" fill=\"#D9A066\"/><path d=\"M58,72 Q58,58 72,58 L168,58 Q182,58 182,72 L182,76 Q176,86 170,76 Q164,88 156,76 Q150,86 142,76 Q136,90 128,76 Q122,86 114,76 Q108,88 100,76 Q94,86 86,76 Q80,88 72,76 Q66,86 58,76Z\" fill=\"#F8C8D8\"/><rect x=\"115\" y=\"32\" width=\"10\" height=\"26\" rx=\"2\" fill=\"#6FA8DC\"/><path d=\"M120,14 Q129,25 120,31 Q111,25 120,14Z\" fill=\"#F6B026\"/></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Dibujo de un pastel con una vela.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "La receta nos dice qué ingredientes usar, cuánto de cada uno y qué hacer en cada paso: mezclar, verter en el molde y hornear durante cierto tiempo.\n\nLa receta no nos pide que le creamos. Nos muestra exactamente qué hacer.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "6f0bdc5a-4a5a-4a07-8377-eeba426b0753",
+         "prev": "bbca1a16-5f08-4920-b2b4-b7ead2e61efe",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "6f0bdc5a-4a5a-4a07-8377-eeba426b0753",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Cualquiera puede comprobarlo\n\nToma una receta y pruébala tú mismo. Si sigues todos los pasos y el pastel sale como la receta prometía, la receta es correcta.\n\nSi el pastel no sale bien, hay que revisar algo: tal vez un paso está equivocado o falta un ingrediente.\n\nCuando muchas personas diferentes siguen la misma receta y todas hacen el mismo pastel, podemos confiar en ella. Nadie necesita creer en la palabra de quien cocinó: ¡todos pueden ver y probar el resultado!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "8894df9f-d2d7-480f-9460-7c306230c498",
+         "prev": "4706c067-f6a4-4a0e-a2b6-1f9ed8a29221",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "8894df9f-d2d7-480f-9460-7c306230c498",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusión\n\nEn esta clase aprendimos que escribir algo no basta para describir la naturaleza. ¡Cualquier persona puede escribir cualquier cosa!\n\nPara saber si una explicación es buena, necesitamos un método: pasos claros que cualquier persona puede seguir para poner a prueba la idea, como una receta de pastel.\n\nCuando muchas personas siguen los mismos pasos y encuentran el mismo resultado, podemos confiar en la explicación. Así es como la ciencia estudia la naturaleza.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "6f0bdc5a-4a5a-4a07-8377-eeba426b0753",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}

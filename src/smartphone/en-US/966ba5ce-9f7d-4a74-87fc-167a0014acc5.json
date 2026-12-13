@@ -1,0 +1,500 @@
+{
+   "title": "Nothing Is Forever",
+   "index": "physics",
+   "sources": [
+      "2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1797200000"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "77b784bb-f082-4484-b4d5-55bfb859877e",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "3b95809f-e017-4f2c-9c30-bc3db69ce7c5",
+               "text": "Plato, pp. 15",
+               "page": "https://archive.org/details/dialoguescontain00platuoft/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "81e9393b-d5b6-4b04-91bd-417e943d3e97",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Nothing Is Forever\n\nDo you remember the class I Know that I Know Nothing? Socrates said that he did not know, and he did not think he knew.\n\nWe can imagine what we know as a circle, as in Figure 1. Each time we learn something, the circle grows. But a bigger circle also has a bigger edge, and on the other side of the edge is everything we do not know yet!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 300 130\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"40\" cy=\"65\" r=\"18\" fill=\"#FFF3C4\" stroke=\"#2E4A62\" stroke-width=\"3\"/><polygon points=\"66,59 78,65 66,71\" fill=\"#F29B3B\"/><circle cx=\"122\" cy=\"65\" r=\"32\" fill=\"#FFF3C4\" stroke=\"#2E4A62\" stroke-width=\"3\"/><polygon points=\"162,59 174,65 162,71\" fill=\"#F29B3B\"/><circle cx=\"235\" cy=\"65\" r=\"52\" fill=\"#FFF3C4\" stroke=\"#2E4A62\" stroke-width=\"3\"/><g fill=\"#4A90C8\"><circle cx=\"40\" cy=\"65\" r=\"4\"/><circle cx=\"114\" cy=\"60\" r=\"4\"/><circle cx=\"130\" cy=\"72\" r=\"4\"/><circle cx=\"222\" cy=\"50\" r=\"4\"/><circle cx=\"248\" cy=\"52\" r=\"4\"/><circle cx=\"228\" cy=\"78\" r=\"4\"/><circle cx=\"252\" cy=\"80\" r=\"4\"/><circle cx=\"238\" cy=\"64\" r=\"4\"/></g></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Three circles, from small to big, with more and more dots inside.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Figure 1: The more we learn, the more we see there is still to learn*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "In this class, we will see that what we know can also change over time.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "9fbd7eb7-4511-4240-995c-9d03e60de51d",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "9fbd7eb7-4511-4240-995c-9d03e60de51d",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "81e9393b-d5b6-4b04-91bd-417e943d3e97",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Remember the Circle and the Square\n\nIn the class Practicing Method, we used the three steps of the method with the figures in Figure 2.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 300 130\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"80\" cy=\"65\" r=\"50\" fill=\"#4A90C8\" stroke=\"#2E4A62\" stroke-width=\"4\"/><rect x=\"170\" y=\"15\" width=\"100\" height=\"100\" fill=\"#E8604C\" stroke=\"#2E4A62\" stroke-width=\"4\"/></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "A blue circle and a red square side by side.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Figure 2: A circle and a square*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "We found that the square has 4 corners and the circle has none. So we concluded: **a circle and a square do not have exactly the same shape.**\n\nThat conclusion is right. But now we are going to look at these two figures in a new way.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "1b9565c4-a161-41ab-b685-6f889b12a038",
+         "prev": "77b784bb-f082-4484-b4d5-55bfb859877e",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "1b9565c4-a161-41ab-b685-6f889b12a038",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "5495e930-b686-42f2-b56c-30531524a3cd",
+               "text": "Weisstein, Eric W.",
+               "page": "https://mathworld.wolfram.com/Homeomorphism.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "5",
+                  "day": "30"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "81e9393b-d5b6-4b04-91bd-417e943d3e97",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### A New Way of Looking\n\nImagine that your square is made of modeling clay. Without tearing the clay and without gluing pieces together, press its corners gently, a little at a time. What happens?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 300 130\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"37\" width=\"56\" height=\"56\" rx=\"0\" fill=\"#4A90C8\" stroke=\"#2E4A62\" stroke-width=\"3\"/><rect x=\"84\" y=\"37\" width=\"56\" height=\"56\" rx=\"9\" fill=\"#4A90C8\" stroke=\"#2E4A62\" stroke-width=\"3\"/><rect x=\"160\" y=\"37\" width=\"56\" height=\"56\" rx=\"18\" fill=\"#4A90C8\" stroke=\"#2E4A62\" stroke-width=\"3\"/><rect x=\"236\" y=\"37\" width=\"56\" height=\"56\" rx=\"28\" fill=\"#4A90C8\" stroke=\"#2E4A62\" stroke-width=\"3\"/><polygon points=\"68,59 78,65 68,71\" fill=\"#F29B3B\"/><polygon points=\"144,59 154,65 144,71\" fill=\"#F29B3B\"/><polygon points=\"220,59 230,65 220,71\" fill=\"#F29B3B\"/></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Four shapes in a row: a square, then squares with rounder and rounder corners, and finally a circle.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Figure 3: A square becoming a circle, little by little*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "The corners get rounder and rounder, until the square becomes a circle! Mathematicians call this a **continuous transformation**: a change made little by little, without tearing and without gluing.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "e7a746e7-430e-4439-ae26-f5fc3e886791",
+         "prev": "9fbd7eb7-4511-4240-995c-9d03e60de51d",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "e7a746e7-430e-4439-ae26-f5fc3e886791",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "5495e930-b686-42f2-b56c-30531524a3cd",
+               "text": "Weisstein, Eric W.",
+               "page": "https://mathworld.wolfram.com/Homeomorphism.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "5",
+                  "day": "30"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "81e9393b-d5b6-4b04-91bd-417e943d3e97",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Transform It Yourself!\n\nNow it is your turn! Slowly move the dot on the bar from Square to Circle. Watch the corners become round, little by little.\n\nThen move the dot back: the circle becomes a square again!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "41ba1e19-a851-46e3-82c1-2a5c0e4b7753",
+         "prev": "1b9565c4-a161-41ab-b685-6f889b12a038",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "41ba1e19-a851-46e3-82c1-2a5c0e4b7753",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "5495e930-b686-42f2-b56c-30531524a3cd",
+               "text": "Weisstein, Eric W.",
+               "page": "https://mathworld.wolfram.com/Homeomorphism.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "5",
+                  "day": "30"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "81e9393b-d5b6-4b04-91bd-417e943d3e97",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Homeomorphism\n\nWhen one figure can become another like this, little by little, without tearing or gluing, mathematicians say that the two figures are **homeomorphic**. The change itself is called a **homeomorphism**.\n\nIt is a big word from the Greek language: *homoios* means \"similar\" and *morphe* means \"shape\".",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 300 132\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"40\" width=\"50\" height=\"50\" fill=\"#E8604C\" stroke=\"#2E4A62\" stroke-width=\"3\"/><g stroke=\"#2E4A62\" stroke-width=\"3\" stroke-linecap=\"round\"><line x1=\"70\" y1=\"58\" x2=\"92\" y2=\"58\"/><line x1=\"70\" y1=\"72\" x2=\"92\" y2=\"72\"/></g><polygon points=\"92,52 100,58 92,64\" fill=\"#2E4A62\"/><polygon points=\"70,66 62,72 70,78\" fill=\"#2E4A62\"/><circle cx=\"128\" cy=\"65\" r=\"25\" fill=\"#4A90C8\" stroke=\"#2E4A62\" stroke-width=\"3\"/><path d=\"M58,116 L68,126 L86,106\" fill=\"none\" stroke=\"#2E7D32\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"165\" y1=\"10\" x2=\"165\" y2=\"125\" stroke=\"#B0BEC5\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><circle cx=\"200\" cy=\"65\" r=\"22\" fill=\"none\" stroke=\"#2E4A62\" stroke-width=\"4\"/><g stroke=\"#2E4A62\" stroke-width=\"3\" stroke-linecap=\"round\"><line x1=\"230\" y1=\"58\" x2=\"248\" y2=\"58\"/><line x1=\"230\" y1=\"72\" x2=\"248\" y2=\"72\"/><line x1=\"244\" y1=\"50\" x2=\"234\" y2=\"80\"/></g><circle cx=\"275\" cy=\"47\" r=\"17\" fill=\"none\" stroke=\"#2E4A62\" stroke-width=\"4\"/><circle cx=\"275\" cy=\"81\" r=\"17\" fill=\"none\" stroke=\"#2E4A62\" stroke-width=\"4\"/><path d=\"M228,106 L246,124 M246,106 L228,124\" stroke=\"#E8604C\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "On the left, a square and a circle with arrows going both ways and a green check. On the right, a circle, a different-from sign and the number 8 made of two circles, with a red cross.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Figure 4: The square can become a circle, but a circle cannot become an 8*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "But not every figure can become another one. To turn a circle into the number 8, we would need to glue two points of the line together. So a circle and an 8 are not homeomorphic.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "ec70ddaf-ccfb-4fcc-9353-c90718bb8b3b",
+         "prev": "e7a746e7-430e-4439-ae26-f5fc3e886791",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "ec70ddaf-ccfb-4fcc-9353-c90718bb8b3b",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "81e9393b-d5b6-4b04-91bd-417e943d3e97",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Let Us Think!\n\nIn the class Practicing Method, we concluded that a circle and a square do not have exactly the same shape.\n\nNow we learned that, with a homeomorphism, a square can become a circle.\n\nDoes this new knowledge mean that our first conclusion was useless?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "ab1ece06-6faa-43e7-bf51-d5a9a27a938a",
+         "prev": "41ba1e19-a851-46e3-82c1-2a5c0e4b7753",
+         "jumpTo": "",
+         "answer": "no",
+         "score": 2
+      },
+      {
+         "id": "ab1ece06-6faa-43e7-bf51-d5a9a27a938a",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "5495e930-b686-42f2-b56c-30531524a3cd",
+               "text": "Weisstein, Eric W.",
+               "page": "https://mathworld.wolfram.com/Homeomorphism.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "5",
+                  "day": "30"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "81e9393b-d5b6-4b04-91bd-417e943d3e97",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Both Are Right!\n\nOur first conclusion was not useless. It is still true: a square has corners and a circle does not.\n\nWhat changed was the **question** we asked:\n\n**Are they exactly the same shape?** No.\n\n**Can one become the other, little by little, without tearing or gluing?** Yes.\n\nThe new knowledge did not erase the old one. It added a new way of looking, and our circle of knowledge grew, just like in Figure 1.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "4de3d966-abc9-4c6a-9144-e4997e58b37c",
+         "prev": "ec70ddaf-ccfb-4fcc-9353-c90718bb8b3b",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "4de3d966-abc9-4c6a-9144-e4997e58b37c",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "3b95809f-e017-4f2c-9c30-bc3db69ce7c5",
+               "text": "Plato, pp. 15",
+               "page": "https://archive.org/details/dialoguescontain00platuoft/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "5495e930-b686-42f2-b56c-30531524a3cd",
+               "text": "Weisstein, Eric W.",
+               "page": "https://mathworld.wolfram.com/Homeomorphism.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "5",
+                  "day": "30"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "81e9393b-d5b6-4b04-91bd-417e943d3e97",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusion\n\nIn this class, we saw that what we know can change over time. A long time ago, people saw a circle and a square as completely different. Later, mathematicians found that a square can become a circle, little by little.\n\nKnowing that knowledge can change does not make our conclusions weaker. Our conclusions are strong because they agree with the facts we know today. And because we accept that they can change, the door stays open to learn even more.\n\nThis is how the scientific method allows correction: we keep a conclusion while the facts agree with it, and we improve it when we discover something new.\n\nJust like Socrates, let us keep learning!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "ab1ece06-6faa-43e7-bf51-d5a9a27a938a",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      }
+   ]
+}

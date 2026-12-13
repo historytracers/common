@@ -1,0 +1,532 @@
+{
+   "title": "La visión de Ibn al-Haytham",
+   "index": "physics",
+   "sources": [
+      "a86f373e-c908-4796-8a96-427ba5d4c889"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1797200000"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "72ed3cf3-f76a-4f58-9e65-e481da156d48",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "4d2fb282-dab9-4d6e-8bf2-d679338020c7",
+               "text": "Lorch, R. (2026)",
+               "page": "https://www.britannica.com/biography/Ibn-al-Haytham",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "8",
+                  "day": "3"
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "de651eda-c584-444f-9ec0-67f1a43aa4a6",
+               "text": "The Optics Of Ibn Al Haytham, Books I III, On Direct Vision. Translated With Introduction And Commentary, In 2 Volumes ( PDFDrive )",
+               "page": "https://archive.org/details/the-optics-of-ibn-al-haytham-books-i-iii-on-direct-vision.-translated-with-intro/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "1",
+                  "day": "26"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¿Quién fue Ibn al-Haytham?\n\nIbn al-Haytham fue un científico que vivió desde alrededor de <htdate0> hasta alrededor de <htdate1>. Nació en la ciudad de Basora, en el país que hoy llamamos Irak, y después vivió en El Cairo, en Egipto.\n\nEstudió matemáticas, las estrellas y, sobre todo, la luz: cómo se mueve y cómo vemos las cosas. En Europa, la gente lo llamaba Alhacén.\n\nEn esta clase, vamos a conocer su idea sobre cómo vemos, y cómo tú mismo puedes ponerla a prueba.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "965",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "1040",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "84a4dd27-4895-45ba-b692-9572eced23ba",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "84a4dd27-4895-45ba-b692-9572eced23ba",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "4d2fb282-dab9-4d6e-8bf2-d679338020c7",
+               "text": "Lorch, R. (2026)",
+               "page": "https://www.britannica.com/biography/Ibn-al-Haytham",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "8",
+                  "day": "3"
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "de651eda-c584-444f-9ec0-67f1a43aa4a6",
+               "text": "The Optics Of Ibn Al Haytham, Books I III, On Direct Vision. Translated With Introduction And Commentary, In 2 Volumes ( PDFDrive )",
+               "page": "https://archive.org/details/the-optics-of-ibn-al-haytham-books-i-iii-on-direct-vision.-translated-with-intro/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "1",
+                  "day": "26"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¿Cómo vemos?\n\nHace mucho tiempo, muchas personas creían que nuestros ojos lanzan rayos, como una linterna. Los rayos tocarían las cosas, y entonces las veríamos. Esta idea antigua está en el lado izquierdo de la Figura 1.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 260 150\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:300px\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"125\" height=\"150\" rx=\"14\" fill=\"#FDECEA\"/><rect x=\"135\" y=\"0\" width=\"125\" height=\"150\" rx=\"14\" fill=\"#E8F5E9\"/><path d=\"M12,75 Q30,58 48,75 Q30,92 12,75Z\" fill=\"#FFFFFF\" stroke=\"#2E4A62\" stroke-width=\"2.5\"/><circle cx=\"30\" cy=\"75\" r=\"7\" fill=\"#3F8FBF\"/><circle cx=\"30\" cy=\"75\" r=\"3.5\" fill=\"#1B2A38\"/><g stroke=\"#F6B026\" stroke-width=\"3\" stroke-dasharray=\"5,4\" stroke-linecap=\"round\"><line x1=\"50\" y1=\"72\" x2=\"88\" y2=\"62\"/><line x1=\"51\" y1=\"75\" x2=\"86\" y2=\"75\"/><line x1=\"50\" y1=\"78\" x2=\"88\" y2=\"88\"/></g><polygon points=\"88,62 81,61 84,67\" fill=\"#F6B026\"/><polygon points=\"86,75 80,71 80,79\" fill=\"#F6B026\"/><polygon points=\"88,88 84,82 81,88\" fill=\"#F6B026\"/><circle cx=\"104\" cy=\"75\" r=\"12\" fill=\"#E85D75\"/><path d=\"M104,63 Q108,55 114,56 Q110,62 104,63Z\" fill=\"#4CAF50\"/><circle cx=\"162\" cy=\"30\" r=\"13\" fill=\"#F6B026\"/><g stroke=\"#F6B026\" stroke-width=\"2.5\" stroke-linecap=\"round\"><line x1=\"162\" y1=\"9\" x2=\"162\" y2=\"4\"/><line x1=\"141\" y1=\"30\" x2=\"136\" y2=\"30\"/><line x1=\"147\" y1=\"15\" x2=\"143\" y2=\"11\"/><line x1=\"177\" y1=\"15\" x2=\"181\" y2=\"11\"/><line x1=\"147\" y1=\"45\" x2=\"143\" y2=\"49\"/></g><line x1=\"173\" y1=\"39\" x2=\"209\" y2=\"66\" stroke=\"#F6B026\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"214,70 204,68 209,61\" fill=\"#F6B026\"/><circle cx=\"226\" cy=\"80\" r=\"12\" fill=\"#E85D75\"/><path d=\"M226,68 Q230,60 236,61 Q232,67 226,68Z\" fill=\"#4CAF50\"/><line x1=\"216\" y1=\"90\" x2=\"190\" y2=\"109\" stroke=\"#F6B026\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"185,113 189,104 194,110\" fill=\"#F6B026\"/><path d=\"M147,117 Q165,100 183,117 Q165,134 147,117Z\" fill=\"#FFFFFF\" stroke=\"#2E4A62\" stroke-width=\"2.5\"/><circle cx=\"168\" cy=\"117\" r=\"7\" fill=\"#3F8FBF\"/><circle cx=\"168\" cy=\"117\" r=\"3.5\" fill=\"#1B2A38\"/></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "A la izquierda, unos rayos salen de un ojo hacia una manzana. A la derecha, la luz del Sol llega a una manzana y se refleja hacia un ojo.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Figura 1: Modelos diferentes*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Ibn al-Haytham tuvo una idea diferente, mostrada en el lado derecho de la Figura 1: nuestros ojos no lanzan nada. La luz del Sol o de una lámpara choca con las cosas y rebota, como una pelota que rebota en una pared. Cuando esa luz llega a nuestros ojos, vemos.\n\nEste rebote de la luz se llama **reflexión**.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "35dbfd4d-d067-4739-8e5d-0630fe253a8c",
+         "prev": "72ed3cf3-f76a-4f58-9e65-e481da156d48",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "35dbfd4d-d067-4739-8e5d-0630fe253a8c",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "4d2fb282-dab9-4d6e-8bf2-d679338020c7",
+               "text": "Lorch, R. (2026)",
+               "page": "https://www.britannica.com/biography/Ibn-al-Haytham",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "8",
+                  "day": "3"
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "de651eda-c584-444f-9ec0-67f1a43aa4a6",
+               "text": "The Optics Of Ibn Al Haytham, Books I III, On Direct Vision. Translated With Introduction And Commentary, In 2 Volumes ( PDFDrive )",
+               "page": "https://archive.org/details/the-optics-of-ibn-al-haytham-books-i-iii-on-direct-vision.-translated-with-intro/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "1",
+                  "day": "26"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Escribió cada paso\n\nIbn al-Haytham no pedía que la gente simplemente le creyera. En su libro sobre la luz, llamado *Óptica*, escribió cada experimento, paso a paso, para que cualquier persona pudiera hacerlo otra vez y ver si tenía razón.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<img src=\"https://www.historytracers.org/images/Archive/The_Optics_of_Ibn_al-Haytham_22.jpg\">",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "*Páginas del libro Óptica, de Ibn al-Haytham, que describen experimentos con cuartos oscuros. Imagen extraída de Archive.*",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Páginas del libro Óptica, de Ibn al-Haytham, que describen experimentos con cuartos oscuros. Imagen extraída de Archive.*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Es como una receta de cocina: si personas diferentes siguen los mismos pasos y obtienen el mismo resultado, podemos confiar en ella.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "7d595b29-3adc-4f32-a72c-a9e598f62873",
+         "prev": "84a4dd27-4895-45ba-b692-9572eced23ba",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "7d595b29-3adc-4f32-a72c-a9e598f62873",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "4d2fb282-dab9-4d6e-8bf2-d679338020c7",
+               "text": "Lorch, R. (2026)",
+               "page": "https://www.britannica.com/biography/Ibn-al-Haytham",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "8",
+                  "day": "3"
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "de651eda-c584-444f-9ec0-67f1a43aa4a6",
+               "text": "The Optics Of Ibn Al Haytham, Books I III, On Direct Vision. Translated With Introduction And Commentary, In 2 Volumes ( PDFDrive )",
+               "page": "https://archive.org/details/the-optics-of-ibn-al-haytham-books-i-iii-on-direct-vision.-translated-with-intro/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "1",
+                  "day": "26"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### El cuarto oscuro\n\nUno de sus experimentos usaba un cuarto muy oscuro con un agujerito en la pared. Cuando la luz del Sol entraba por el agujero, hacía una mancha brillante en la pared de enfrente.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 260 160\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:300px\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"160\" rx=\"14\" fill=\"#CFE8FF\"/><circle cx=\"22\" cy=\"38\" r=\"14\" fill=\"#F6B026\"/><g stroke=\"#F6B026\" stroke-width=\"2.5\" stroke-linecap=\"round\"><line x1=\"22\" y1=\"17\" x2=\"22\" y2=\"12\"/><line x1=\"7\" y1=\"23\" x2=\"4\" y2=\"20\"/><line x1=\"37\" y1=\"23\" x2=\"40\" y2=\"20\"/><line x1=\"22\" y1=\"59\" x2=\"22\" y2=\"64\"/></g><rect x=\"70\" y=\"18\" width=\"182\" height=\"134\" fill=\"#1B2A38\"/><polygon points=\"36,42 70,51 70,59 36,48\" fill=\"#F6E27A\"/><polygon points=\"70,51 70,59 246,113 246,101\" fill=\"#F6E27A\" fill-opacity=\"0.85\"/><ellipse cx=\"246\" cy=\"107\" rx=\"5\" ry=\"10\" fill=\"#FFF3B0\"/><line x1=\"70\" y1=\"55\" x2=\"246\" y2=\"107\" stroke=\"#E85D75\" stroke-width=\"1.5\"/><circle cx=\"70\" cy=\"55\" r=\"2.5\" fill=\"#E85D75\"/><circle cx=\"246\" cy=\"107\" r=\"2.5\" fill=\"#E85D75\"/><g stroke=\"#5A6B7B\" stroke-width=\"4\" stroke-linecap=\"square\"><line x1=\"70\" y1=\"18\" x2=\"70\" y2=\"49\"/><line x1=\"70\" y1=\"61\" x2=\"70\" y2=\"152\"/><line x1=\"70\" y1=\"18\" x2=\"252\" y2=\"18\"/><line x1=\"252\" y1=\"18\" x2=\"252\" y2=\"152\"/><line x1=\"70\" y1=\"152\" x2=\"252\" y2=\"152\"/></g></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "La luz del Sol entra en un cuarto oscuro por un pequeño agujero e ilumina un punto en la pared de enfrente, siguiendo un hilo tenso.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "Quería saber si la luz viaja en línea recta. Entonces hizo agujeros en fila y estiró un hilo entre ellos, tenso como una cuerda de guitarra. La luz siguió el hilo exactamente: ¡la luz viaja en línea recta!\n\nY hay más: dentro del cuarto oscuro, solo vemos los lugares a los que llega la luz. ¡Todo lo demás se queda oscuro, aunque tengamos los ojos bien abiertos!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "55ff9406-1e68-412d-a6b8-d3bd58038679",
+         "prev": "35dbfd4d-d067-4739-8e5d-0630fe253a8c",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "55ff9406-1e68-412d-a6b8-d3bd58038679",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "4d2fb282-dab9-4d6e-8bf2-d679338020c7",
+               "text": "Lorch, R. (2026)",
+               "page": "https://www.britannica.com/biography/Ibn-al-Haytham",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "8",
+                  "day": "3"
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "de651eda-c584-444f-9ec0-67f1a43aa4a6",
+               "text": "The Optics Of Ibn Al Haytham, Books I III, On Direct Vision. Translated With Introduction And Commentary, In 2 Volumes ( PDFDrive )",
+               "page": "https://archive.org/details/the-optics-of-ibn-al-haytham-books-i-iii-on-direct-vision.-translated-with-intro/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "1",
+                  "day": "26"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¡Pensemos!\n\nRecuerda las dos ideas:\n\n**Idea antigua:** nuestros ojos lanzan rayos, como una linterna.\n\n**Idea de Ibn al-Haytham:** vemos porque la luz choca con las cosas, rebota y entra en nuestros ojos.\n\nPiensa en el cuarto oscuro: donde no hay luz, no vemos nada, aunque tengamos los ojos abiertos.\n\n¿Tenía razón Ibn al-Haytham?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "f37298a9-f934-499c-b1f6-1d7fc6001b64",
+         "prev": "7d595b29-3adc-4f32-a72c-a9e598f62873",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "f37298a9-f934-499c-b1f6-1d7fc6001b64",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "4d2fb282-dab9-4d6e-8bf2-d679338020c7",
+               "text": "Lorch, R. (2026)",
+               "page": "https://www.britannica.com/biography/Ibn-al-Haytham",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "8",
+                  "day": "3"
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "de651eda-c584-444f-9ec0-67f1a43aa4a6",
+               "text": "The Optics Of Ibn Al Haytham, Books I III, On Direct Vision. Translated With Introduction And Commentary, In 2 Volumes ( PDFDrive )",
+               "page": "https://archive.org/details/the-optics-of-ibn-al-haytham-books-i-iii-on-direct-vision.-translated-with-intro/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "1",
+                  "day": "26"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¡Podemos medirlo!\n\n¡Tú mismo puedes comprobar su idea! Entra en una habitación, cierra la puerta, las ventanas y las cortinas, y apaga la luz. Mira a tu alrededor: no puedes ver nada, aunque tengas los ojos bien abiertos. Si nuestros ojos lanzaran rayos como una linterna, todavía veríamos la habitación.\n\nAhora enciende la luz. La luz de la lámpara choca con la cama, las paredes y todo lo que hay en la habitación, y rebota hacia tus ojos. ¡Ahora lo ves todo!\n\nTus ojos no cambiaron: solo cambió la luz. Esto muestra que vemos gracias a la luz que rebota en las cosas y entra en nuestros ojos, tal como decía Ibn al-Haytham.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "42a63e89-0eb7-4332-a48c-be78baaf7448",
+         "prev": "55ff9406-1e68-412d-a6b8-d3bd58038679",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "42a63e89-0eb7-4332-a48c-be78baaf7448",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "4d2fb282-dab9-4d6e-8bf2-d679338020c7",
+               "text": "Lorch, R. (2026)",
+               "page": "https://www.britannica.com/biography/Ibn-al-Haytham",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "8",
+                  "day": "3"
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "de651eda-c584-444f-9ec0-67f1a43aa4a6",
+               "text": "The Optics Of Ibn Al Haytham, Books I III, On Direct Vision. Translated With Introduction And Commentary, In 2 Volumes ( PDFDrive )",
+               "page": "https://archive.org/details/the-optics-of-ibn-al-haytham-books-i-iii-on-direct-vision.-translated-with-intro/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "1",
+                  "day": "26"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusión\n\nIbn al-Haytham decía que vemos porque la luz rebota en las cosas y entra en nuestros ojos. No pedía que nadie le creyera: escribió experimentos que cualquier persona podía repetir.\n\nUnos mil años después, puedes repetir su prueba en tu propia habitación: con la luz apagada no ves nada, y con la luz encendida lo ves todo. ¡Su idea sigue superando la prueba!\n\n¡Una buena idea en la ciencia es una que podemos probar y medir!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "f37298a9-f934-499c-b1f6-1d7fc6001b64",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
