@@ -60,7 +60,7 @@
          ],
          "text": [
             {
-               "text": "#### ¿Quién fue Ibn al-Haytham?\n\nIbn al-Haytham fue un científico que vivió desde aproximadamente <htdate0> hasta aproximadamente <htdate1>. Nació en Basora, una ciudad del actual Irak, y más tarde vivió en El Cairo, en Egipto.\n\nEstudió matemáticas, las estrellas y, sobre todo, la luz. En Europa, se le conoció como Alhacén.\n\nEn esta clase, veremos cómo propuso una idea sobre la luz que cualquier persona puede comprobar y medir.",
+               "text": "#### ¿Quién fue Ibn al-Haytham?\n\nIbn al-Haytham fue un científico que vivió desde alrededor de <htdate0> hasta alrededor de <htdate1>. Nació en la ciudad de Basora, en el país que hoy llamamos Irak, y después vivió en El Cairo, en Egipto.\n\nEstudió matemáticas, las estrellas y, sobre todo, la luz: cómo se mueve y cómo vemos las cosas. En Europa, la gente lo llamaba Alhacén.\n\nEn esta clase, vamos a conocer su idea sobre cómo vemos, y cómo tú mismo puedes ponerla a prueba.",
                "source": [],
                "date_time": [
                   {
@@ -134,7 +134,7 @@
          ],
          "text": [
             {
-               "text": "#### ¿Cómo vemos?\n\nHace mucho tiempo, muchos pensadores creían que nuestros ojos lanzan rayos, como una linterna, y que esos rayos tocan los objetos para que podamos verlos. Es lo que muestra la imagen de la izquierda de la Figura 1.\n\nIbn al-Haytham propuso algo diferente: nuestros ojos no lanzan nada. Reciben la luz que reflejan los objetos. Es lo que muestra la imagen de la derecha de la Figura 1.",
+               "text": "#### ¿Cómo vemos?\n\nHace mucho tiempo, muchas personas creían que nuestros ojos lanzan rayos, como una linterna. Los rayos tocarían las cosas, y entonces las veríamos. Esta idea antigua está en el lado izquierdo de la Figura 1.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -161,7 +161,7 @@
                "PostMention": ""
             },
             {
-               "text": "En la imagen de la izquierda de la Figura 1, los rayos salen del ojo y van hacia la manzana: esta es la idea antigua. En la imagen de la derecha de la Figura 1, la luz del Sol llega a la manzana y se refleja hacia el ojo: esta es la idea de Ibn al-Haytham.",
+               "text": "Ibn al-Haytham tuvo una idea diferente, mostrada en el lado derecho de la Figura 1: nuestros ojos no lanzan nada. La luz del Sol o de una lámpara choca con las cosas y rebota, como una pelota que rebota en una pared. Cuando esa luz llega a nuestros ojos, vemos.\n\nEste rebote de la luz se llama **reflexión**.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -222,7 +222,7 @@
          ],
          "text": [
             {
-               "text": "#### Escribió cada paso\n\nIbn al-Haytham no pidió a la gente que simplemente le creyera. En su libro sobre óptica, describió sus experimentos paso a paso, para que cualquier persona pudiera repetirlos y comprobar los resultados.",
+               "text": "#### Escribió cada paso\n\nIbn al-Haytham no pedía que la gente simplemente le creyera. En su libro sobre la luz, llamado *Óptica*, escribió cada experimento, paso a paso, para que cualquier persona pudiera hacerlo otra vez y ver si tenía razón.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -249,7 +249,7 @@
                "PostMention": ""
             },
             {
-               "text": "Es como una receta: cuando distintas personas siguen los mismos pasos y obtienen el mismo resultado, podemos confiar en ella.",
+               "text": "Es como una receta de cocina: si personas diferentes siguen los mismos pasos y obtienen el mismo resultado, podemos confiar en ella.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -310,7 +310,7 @@
          ],
          "text": [
             {
-               "text": "#### El cuarto oscuro\n\nUno de sus experimentos usaba un cuarto oscuro con un pequeño agujero en la pared. Cuando la luz del Sol entraba por el agujero, iluminaba un punto en la pared de enfrente.",
+               "text": "#### El cuarto oscuro\n\nUno de sus experimentos usaba un cuarto muy oscuro con un agujerito en la pared. Cuando la luz del Sol entraba por el agujero, hacía una mancha brillante en la pared de enfrente.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -328,7 +328,7 @@
                "PostMention": ""
             },
             {
-               "text": "Para comprobar que la luz viaja en línea recta, hizo agujeros alineados en las paredes y tensó un hilo entre ellos. La luz seguía la línea recta del hilo.\n\nDentro del cuarto oscuro, solo vemos los lugares a los que llega la luz. Donde no llega la luz, todo sigue oscuro, ¡incluso con los ojos bien abiertos!",
+               "text": "Quería saber si la luz viaja en línea recta. Entonces hizo agujeros en fila y estiró un hilo entre ellos, tenso como una cuerda de guitarra. La luz siguió el hilo exactamente: ¡la luz viaja en línea recta!\n\nY hay más: dentro del cuarto oscuro, solo vemos los lugares a los que llega la luz. ¡Todo lo demás se queda oscuro, aunque tengamos los ojos bien abiertos!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -389,7 +389,7 @@
          ],
          "text": [
             {
-               "text": "#### ¡Pensemos!\n\nIbn al-Haytham dijo que vemos los objetos porque la luz que reflejan entra en nuestros ojos, y no porque nuestros ojos lancen rayos.\n\n¿Tenía razón?",
+               "text": "#### ¡Pensemos!\n\nRecuerda las dos ideas:\n\n**Idea antigua:** nuestros ojos lanzan rayos, como una linterna.\n\n**Idea de Ibn al-Haytham:** vemos porque la luz choca con las cosas, rebota y entra en nuestros ojos.\n\nPiensa en el cuarto oscuro: donde no hay luz, no vemos nada, aunque tengamos los ojos abiertos.\n\n¿Tenía razón Ibn al-Haytham?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -450,7 +450,7 @@
          ],
          "text": [
             {
-               "text": "#### ¡Podemos medirlo!\n\n¡Tú mismo puedes comprobar su idea! Entra en un dormitorio, cierra la puerta, las ventanas y las cortinas, y apaga la luz. Mira a tu alrededor: no puedes ver nada, aunque tengas los ojos bien abiertos. Si nuestros ojos lanzaran rayos, seguiríamos viendo el dormitorio.\n\nAhora enciende la luz. La luz de la lámpara llega a la cama, a las paredes y a todo lo que hay en el dormitorio, y se refleja hacia tus ojos. ¡Ahora puedes verlo todo!\n\nNuestros ojos no cambiaron: solo cambió la luz. Esto muestra que vemos gracias a la luz que los objetos reflejan hacia nuestros ojos, tal como dijo Ibn al-Haytham.",
+               "text": "#### ¡Podemos medirlo!\n\n¡Tú mismo puedes comprobar su idea! Entra en una habitación, cierra la puerta, las ventanas y las cortinas, y apaga la luz. Mira a tu alrededor: no puedes ver nada, aunque tengas los ojos bien abiertos. Si nuestros ojos lanzaran rayos como una linterna, todavía veríamos la habitación.\n\nAhora enciende la luz. La luz de la lámpara choca con la cama, las paredes y todo lo que hay en la habitación, y rebota hacia tus ojos. ¡Ahora lo ves todo!\n\nTus ojos no cambiaron: solo cambió la luz. Esto muestra que vemos gracias a la luz que rebota en las cosas y entra en nuestros ojos, tal como decía Ibn al-Haytham.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -511,7 +511,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusión\n\nIbn al-Haytham propuso que vemos porque la luz reflejada por los objetos entra en nuestros ojos. No pidió a nadie que le creyera: describió experimentos que cualquier persona podía repetir.\n\nMuchos siglos después, puedes repetir su prueba en tu propio dormitorio: con la luz apagada, no ves nada; con la luz encendida, lo ves todo. Su idea sigue confirmada.\n\n¡Una buena idea en la ciencia es aquella que podemos comprobar y medir!",
+               "text": "#### Conclusión\n\nIbn al-Haytham decía que vemos porque la luz rebota en las cosas y entra en nuestros ojos. No pedía que nadie le creyera: escribió experimentos que cualquier persona podía repetir.\n\nUnos mil años después, puedes repetir su prueba en tu propia habitación: con la luz apagada no ves nada, y con la luz encendida lo ves todo. ¡Su idea sigue superando la prueba!\n\n¡Una buena idea en la ciencia es una que podemos probar y medir!",
                "source": [],
                "date_time": null,
                "isTable": false,

@@ -60,7 +60,7 @@
          ],
          "text": [
             {
-               "text": "#### Quem foi Ibn al-Haytham?\n\nIbn al-Haytham foi um cientista que viveu de cerca de <htdate0> até cerca de <htdate1>. Ele nasceu em Baçorá, uma cidade do atual Iraque, e depois viveu no Cairo, no Egito.\n\nEle estudou matemática, as estrelas e, principalmente, a luz. Na Europa, ficou conhecido como Alhazen.\n\nNesta aula, vamos ver como ele propôs uma ideia sobre a luz que qualquer pessoa pode testar e medir.",
+               "text": "#### Quem foi Ibn al-Haytham?\n\nIbn al-Haytham foi um cientista que viveu de cerca de <htdate0> até cerca de <htdate1>. Ele nasceu na cidade de Basra, no país que hoje chamamos de Iraque, e depois viveu no Cairo, no Egito.\n\nEle estudou matemática, as estrelas e, principalmente, a luz: como ela se move e como enxergamos as coisas. Na Europa, as pessoas o chamavam de Alhazen.\n\nNesta aula, vamos conhecer a ideia dele sobre como enxergamos, e como você mesmo pode testá-la.",
                "source": [],
                "date_time": [
                   {
@@ -134,7 +134,7 @@
          ],
          "text": [
             {
-               "text": "#### Como enxergamos?\n\nHá muito tempo, muitos pensadores acreditavam que nossos olhos lançam raios, como uma lanterna, e que esses raios tocam os objetos para que possamos vê-los. É o que mostra a imagem da esquerda da Figura 1.\n\nIbn al-Haytham propôs algo diferente: nossos olhos não lançam nada. Eles recebem a luz refletida pelos objetos. É o que mostra a imagem da direita da Figura 1.",
+               "text": "#### Como enxergamos?\n\nHá muito tempo, muitas pessoas acreditavam que os nossos olhos soltam raios, como uma lanterna. Os raios tocariam as coisas, e então nós as veríamos. Essa ideia antiga está no lado esquerdo da Figura 1.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -161,7 +161,7 @@
                "PostMention": ""
             },
             {
-               "text": "Na imagem da esquerda da Figura 1, raios saem do olho e vão até a maçã: essa é a ideia antiga. Na imagem da direita da Figura 1, a luz do Sol bate na maçã e é refletida para o olho: essa é a ideia de Ibn al-Haytham.",
+               "text": "Ibn al-Haytham teve uma ideia diferente, mostrada no lado direito da Figura 1: os nossos olhos não soltam nada. A luz do Sol ou de uma lâmpada bate nas coisas e volta, como uma bola que bate em uma parede. Quando essa luz chega aos nossos olhos, nós enxergamos.\n\nEsse \"bate e volta\" da luz se chama **reflexão**.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -222,7 +222,7 @@
          ],
          "text": [
             {
-               "text": "#### Ele escreveu cada passo\n\nIbn al-Haytham não pediu que as pessoas simplesmente acreditassem nele. Em seu livro sobre óptica, ele descreveu seus experimentos passo a passo, para que qualquer pessoa pudesse repeti-los e conferir os resultados.",
+               "text": "#### Ele escreveu cada passo\n\nIbn al-Haytham não pedia que as pessoas simplesmente acreditassem nele. No seu livro sobre a luz, chamado *Óptica*, ele escreveu cada experimento, passo a passo, para que qualquer pessoa pudesse fazê-lo de novo e ver se ele estava certo.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -249,7 +249,7 @@
                "PostMention": ""
             },
             {
-               "text": "É como uma receita: quando pessoas diferentes seguem os mesmos passos e encontram o mesmo resultado, podemos confiar nela.",
+               "text": "É como uma receita de bolo: se pessoas diferentes seguem os mesmos passos e chegam ao mesmo resultado, podemos confiar nela.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -310,7 +310,7 @@
          ],
          "text": [
             {
-               "text": "#### O quarto escuro\n\nUm de seus experimentos usava um quarto escuro com um pequeno furo na parede. Quando a luz do Sol entrava pelo furo, ela iluminava um ponto na parede oposta.",
+               "text": "#### O quarto escuro\n\nUm dos seus experimentos usava um quarto bem escuro com um furinho na parede. Quando a luz do Sol entrava pelo furo, ela fazia uma mancha clara na parede do outro lado.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -328,7 +328,7 @@
                "PostMention": ""
             },
             {
-               "text": "Para verificar que a luz anda em linha reta, ele fez furos alinhados nas paredes e esticou um fio entre eles. A luz seguia a linha reta do fio.\n\nDentro do quarto escuro, só vemos os lugares que a luz alcança. Onde a luz não chega, tudo continua escuro, mesmo com os olhos bem abertos!",
+               "text": "Ele queria saber se a luz anda em linha reta. Então fez furos em fila e esticou um fio entre eles, bem esticado como uma corda de violão. A luz seguiu o fio direitinho: a luz anda em linha reta!\n\nE tem mais: dentro do quarto escuro, só vemos os lugares onde a luz chega. Todo o resto fica escuro, mesmo com os olhos bem abertos!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -389,7 +389,7 @@
          ],
          "text": [
             {
-               "text": "#### Vamos pensar!\n\nIbn al-Haytham disse que enxergamos os objetos porque a luz que eles refletem entra em nossos olhos, e não porque nossos olhos lançam raios.\n\nEle estava certo?",
+               "text": "#### Vamos pensar!\n\nLembre-se das duas ideias:\n\n**Ideia antiga:** os nossos olhos soltam raios, como uma lanterna.\n\n**Ideia de Ibn al-Haytham:** enxergamos porque a luz bate nas coisas, volta e entra nos nossos olhos.\n\nPense no quarto escuro: onde não há luz, não vemos nada, mesmo com os olhos abertos.\n\nIbn al-Haytham estava certo?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -450,7 +450,7 @@
          ],
          "text": [
             {
-               "text": "#### Podemos medir!\n\nVocê mesmo pode conferir a ideia dele! Entre em um quarto, feche a porta, as janelas e as cortinas, e apague a luz. Olhe em volta: você não consegue ver nada, mesmo com os olhos bem abertos. Se nossos olhos lançassem raios, ainda veríamos o quarto.\n\nAgora acenda a luz. A luz da lâmpada bate na cama, nas paredes e em tudo o que está no quarto, e é refletida para os seus olhos. Agora você consegue ver tudo!\n\nNossos olhos não mudaram: só a luz mudou. Isso mostra que enxergamos graças à luz que os objetos refletem para os nossos olhos, como disse Ibn al-Haytham.",
+               "text": "#### Podemos medir!\n\nVocê mesmo pode conferir a ideia dele! Entre em um quarto, feche a porta, as janelas e as cortinas, e apague a luz. Olhe em volta: você não consegue ver nada, mesmo com os olhos bem abertos. Se os nossos olhos soltassem raios como uma lanterna, ainda veríamos o quarto.\n\nAgora acenda a luz. A luz da lâmpada bate na cama, nas paredes e em tudo o que há no quarto, e volta para os seus olhos. Agora você vê tudo!\n\nOs seus olhos não mudaram: só a luz mudou. Isso mostra que enxergamos graças à luz que bate nas coisas e entra nos nossos olhos, como dizia Ibn al-Haytham.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -511,7 +511,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusão\n\nIbn al-Haytham propôs que enxergamos porque a luz refletida pelos objetos entra em nossos olhos. Ele não pediu que ninguém acreditasse nele: descreveu experimentos que qualquer pessoa podia repetir.\n\nMuitos séculos depois, você pode repetir o teste dele no seu próprio quarto: com a luz apagada, não vê nada; com a luz acesa, vê tudo. A ideia dele continua confirmada.\n\nUma boa ideia na ciência é aquela que podemos testar e medir!",
+               "text": "#### Conclusão\n\nIbn al-Haytham dizia que enxergamos porque a luz bate nas coisas e entra nos nossos olhos. Ele não pedia que ninguém acreditasse nele: escreveu experimentos que qualquer pessoa podia repetir.\n\nCerca de mil anos depois, você pode repetir o teste dele no seu próprio quarto: com a luz apagada você não vê nada, e com a luz acesa você vê tudo. A ideia dele continua passando no teste!\n\nUma boa ideia na ciência é aquela que podemos testar e medir!",
                "source": [],
                "date_time": null,
                "isTable": false,

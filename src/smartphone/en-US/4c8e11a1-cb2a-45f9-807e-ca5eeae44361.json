@@ -60,7 +60,7 @@
          ],
          "text": [
             {
-               "text": "#### Who Was Ibn al-Haytham?\n\nIbn al-Haytham was a scientist who lived from about <htdate0> to about <htdate1>. He was born in Basra, a city in present-day Iraq, and later lived in Cairo, in Egypt.\n\nHe studied mathematics, the stars and, above all, light. In Europe, he became known as Alhazen.\n\nIn this class, we will see how he proposed an idea about light that anyone can test and measure.",
+               "text": "#### Who Was Ibn al-Haytham?\n\nIbn al-Haytham was a scientist who lived from about <htdate0> to about <htdate1>. He was born in the city of Basra, in the country we now call Iraq, and later lived in Cairo, in Egypt.\n\nHe studied mathematics, the stars and, above all, light: how it moves and how we see things. In Europe, people called him Alhazen.\n\nIn this class, we will learn his idea about how we see, and how you can test it yourself.",
                "source": [],
                "date_time": [
                   {
@@ -134,7 +134,7 @@
          ],
          "text": [
             {
-               "text": "#### How Do We See?\n\nLong ago, many thinkers believed that our eyes send out rays, like a flashlight, and that these rays touch objects so that we can see them. This is what the image on the left of Figure 1 shows.\n\nIbn al-Haytham proposed something different: our eyes do not send anything out. They receive the light that is reflected by objects. This is what the image on the right of Figure 1 shows.",
+               "text": "#### How Do We See?\n\nLong ago, many people believed that our eyes send out rays, like a flashlight. The rays would touch things, and then we would see them. This old idea is on the left side of Figure 1.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -161,7 +161,7 @@
                "PostMention": ""
             },
             {
-               "text": "In the image on the left of Figure 1, rays leave the eye and go to the apple: this is the old idea. In the image on the right of Figure 1, light from the Sun hits the apple and bounces into the eye: this is the idea of Ibn al-Haytham.",
+               "text": "Ibn al-Haytham had a different idea, shown on the right side of Figure 1: our eyes do not send anything out. Light from the Sun or from a lamp hits things and bounces off them, like a ball bouncing off a wall. When this light reaches our eyes, we see.\n\nThis bouncing of light is called **reflection**.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -222,7 +222,7 @@
          ],
          "text": [
             {
-               "text": "#### He Wrote Every Step\n\nIbn al-Haytham did not ask people to simply believe him. In his book on optics, he described his experiments step by step, so that anyone could repeat them and check the results.",
+               "text": "#### He Wrote Every Step\n\nIbn al-Haytham did not ask people to simply believe him. In his book about light, called *Optics*, he wrote down every experiment, step by step, so that anyone could do it again and see if he was right.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -249,7 +249,7 @@
                "PostMention": ""
             },
             {
-               "text": "This is just like a recipe: when different people follow the same steps and find the same result, we can trust it.",
+               "text": "It is just like a cooking recipe: if different people follow the same steps and get the same result, we can trust it.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -310,7 +310,7 @@
          ],
          "text": [
             {
-               "text": "#### The Dark Room\n\nOne of his experiments used a dark room with a small hole in the wall. When sunlight entered through the hole, it lit up a spot on the opposite wall.",
+               "text": "#### The Dark Room\n\nOne of his experiments used a very dark room with a tiny hole in the wall. When sunlight came in through the hole, it made a bright spot on the opposite wall.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -328,7 +328,7 @@
                "PostMention": ""
             },
             {
-               "text": "To check that light travels in a straight line, he made holes lined up in the walls and stretched a thread between them. The light followed the straight line of the thread.\n\nInside the dark room, we only see the places that the light reaches. Where no light arrives, everything stays dark, even with our eyes wide open!",
+               "text": "He wanted to know if light travels in a straight line. So he made holes in a row and stretched a thread between them, tight like a guitar string. The light followed the thread exactly: light travels in a straight line!\n\nAnd there is more: inside the dark room, we only see the places where the light arrives. Everything else stays dark, even with our eyes wide open!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -389,7 +389,7 @@
          ],
          "text": [
             {
-               "text": "#### Let Us Think!\n\nIbn al-Haytham said that we see objects because the light they reflect enters our eyes, and not because our eyes send out rays.\n\nWas he right?",
+               "text": "#### Let Us Think!\n\nRemember the two ideas:\n\n**Old idea:** our eyes send out rays, like a flashlight.\n\n**Ibn al-Haytham's idea:** we see because light bounces off things and enters our eyes.\n\nThink about the dark room: where there is no light, we see nothing, even with our eyes open.\n\nWas Ibn al-Haytham right?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -450,7 +450,7 @@
          ],
          "text": [
             {
-               "text": "#### We Can Measure It!\n\nYou can check his idea yourself! Go into a bedroom, close the door, the windows and the curtains, and turn off the light. Look around: you cannot see anything, even with your eyes wide open. If our eyes sent out rays, we would still see the room.\n\nNow turn on the light. The light from the lamp hits the bed, the walls and everything in the room, and bounces into your eyes. Now you can see everything!\n\nOur eyes did not change: only the light changed. This shows that we see thanks to the light that objects reflect into our eyes, just as Ibn al-Haytham said.",
+               "text": "#### We Can Measure It!\n\nYou can check his idea yourself! Go into a bedroom, close the door, the windows and the curtains, and turn off the light. Look around: you cannot see anything, even with your eyes wide open. If our eyes sent out rays like a flashlight, we would still see the room.\n\nNow turn on the light. The light from the lamp hits the bed, the walls and everything in the room, and bounces into your eyes. Now you can see everything!\n\nYour eyes did not change: only the light changed. This shows that we see thanks to the light that bounces off things and enters our eyes, just as Ibn al-Haytham said.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -511,7 +511,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusion\n\nIbn al-Haytham proposed that we see because the light reflected by objects enters our eyes. He did not ask anyone to believe him: he described experiments that anybody could repeat.\n\nMany centuries later, you can repeat his test in your own bedroom: with the light off you see nothing, and with the light on you see everything. His idea is still confirmed.\n\nA good idea in science is one that we can test and measure!",
+               "text": "#### Conclusion\n\nIbn al-Haytham said that we see because light bounces off things and enters our eyes. He did not ask anyone to believe him: he wrote down experiments that anybody could repeat.\n\nAbout a thousand years later, you can repeat his test in your own bedroom: with the light off you see nothing, and with the light on you see everything. His idea still passes the test!\n\nA good idea in science is one that we can test and measure!",
                "source": [],
                "date_time": null,
                "isTable": false,

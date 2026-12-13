@@ -1,0 +1,503 @@
+{
+   "title": "Practicando el método",
+   "index": "physics",
+   "sources": [
+      "a86f373e-c908-4796-8a96-427ba5d4c889"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1797200000"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "f95d3613-1b59-4324-b2c1-10fb06192d14",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¡Vamos a practicar!\n\nEn la clase El método, aprendimos que Francis Bacon usaba tres pasos para descubrir las cosas:\n\n**1. Describir:** observar con atención y anotar lo que vemos.\n\n**2. Organizar:** poner lo que vimos en una tabla.\n\n**3. Mantener o rechazar:** usar la tabla para decidir si una idea coincide con los hechos.\n\n¡Ahora es tu turno de ser científico! Toma una hoja de papel y un lápiz. Dibuja un círculo rodeando el fondo de un vaso o una moneda. Después, con una regla, dibuja un cuadrado: cuatro lados rectos, todos del mismo tamaño. Pon un punto en el medio de cada figura, como en la Figura 1.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 300 130\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"80\" cy=\"65\" r=\"50\" fill=\"#4A90C8\" stroke=\"#2E4A62\" stroke-width=\"4\"/><rect x=\"170\" y=\"15\" width=\"100\" height=\"100\" fill=\"#E8604C\" stroke=\"#2E4A62\" stroke-width=\"4\"/><circle cx=\"80\" cy=\"65\" r=\"4\" fill=\"#2E4A62\"/><circle cx=\"220\" cy=\"65\" r=\"4\" fill=\"#2E4A62\"/></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Un círculo azul y un cuadrado rojo uno al lado del otro, cada uno con un punto en el medio.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Figura 1: Un círculo y un cuadrado*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Algunas personas pueden pensar: **un círculo y un cuadrado tienen exactamente la misma forma.** ¡Al fin y al cabo, los dos son figuras planas y los dos tienen un punto en el medio!\n\n¿Es eso verdad? No vamos a adivinar. Vamos a probarlo con el método, un paso en cada pantalla.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "df166c8b-a232-4dbb-a602-d7d7eb89d8f4",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "df166c8b-a232-4dbb-a602-d7d7eb89d8f4",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Paso 1: Describir los hechos\n\nEn este paso, solo observamos y anotamos. Todavía no decidimos nada.\n\nMira tu círculo y tu cuadrado y responde en tu papel:\n\n**Esquinas:** una esquina es una punta, donde se encuentran dos líneas rectas. ¿Cuántas esquinas tiene cada figura?\n\n**Lados rectos:** ¿cuántas líneas rectas tiene cada figura?\n\n**Del medio al borde:** pon la regla en el punto del medio y mide hasta el borde. Hazlo en direcciones diferentes, como en la Figura 2.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 300 130\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"80\" cy=\"65\" r=\"50\" fill=\"#DCEBF6\" stroke=\"#2E4A62\" stroke-width=\"3\"/><g stroke=\"#2E7D32\" stroke-width=\"3\" stroke-dasharray=\"6,4\"><line x1=\"80\" y1=\"65\" x2=\"130\" y2=\"65\"/><line x1=\"80\" y1=\"65\" x2=\"80\" y2=\"15\"/><line x1=\"80\" y1=\"65\" x2=\"115.4\" y2=\"100.4\"/></g><circle cx=\"80\" cy=\"65\" r=\"4\" fill=\"#2E4A62\"/><rect x=\"170\" y=\"15\" width=\"100\" height=\"100\" fill=\"#FBE0DB\" stroke=\"#2E4A62\" stroke-width=\"3\"/><line x1=\"220\" y1=\"65\" x2=\"270\" y2=\"65\" stroke=\"#2E7D32\" stroke-width=\"3\" stroke-dasharray=\"6,4\"/><line x1=\"220\" y1=\"65\" x2=\"270\" y2=\"115\" stroke=\"#F29B3B\" stroke-width=\"3\" stroke-dasharray=\"6,4\"/><g fill=\"#E8604C\"><circle cx=\"170\" cy=\"15\" r=\"5\"/><circle cx=\"270\" cy=\"15\" r=\"5\"/><circle cx=\"170\" cy=\"115\" r=\"5\"/><circle cx=\"270\" cy=\"115\" r=\"5\"/></g><circle cx=\"220\" cy=\"65\" r=\"4\" fill=\"#2E4A62\"/></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Un círculo con tres líneas discontinuas iguales del medio al borde, y un cuadrado con sus cuatro esquinas marcadas, una línea discontinua corta del medio a un lado y otra más larga hasta una esquina.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Figura 2: Midiendo del medio al borde*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "¿Qué encontraste? En el círculo, todas las medidas son iguales (líneas verdes). En el cuadrado, ir hasta la mitad de un lado es corto (línea verde), pero ir hasta una esquina es más largo (línea naranja).",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "aa5705b6-9ba3-4e4f-97e4-e6df894e6434",
+         "prev": "f95d3613-1b59-4324-b2c1-10fb06192d14",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "aa5705b6-9ba3-4e4f-97e4-e6df894e6434",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Paso 1: Revisa tus notas\n\nAntes de pasar al siguiente paso, mira otra vez lo que anotaste en tu papel.\n\nRecuerda: una esquina es una punta, donde se encuentran dos líneas rectas. El cuadrado tiene cuatro, una en cada extremo de sus lados.\n\nAhora sigue el borde de tu círculo con el dedo, dando toda la vuelta. ¿Encontraste alguna punta?\n\n¿Tiene el círculo esquinas como el cuadrado?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "5197dd4b-4e47-40c1-a5a6-54abae5142dc",
+         "prev": "df166c8b-a232-4dbb-a602-d7d7eb89d8f4",
+         "jumpTo": "",
+         "answer": "no",
+         "score": 2
+      },
+      {
+         "id": "5197dd4b-4e47-40c1-a5a6-54abae5142dc",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Paso 2: Organizar en una tabla\n\nUna tabla nos ayuda a ver todo al mismo tiempo. Cada fila es un hecho. Una columna es para el círculo, y la otra columna es para el cuadrado.\n\nCompara la Tabla 1 con lo que anotaste en tu papel.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><table style=\"margin:0 auto;border-collapse:collapse;\"><tr><th colspan=\"3\" style=\"border:1px solid #333333;padding:6px 8px;font-weight:bold;background-color:#E0E0E0;text-align:center;\">El círculo y el cuadrado</th></tr><tr><th style=\"border:1px solid #333333;padding:6px 8px;font-weight:bold;background-color:#E0E0E0;\">Hecho</th><th style=\"border:1px solid #333333;padding:6px 8px;font-weight:bold;background-color:#E0E0E0;\">Círculo</th><th style=\"border:1px solid #333333;padding:6px 8px;font-weight:bold;background-color:#E0E0E0;\">Cuadrado</th></tr><tr><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#E8F5E9;font-weight:bold;\">Esquinas (puntas)</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#E8F5E9;\">0</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#E8F5E9;\">4</td></tr><tr><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#ECEFF1;font-weight:bold;\">Lados rectos</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#ECEFF1;\">0</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#ECEFF1;\">4</td></tr><tr><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#FFF8E1;font-weight:bold;\">Línea curva</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#FFF8E1;\">Sí, en toda la vuelta</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#FFF8E1;\">No</td></tr><tr><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#E3F2FD;font-weight:bold;\">Del medio al borde</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#E3F2FD;\">Siempre igual</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#E3F2FD;\">Corto hasta los lados, largo hasta las esquinas</td></tr><tr><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#FCE4EC;font-weight:bold;\">Rueda sobre la mesa (recortado en papel)</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#FCE4EC;\">Sí</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#FCE4EC;\">No</td></tr></table></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": true,
+               "imgdesc": "Tabla 1: Los hechos del círculo y del cuadrado",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Tabla 1: Los hechos del círculo y del cuadrado*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "b9627b0e-c798-4f2d-8138-969b2835145a",
+         "prev": "aa5705b6-9ba3-4e4f-97e4-e6df894e6434",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "b9627b0e-c798-4f2d-8138-969b2835145a",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Paso 2: Lee la tabla\n\nAhora lee la Tabla 1 una fila cada vez, de arriba abajo. En cada fila, pregúntate: ¿el círculo y el cuadrado son iguales o diferentes?\n\nConsejo: si no recuerdas la tabla, toca Anterior para verla otra vez, o mira las notas en tu papel.\n\n¿Hay al menos una fila en la que el círculo y el cuadrado son diferentes?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "bcd472d3-5b48-4293-9bda-7945216ddc84",
+         "prev": "5197dd4b-4e47-40c1-a5a6-54abae5142dc",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2
+      },
+      {
+         "id": "bcd472d3-5b48-4293-9bda-7945216ddc84",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Paso 3: Mantener o rechazar\n\nAhora es el momento de decidir. Recuerda la idea que queríamos probar:\n\n**un círculo y un cuadrado tienen exactamente la misma forma.**\n\nPiénsalo así: si dos cosas son exactamente iguales, tienen que ser iguales en **todas** las filas de la tabla. Si son diferentes en una **sola** fila, no son exactamente iguales.\n\nPor ejemplo, dos gemelos pueden parecerse mucho. Pero, si uno tiene el pelo corto y el otro tiene el pelo largo, ¡no son exactamente iguales!\n\nMira otra vez la Tabla 1. Con todo lo que aprendimos en esta clase, ¿debemos mantener la idea de que un círculo y un cuadrado tienen exactamente la misma forma?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "334ba1b3-967a-47b2-8195-eedb66005c3e",
+         "prev": "b9627b0e-c798-4f2d-8138-969b2835145a",
+         "jumpTo": "",
+         "answer": "no",
+         "score": 2
+      },
+      {
+         "id": "334ba1b3-967a-47b2-8195-eedb66005c3e",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Diferentes, pero relacionados\n\nEl método nos mostró que un círculo y un cuadrado no son iguales. ¡Pero siguen siendo buenos amigos! Mira la Figura 3.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 300 220\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"10\" width=\"80\" height=\"80\" fill=\"#FBE0DB\" stroke=\"#2E4A62\" stroke-width=\"3\"/><circle cx=\"85\" cy=\"50\" r=\"40\" fill=\"#4A90C8\" fill-opacity=\"0.85\" stroke=\"#2E4A62\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"50\" r=\"40\" fill=\"#DCEBF6\" stroke=\"#2E4A62\" stroke-width=\"3\"/><rect x=\"186.7\" y=\"21.7\" width=\"56.6\" height=\"56.6\" fill=\"#E8604C\" fill-opacity=\"0.85\" stroke=\"#2E4A62\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"165\" r=\"40\" fill=\"#FFFFFF\" stroke=\"#2E4A62\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><polygon points=\"78.3,193.3 21.7,193.3 21.7,136.7 78.3,136.7\" fill=\"#E8604C\" fill-opacity=\"0.85\" stroke=\"#2E4A62\" stroke-width=\"2.5\"/><text x=\"50\" y=\"171\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#FFFFFF\">4</text><circle cx=\"150\" cy=\"165\" r=\"40\" fill=\"#FFFFFF\" stroke=\"#2E4A62\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><polygon points=\"190.0,165.0 178.3,193.3 150.0,205.0 121.7,193.3 110.0,165.0 121.7,136.7 150.0,125.0 178.3,136.7\" fill=\"#F29B3B\" fill-opacity=\"0.85\" stroke=\"#2E4A62\" stroke-width=\"2.5\"/><text x=\"150\" y=\"171\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#FFFFFF\">8</text><circle cx=\"250\" cy=\"165\" r=\"40\" fill=\"#FFFFFF\" stroke=\"#2E4A62\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><polygon points=\"290.0,165.0 287.0,180.3 278.3,193.3 265.3,202.0 250.0,205.0 234.7,202.0 221.7,193.3 213.0,180.3 210.0,165.0 213.0,149.7 221.7,136.7 234.7,128.0 250.0,125.0 265.3,128.0 278.3,136.7 287.0,149.7\" fill=\"#2E7D32\" fill-opacity=\"0.85\" stroke=\"#2E4A62\" stroke-width=\"2.5\"/><text x=\"250\" y=\"171\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#FFFFFF\">16</text></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Arriba, un círculo dentro de un cuadrado y un cuadrado dentro de un círculo; abajo, figuras con 4, 8 y 16 lados, cada una dentro de un círculo discontinuo.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Figura 3: El círculo y el cuadrado juntos*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "**Arriba a la izquierda:** un círculo cabe justo dentro de un cuadrado. Toca la mitad de cada uno de los cuatro lados.\n\n**Arriba a la derecha:** un cuadrado también cabe justo dentro de un círculo. Sus cuatro esquinas tocan el círculo.\n\n**Abajo:** dentro de un círculo, podemos dibujar una figura con 4 lados (un cuadrado), con 8 lados o con 16 lados. Mira: ¡cuantos más lados tiene la figura, más se parece a un círculo!\n\nHace más de 2.000 años, un pensador griego llamado Arquímedes usó figuras con muchos lados, como estas, para medir el círculo.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "dfa03d2d-4b4d-4acb-9ef4-58c59340e643",
+         "prev": "bcd472d3-5b48-4293-9bda-7945216ddc84",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "dfa03d2d-4b4d-4acb-9ef4-58c59340e643",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusión\n\n¡Felicidades! Usaste los tres pasos del método:\n\n**1.** Describiste el círculo y el cuadrado.\n\n**2.** Organizaste los hechos en una tabla.\n\n**3.** Rechazaste la idea de que tienen exactamente la misma forma.\n\nPero ser diferentes no quiere decir no tener nada en común: un círculo cabe dentro de un cuadrado, un cuadrado cabe dentro de un círculo, y las figuras con muchos lados se parecen cada vez más a un círculo.\n\n¿Te diste cuenta de algo importante? Empezamos con una idea, y los hechos nos mostraron que estaba equivocada. Eso no es un problema: ¡así funciona la ciencia! El método científico acepta ser corregido. Mantenemos una idea mientras los hechos están de acuerdo con ella, y la cambiamos cuando nuevos hechos muestran algo diferente.\n\nEn la próxima clase, vamos a aprender cómo el método permite esta corrección.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "334ba1b3-967a-47b2-8195-eedb66005c3e",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      }
+   ]
+}

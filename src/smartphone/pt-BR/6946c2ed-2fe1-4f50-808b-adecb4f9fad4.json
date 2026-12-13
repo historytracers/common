@@ -48,7 +48,7 @@
          ],
          "text": [
             {
-               "text": "#### Um método para descobrir\n\nComo podemos ter certeza de que uma explicação é boa? Algumas explicações parecem corretas, mas falham quando as testamos. Outras passam em todos os testes que fazemos.\n\nFrancis Bacon foi um filósofo e advogado inglês, nascido em <htdate0> e falecido em <htdate1>. Em <htdate2>, ele publicou um livro chamado *Novum Organum*, que significa \"Novo Instrumento\". Nele, descreveu um método para estudar a natureza observando os fatos com cuidado, em vez de adivinhar ou simplesmente repetir o que pessoas famosas diziam.\n\nHoje, nós o chamamos de método baconiano. Nesta aula, vamos aprendê-lo passo a passo e usá-lo em experimentos que você pode fazer em casa.",
+               "text": "#### Um método para descobrir\n\nComo podemos saber se uma explicação é boa? Algumas ideias parecem certas, mas descobrimos que estão erradas quando as testamos. Outras passam em todos os testes.\n\nFrancis Bacon foi um pensador inglês, nascido em <htdate0> e falecido em <htdate1>. Em <htdate2>, ele escreveu um livro chamado *Novum Organum*, um nome em latim que significa \"Novo Instrumento\". Nesse livro, ele explicou uma forma de aprender sobre a natureza: observar os fatos com cuidado, em vez de adivinhar ou só repetir o que pessoas famosas diziam.\n\nHoje, nós a chamamos de método baconiano. Nesta aula, vamos aprendê-lo passo a passo, com experimentos que você pode fazer em casa.",
                "source": [],
                "date_time": [
                   {
@@ -116,7 +116,7 @@
          ],
          "text": [
             {
-               "text": "#### Os três passos\n\nAntes de começar, Bacon pedia que deixássemos de lado os nossos preconceitos, isto é, aquilo que achamos que já sabemos. Depois, seguimos três passos, mostrados na Figura 1.",
+               "text": "#### Os três passos\n\nAntes de começar, Bacon pedia que esquecêssemos, por um momento, aquilo que achamos que já sabemos. Isso nos ajuda a olhar os fatos sem decidir a resposta antes. Depois, seguimos três passos, mostrados na Figura 1.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -143,7 +143,7 @@
                "PostMention": ""
             },
             {
-               "text": "**1. Descrever:** observe com atenção e anote os fatos que você vê.\n\n**2. Organizar:** coloque os fatos em uma tabela com três grupos: quando aquilo que estudamos está presente, quando está ausente e quando aparece com mais ou menos força.\n\n**3. Manter ou rejeitar:** olhando a tabela, rejeite o que não tem ligação com aquilo que estudamos e mantenha o que tem.",
+               "text": "**1. Descrever:** observe com atenção e anote o que acontece.\n\n**2. Organizar:** coloque o que você viu em uma tabela. A tabela tem três grupos: quando aquilo que estudamos **está lá**, quando **não está lá**, e quando há **mais ou menos** dele.\n\n**3. Manter ou rejeitar:** olhe a tabela. Mantenha as ideias que combinam com os fatos e jogue fora (rejeite) as ideias que não combinam.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -192,7 +192,7 @@
          ],
          "text": [
             {
-               "text": "#### Passo 1: Descrever os fatos\n\nVamos usar o método com uma caixa! Encontre uma caixa pequena e três objetos que caibam dentro dela, por exemplo um pedaço de algodão, um feijão e uma pedrinha.",
+               "text": "#### Passo 1: Descrever os fatos\n\nVamos experimentar o método com uma caixa que faz barulho! Encontre uma caixa pequena e três coisas que caibam dentro dela: um pedaço de algodão, um feijão e uma pedrinha.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -219,7 +219,56 @@
                "PostMention": ""
             },
             {
-               "text": "Antes de sacudir, escreva em uma folha de papel o barulho que você espera de cada objeto, com um número de 1 (baixo) a 3 (alto):\n\nAlgodão: muito baixo - 1\nFeijão: médio - 2\nPedra: alto - 3\n\nEsse palpite se chama previsão. Agora coloque um objeto de cada vez dentro da caixa, feche-a e sacuda. Escute com atenção e anote o que você realmente ouviu. Sacuda também a caixa vazia!",
+               "text": "Pronto? Na próxima tela, você vai fazer um palpite e depois escutar a caixa.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "5066a4a8-373b-4d99-aaf6-65c892eb9907",
+         "prev": "a43fd9a9-846b-44f9-b40f-719274306aec",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "5066a4a8-373b-4d99-aaf6-65c892eb9907",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Passo 1: Adivinhe e depois escute\n\nAntes de sacudir a caixa, adivinhe quanto barulho cada coisa vai fazer, com um número de 1 (baixo) a 3 (alto). Por exemplo:\n\nAlgodão: 1 (muito baixo)\nFeijão: 2 (médio)\nPedra: 3 (alto)\n\nEsse palpite se chama **previsão**.\n\nAgora coloque uma coisa de cada vez dentro da caixa, feche-a e sacuda. Escute com atenção e anote o que você realmente ouviu. Sacuda também a caixa vazia!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -230,7 +279,7 @@
          ],
          "desc": null,
          "next": "b93bf8d7-0210-4875-a091-fb74ac66e753",
-         "prev": "a43fd9a9-846b-44f9-b40f-719274306aec",
+         "prev": "617f44da-f527-4b7b-aafb-7b4199e8974d",
          "jumpTo": "",
          "answer": null,
          "score": 1,
@@ -268,7 +317,7 @@
          ],
          "text": [
             {
-               "text": "#### Passo 2: Organizar em uma tabela\n\nAgora organizamos o que ouvimos em uma tabela com os três grupos de Bacon, como na Tabela 1.",
+               "text": "#### Passo 2: Organizar em uma tabela\n\nAgora colocamos o que ouvimos em uma tabela com os três grupos de Bacon (Tabela 1): quando **há** barulho, quando **não há** barulho, e **quanto** barulho cada coisa fez.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -295,7 +344,7 @@
                "PostMention": ""
             },
             {
-               "text": "Compare a tabela com a sua previsão. Você acertou?",
+               "text": "Agora compare a tabela com a sua previsão. Você acertou? Não tem problema se não acertou: é para isso que testamos!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -306,7 +355,7 @@
          ],
          "desc": null,
          "next": "7a83a063-8928-4aec-99fb-31805a847a21",
-         "prev": "617f44da-f527-4b7b-aafb-7b4199e8974d",
+         "prev": "5066a4a8-373b-4d99-aaf6-65c892eb9907",
          "jumpTo": "",
          "answer": null,
          "score": 1,
@@ -344,7 +393,7 @@
          ],
          "text": [
             {
-               "text": "#### Passo 3: Manter ou rejeitar\n\nVamos olhar a Tabela 1 e fazer perguntas.\n\nA cor importa? Um feijão branco e um feijão preto fazem o mesmo barulho, então rejeitamos a cor.\n\nA dureza do objeto importa? O algodão macio é silencioso e a pedra dura é barulhenta, então mantemos!\n\nNossa conclusão: objetos mais duros e mais pesados fazem mais barulho quando os sacudimos dentro da caixa.\n\nPara ter certeza, repita o experimento com outros objetos, como um grão de arroz, uma colher de açúcar e um pedaço de papel amassado. Se os resultados combinarem com a sua previsão, a sua ideia fica mais forte. Se não combinarem, é hora de pensar de novo!",
+               "text": "#### Passo 3: Manter ou rejeitar\n\nAgora vamos usar o que descobrimos para testar algumas ideias.\n\n**Ideia 1: a cor do objeto muda o barulho.** Sacuda um feijão branco e depois um feijão preto: eles fazem o mesmo barulho. Os fatos não combinam, então rejeitamos essa ideia.\n\n**Ideia 2: a dureza do objeto muda o barulho.** Na Tabela 1, o algodão macio é silencioso e a pedra dura é barulhenta. Os fatos combinam, então mantemos essa ideia!\n\nNossa conclusão: objetos mais duros e mais pesados fazem mais barulho quando os sacudimos na caixa.\n\nQuer ter certeza? Repita o experimento com outras coisas, como um grão de arroz, uma colher de açúcar ou uma bolinha de papel. Se os resultados combinarem com a sua ideia, ela fica mais forte. Se não combinarem, é hora de pensar de novo!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -405,7 +454,7 @@
          ],
          "text": [
             {
-               "text": "#### O quarto de Ibn al-Haytham, passo a passo\n\nNa aula A visão de Ibn al-Haytham, apagamos a luz de um quarto para testar a ideia dele. Vamos organizar esse experimento com os passos de Bacon!\n\n**Passo 1 - Descrever:** em um quarto fechado com a luz apagada, não conseguimos ver nada, mesmo com os olhos bem abertos. Com a luz acesa, vemos a cama, as paredes e todo o resto.\n\n**Passo 2 - Organizar:** escrevemos os fatos na Tabela 2.",
+               "text": "#### O quarto de Ibn al-Haytham, passo a passo\n\nVocê se lembra da aula A visão de Ibn al-Haytham? Apagamos a luz de um quarto para testar a ideia dele. Agora vamos olhar esse experimento de novo, usando os três passos de Bacon!\n\n**Passo 1 - Descrever:** em um quarto fechado com a luz apagada, não vemos nada, mesmo com os olhos bem abertos. Com a luz acesa, vemos a cama, as paredes e todo o resto.\n\n**Passo 2 - Organizar:** escrevemos os fatos na Tabela 2.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -430,9 +479,61 @@
                "imgdesc": "",
                "format": "markdown",
                "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "cafd0fe6-412b-4915-b09f-1f11fbb6cd42",
+         "prev": "7a83a063-8928-4aec-99fb-31805a847a21",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "cafd0fe6-412b-4915-b09f-1f11fbb6cd42",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
             },
             {
-               "text": "**Passo 3 - Manter ou rejeitar:** nossos olhos eram os mesmos em todas as linhas da tabela, então rejeitamos a ideia de que os olhos enviam raios. O que mudou foi a luz, então a mantemos: vemos graças à luz que os objetos refletem para os nossos olhos, como dizia Ibn al-Haytham.",
+               "type": 0,
+               "uuid": "4d2fb282-dab9-4d6e-8bf2-d679338020c7",
+               "text": "Lorch, R. (2026)",
+               "page": "https://www.britannica.com/biography/Ibn-al-Haytham",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "8",
+                  "day": "3"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### O quarto: manter ou rejeitar\n\nOlhe a Tabela 2 na tela anterior. O que mudou de uma linha para outra, e o que ficou igual?\n\n**Passo 3 - Manter ou rejeitar:** os nossos olhos eram os mesmos em todas as linhas da tabela, mas o que vimos mudou. Então não são os olhos que fazem as coisas aparecerem: rejeitamos a ideia de que os olhos soltam raios. A única coisa que mudou foi a luz, então a mantemos: enxergamos porque a luz bate nas coisas e entra nos nossos olhos, como dizia Ibn al-Haytham.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -443,7 +544,7 @@
          ],
          "desc": null,
          "next": "10d3bf4a-238b-409c-a4a7-df8e1a960416",
-         "prev": "7a83a063-8928-4aec-99fb-31805a847a21",
+         "prev": "346fd104-797f-4121-a0bb-09cfb4044062",
          "jumpTo": "",
          "answer": null,
          "score": 1,
@@ -493,7 +594,7 @@
          ],
          "text": [
             {
-               "text": "#### Vamos pensar!\n\nIbn al-Haytham viveu mais de 500 anos antes de Francis Bacon. Mesmo assim, ele anotava o que observava, descrevia os seus experimentos passo a passo e rejeitava as ideias que os experimentos não confirmavam.\n\nPodemos dizer que Ibn al-Haytham já usava passos parecidos com os do método baconiano?",
+               "text": "#### Vamos pensar!\n\nIbn al-Haytham viveu mais de 500 anos antes de Francis Bacon. Mesmo assim, ele fazia três coisas:\n\nAnotava o que via.\n\nDescrevia os seus experimentos passo a passo.\n\nJogava fora as ideias que os experimentos mostravam que estavam erradas.\n\nPodemos dizer que Ibn al-Haytham já usava passos parecidos com os do método baconiano?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -504,7 +605,7 @@
          ],
          "desc": null,
          "next": "ee9aa31e-fa1e-41a6-95cf-b60410b5f50d",
-         "prev": "346fd104-797f-4121-a0bb-09cfb4044062",
+         "prev": "cafd0fe6-412b-4915-b09f-1f11fbb6cd42",
          "jumpTo": "",
          "answer": "yes",
          "score": 2,
@@ -554,7 +655,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusão\n\nO método baconiano tem três passos: descrever os fatos, organizá-los em uma tabela e manter ou rejeitar. Você o usou com uma caixa barulhenta e com a luz de um quarto.\n\nIbn al-Haytham e Francis Bacon viveram em lugares e épocas diferentes, mas os dois mostraram que aprendemos sobre a natureza observando e testando, e não apenas acreditando.\n\nMais tarde, os cientistas melhoraram o método com hipóteses: bons palpites que testamos com experimentos, como a previsão que você escreveu antes de sacudir a caixa. Hoje, os cientistas ainda compartilham os seus resultados, para que outras pessoas possam repetir os experimentos e conferi-los.\n\nAgora você também sabe investigar como um cientista!",
+               "text": "#### Conclusão\n\nO método baconiano tem três passos: descrever os fatos, organizá-los em uma tabela e manter ou rejeitar ideias. Você o usou com uma caixa barulhenta e com a luz de um quarto.\n\nIbn al-Haytham e Francis Bacon viveram em lugares e épocas diferentes. Mas os dois mostraram que aprendemos sobre a natureza observando e testando, e não só acreditando.\n\nMais tarde, os cientistas acrescentaram uma nova peça ao método: a **hipótese**, um palpite inteligente que testamos com experimentos. Você já fez uma: a previsão que escreveu antes de sacudir a caixa! Hoje, os cientistas ainda compartilham os seus resultados, para que outras pessoas possam repetir os experimentos e conferi-los.\n\nAgora você sabe investigar como um cientista!",
                "source": [],
                "date_time": null,
                "isTable": false,
