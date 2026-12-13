@@ -1,0 +1,523 @@
+{
+   "title": "The View of Ibn al-Haytham",
+   "index": "physics",
+   "sources": [
+      "a86f373e-c908-4796-8a96-427ba5d4c889"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1797200000"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "72ed3cf3-f76a-4f58-9e65-e481da156d48",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "4d2fb282-dab9-4d6e-8bf2-d679338020c7",
+               "text": "Lorch, R. (2026)",
+               "page": "https://www.britannica.com/biography/Ibn-al-Haytham",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "8",
+                  "day": "3"
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "8cca37d0-35bb-42ae-8700-f425c98f4f28",
+               "text": "Ibn al-Haytham",
+               "page": "https://archive.org/details/the-optics-of-ibn-al-haytham-books-i-iii-on-direct-vision.-translated-with-intro/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1989",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Who Was Ibn al-Haytham?\n\nIbn al-Haytham was a scientist who lived from about <htdate0> to about <htdate1>. He was born in Basra, a city in present-day Iraq, and later lived in Cairo, in Egypt.\n\nHe studied mathematics, the stars and, above all, light. In Europe, he became known as Alhazen.\n\nIn this class, we will see how he proposed an idea about light that anyone can test and measure.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "965",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "1040",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "84a4dd27-4895-45ba-b692-9572eced23ba",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "84a4dd27-4895-45ba-b692-9572eced23ba",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "4d2fb282-dab9-4d6e-8bf2-d679338020c7",
+               "text": "Lorch, R. (2026)",
+               "page": "https://www.britannica.com/biography/Ibn-al-Haytham",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "8",
+                  "day": "3"
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "8cca37d0-35bb-42ae-8700-f425c98f4f28",
+               "text": "Ibn al-Haytham",
+               "page": "https://archive.org/details/the-optics-of-ibn-al-haytham-books-i-iii-on-direct-vision.-translated-with-intro/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1989",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### How Do We See?\n\nLong ago, many thinkers believed that our eyes send out rays, like a flashlight, and that these rays touch objects so that we can see them.\n\nIbn al-Haytham proposed something different: our eyes do not send anything out. They receive the light that is reflected by objects.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 260 150\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:300px\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"125\" height=\"150\" rx=\"14\" fill=\"#FDECEA\"/><rect x=\"135\" y=\"0\" width=\"125\" height=\"150\" rx=\"14\" fill=\"#E8F5E9\"/><path d=\"M12,75 Q30,58 48,75 Q30,92 12,75Z\" fill=\"#FFFFFF\" stroke=\"#2E4A62\" stroke-width=\"2.5\"/><circle cx=\"30\" cy=\"75\" r=\"7\" fill=\"#3F8FBF\"/><circle cx=\"30\" cy=\"75\" r=\"3.5\" fill=\"#1B2A38\"/><g stroke=\"#F6B026\" stroke-width=\"3\" stroke-dasharray=\"5,4\" stroke-linecap=\"round\"><line x1=\"50\" y1=\"72\" x2=\"88\" y2=\"62\"/><line x1=\"51\" y1=\"75\" x2=\"86\" y2=\"75\"/><line x1=\"50\" y1=\"78\" x2=\"88\" y2=\"88\"/></g><polygon points=\"88,62 81,61 84,67\" fill=\"#F6B026\"/><polygon points=\"86,75 80,71 80,79\" fill=\"#F6B026\"/><polygon points=\"88,88 84,82 81,88\" fill=\"#F6B026\"/><circle cx=\"104\" cy=\"75\" r=\"12\" fill=\"#E85D75\"/><path d=\"M104,63 Q108,55 114,56 Q110,62 104,63Z\" fill=\"#4CAF50\"/><circle cx=\"162\" cy=\"30\" r=\"13\" fill=\"#F6B026\"/><g stroke=\"#F6B026\" stroke-width=\"2.5\" stroke-linecap=\"round\"><line x1=\"162\" y1=\"9\" x2=\"162\" y2=\"4\"/><line x1=\"141\" y1=\"30\" x2=\"136\" y2=\"30\"/><line x1=\"147\" y1=\"15\" x2=\"143\" y2=\"11\"/><line x1=\"177\" y1=\"15\" x2=\"181\" y2=\"11\"/><line x1=\"147\" y1=\"45\" x2=\"143\" y2=\"49\"/></g><line x1=\"173\" y1=\"39\" x2=\"209\" y2=\"66\" stroke=\"#F6B026\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"214,70 204,68 209,61\" fill=\"#F6B026\"/><circle cx=\"226\" cy=\"80\" r=\"12\" fill=\"#E85D75\"/><path d=\"M226,68 Q230,60 236,61 Q232,67 226,68Z\" fill=\"#4CAF50\"/><line x1=\"216\" y1=\"90\" x2=\"190\" y2=\"109\" stroke=\"#F6B026\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"185,113 189,104 194,110\" fill=\"#F6B026\"/><path d=\"M147,117 Q165,100 183,117 Q165,134 147,117Z\" fill=\"#FFFFFF\" stroke=\"#2E4A62\" stroke-width=\"2.5\"/><circle cx=\"168\" cy=\"117\" r=\"7\" fill=\"#3F8FBF\"/><circle cx=\"168\" cy=\"117\" r=\"3.5\" fill=\"#1B2A38\"/></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "On the left, rays leave an eye toward an apple. On the right, sunlight hits an apple and bounces into an eye.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "On the left, the old idea: rays leave the eye. On the right, the idea of Ibn al-Haytham: light from the Sun hits the apple and bounces into the eye.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "35dbfd4d-d067-4739-8e5d-0630fe253a8c",
+         "prev": "72ed3cf3-f76a-4f58-9e65-e481da156d48",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "35dbfd4d-d067-4739-8e5d-0630fe253a8c",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "4d2fb282-dab9-4d6e-8bf2-d679338020c7",
+               "text": "Lorch, R. (2026)",
+               "page": "https://www.britannica.com/biography/Ibn-al-Haytham",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "8",
+                  "day": "3"
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "8cca37d0-35bb-42ae-8700-f425c98f4f28",
+               "text": "Ibn al-Haytham",
+               "page": "https://archive.org/details/the-optics-of-ibn-al-haytham-books-i-iii-on-direct-vision.-translated-with-intro/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1989",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### He Wrote Every Step\n\nIbn al-Haytham did not ask people to simply believe him. In his book on optics, he described his experiments step by step, so that anyone could repeat them and check the results.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<img src=\"https://www.historytracers.org/images/Archive/The_Optics_of_Ibn_al-Haytham_22.jpg\">",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "*Pages of the book Optics, by Ibn al-Haytham, describing experiments with dark rooms. Image extracted from Archive.*",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Pages of the book Optics, by Ibn al-Haytham, describing experiments with dark rooms. Image extracted from Archive.*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "This is just like a recipe: when different people follow the same steps and find the same result, we can trust it.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "7d595b29-3adc-4f32-a72c-a9e598f62873",
+         "prev": "84a4dd27-4895-45ba-b692-9572eced23ba",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "7d595b29-3adc-4f32-a72c-a9e598f62873",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "4d2fb282-dab9-4d6e-8bf2-d679338020c7",
+               "text": "Lorch, R. (2026)",
+               "page": "https://www.britannica.com/biography/Ibn-al-Haytham",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "8",
+                  "day": "3"
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "8cca37d0-35bb-42ae-8700-f425c98f4f28",
+               "text": "Ibn al-Haytham",
+               "page": "https://archive.org/details/the-optics-of-ibn-al-haytham-books-i-iii-on-direct-vision.-translated-with-intro/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1989",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### The Dark Room\n\nOne of his experiments used a dark room with a small hole in the wall. When sunlight entered through the hole, it lit up a spot on the opposite wall.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 260 160\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:300px\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"160\" rx=\"14\" fill=\"#CFE8FF\"/><circle cx=\"22\" cy=\"38\" r=\"14\" fill=\"#F6B026\"/><g stroke=\"#F6B026\" stroke-width=\"2.5\" stroke-linecap=\"round\"><line x1=\"22\" y1=\"17\" x2=\"22\" y2=\"12\"/><line x1=\"7\" y1=\"23\" x2=\"4\" y2=\"20\"/><line x1=\"37\" y1=\"23\" x2=\"40\" y2=\"20\"/><line x1=\"22\" y1=\"59\" x2=\"22\" y2=\"64\"/></g><rect x=\"70\" y=\"18\" width=\"182\" height=\"134\" fill=\"#1B2A38\"/><polygon points=\"36,42 70,51 70,59 36,48\" fill=\"#F6E27A\"/><polygon points=\"70,51 70,59 246,113 246,101\" fill=\"#F6E27A\" fill-opacity=\"0.85\"/><ellipse cx=\"246\" cy=\"107\" rx=\"5\" ry=\"10\" fill=\"#FFF3B0\"/><line x1=\"70\" y1=\"55\" x2=\"246\" y2=\"107\" stroke=\"#E85D75\" stroke-width=\"1.5\"/><circle cx=\"70\" cy=\"55\" r=\"2.5\" fill=\"#E85D75\"/><circle cx=\"246\" cy=\"107\" r=\"2.5\" fill=\"#E85D75\"/><g stroke=\"#5A6B7B\" stroke-width=\"4\" stroke-linecap=\"square\"><line x1=\"70\" y1=\"18\" x2=\"70\" y2=\"49\"/><line x1=\"70\" y1=\"61\" x2=\"70\" y2=\"152\"/><line x1=\"70\" y1=\"18\" x2=\"252\" y2=\"18\"/><line x1=\"252\" y1=\"18\" x2=\"252\" y2=\"152\"/><line x1=\"70\" y1=\"152\" x2=\"252\" y2=\"152\"/></g></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Sunlight enters a dark room through a small hole and lights a spot on the opposite wall, following a straight thread.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "To check that light travels in a straight line, he made holes lined up in the walls and stretched a thread between them. The light followed the straight line of the thread.\n\nInside the dark room, we only see the places that the light reaches. Where no light arrives, everything stays dark, even with our eyes wide open!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "55ff9406-1e68-412d-a6b8-d3bd58038679",
+         "prev": "35dbfd4d-d067-4739-8e5d-0630fe253a8c",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "55ff9406-1e68-412d-a6b8-d3bd58038679",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "4d2fb282-dab9-4d6e-8bf2-d679338020c7",
+               "text": "Lorch, R. (2026)",
+               "page": "https://www.britannica.com/biography/Ibn-al-Haytham",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "8",
+                  "day": "3"
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "8cca37d0-35bb-42ae-8700-f425c98f4f28",
+               "text": "Ibn al-Haytham",
+               "page": "https://archive.org/details/the-optics-of-ibn-al-haytham-books-i-iii-on-direct-vision.-translated-with-intro/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1989",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Let Us Think!\n\nIbn al-Haytham said that we see objects because the light they reflect enters our eyes, and not because our eyes send out rays.\n\nWas he right?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "f37298a9-f934-499c-b1f6-1d7fc6001b64",
+         "prev": "7d595b29-3adc-4f32-a72c-a9e598f62873",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "f37298a9-f934-499c-b1f6-1d7fc6001b64",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "4d2fb282-dab9-4d6e-8bf2-d679338020c7",
+               "text": "Lorch, R. (2026)",
+               "page": "https://www.britannica.com/biography/Ibn-al-Haytham",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "8",
+                  "day": "3"
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "8cca37d0-35bb-42ae-8700-f425c98f4f28",
+               "text": "Ibn al-Haytham",
+               "page": "https://archive.org/details/the-optics-of-ibn-al-haytham-books-i-iii-on-direct-vision.-translated-with-intro/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1989",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### We Can Measure It!\n\nToday, we can check his idea with instruments. A camera works like our eyes: it does not need to send anything to the objects, it only receives the light they reflect. In a completely dark room, the photo comes out black.\n\nIf we put a light meter, an instrument that measures light, where our eyes are, it measures the light reflected by the objects in front of it. But no instrument has ever found rays leaving our eyes that let us see.\n\nTry it at home: turn off the lights in a room without windows. You will see nothing. Turn on a lamp, and everything appears again!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "42a63e89-0eb7-4332-a48c-be78baaf7448",
+         "prev": "55ff9406-1e68-412d-a6b8-d3bd58038679",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "42a63e89-0eb7-4332-a48c-be78baaf7448",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "4d2fb282-dab9-4d6e-8bf2-d679338020c7",
+               "text": "Lorch, R. (2026)",
+               "page": "https://www.britannica.com/biography/Ibn-al-Haytham",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "8",
+                  "day": "3"
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "8cca37d0-35bb-42ae-8700-f425c98f4f28",
+               "text": "Ibn al-Haytham",
+               "page": "https://archive.org/details/the-optics-of-ibn-al-haytham-books-i-iii-on-direct-vision.-translated-with-intro/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1989",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusion\n\nIbn al-Haytham proposed that we see because the light reflected by objects enters our eyes. He did not ask anyone to believe him: he described experiments that anybody could repeat.\n\nToday, many centuries later, we can measure light with instruments, and his idea is still confirmed.\n\nA good idea in science is one that we can test and measure!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "f37298a9-f934-499c-b1f6-1d7fc6001b64",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
