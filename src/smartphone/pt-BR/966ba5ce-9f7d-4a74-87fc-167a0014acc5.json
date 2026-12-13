@@ -1,0 +1,500 @@
+{
+   "title": "Nada é para sempre",
+   "index": "physics",
+   "sources": [
+      "2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1797200000"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "77b784bb-f082-4484-b4d5-55bfb859877e",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "3b95809f-e017-4f2c-9c30-bc3db69ce7c5",
+               "text": "Platão, pp. 15",
+               "page": "https://archive.org/details/dialoguescontain00platuoft/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "81e9393b-d5b6-4b04-91bd-417e943d3e97",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Nada é para sempre\n\nVocê se lembra da aula Só sei que nada sei? Sócrates disse que não sabia, e que nem achava que sabia.\n\nPodemos imaginar aquilo que sabemos como um círculo, como na Figura 1. Cada vez que aprendemos algo, o círculo cresce. Mas um círculo maior também tem uma borda maior, e do outro lado da borda está tudo aquilo que ainda não sabemos!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 300 130\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"40\" cy=\"65\" r=\"18\" fill=\"#FFF3C4\" stroke=\"#2E4A62\" stroke-width=\"3\"/><polygon points=\"66,59 78,65 66,71\" fill=\"#F29B3B\"/><circle cx=\"122\" cy=\"65\" r=\"32\" fill=\"#FFF3C4\" stroke=\"#2E4A62\" stroke-width=\"3\"/><polygon points=\"162,59 174,65 162,71\" fill=\"#F29B3B\"/><circle cx=\"235\" cy=\"65\" r=\"52\" fill=\"#FFF3C4\" stroke=\"#2E4A62\" stroke-width=\"3\"/><g fill=\"#4A90C8\"><circle cx=\"40\" cy=\"65\" r=\"4\"/><circle cx=\"114\" cy=\"60\" r=\"4\"/><circle cx=\"130\" cy=\"72\" r=\"4\"/><circle cx=\"222\" cy=\"50\" r=\"4\"/><circle cx=\"248\" cy=\"52\" r=\"4\"/><circle cx=\"228\" cy=\"78\" r=\"4\"/><circle cx=\"252\" cy=\"80\" r=\"4\"/><circle cx=\"238\" cy=\"64\" r=\"4\"/></g></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Três círculos, do pequeno ao grande, com cada vez mais pontos dentro.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Figura 1: Quanto mais aprendemos, mais vemos que ainda há para aprender*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Nesta aula, vamos ver que aquilo que sabemos também pode mudar com o tempo.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "9fbd7eb7-4511-4240-995c-9d03e60de51d",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "9fbd7eb7-4511-4240-995c-9d03e60de51d",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "81e9393b-d5b6-4b04-91bd-417e943d3e97",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Lembre-se do círculo e do quadrado\n\nNa aula Praticando o método, usamos os três passos do método com as figuras da Figura 2.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 300 130\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"80\" cy=\"65\" r=\"50\" fill=\"#4A90C8\" stroke=\"#2E4A62\" stroke-width=\"4\"/><rect x=\"170\" y=\"15\" width=\"100\" height=\"100\" fill=\"#E8604C\" stroke=\"#2E4A62\" stroke-width=\"4\"/></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Um círculo azul e um quadrado vermelho lado a lado.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Figura 2: Um círculo e um quadrado*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Descobrimos que o quadrado tem 4 cantos e o círculo não tem nenhum. Então concluímos: **um círculo e um quadrado não têm exatamente a mesma forma.**\n\nEssa conclusão está certa. Mas agora vamos olhar para essas duas figuras de um jeito novo.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "1b9565c4-a161-41ab-b685-6f889b12a038",
+         "prev": "77b784bb-f082-4484-b4d5-55bfb859877e",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "1b9565c4-a161-41ab-b685-6f889b12a038",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "5495e930-b686-42f2-b56c-30531524a3cd",
+               "text": "Weisstein, Eric W.",
+               "page": "https://mathworld.wolfram.com/Homeomorphism.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "5",
+                  "day": "30"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "81e9393b-d5b6-4b04-91bd-417e943d3e97",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Um novo jeito de olhar\n\nImagine que o seu quadrado é feito de massinha de modelar. Sem rasgar a massinha e sem colar pedaços, aperte os cantos com cuidado, um pouco de cada vez. O que acontece?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 300 130\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"37\" width=\"56\" height=\"56\" rx=\"0\" fill=\"#4A90C8\" stroke=\"#2E4A62\" stroke-width=\"3\"/><rect x=\"84\" y=\"37\" width=\"56\" height=\"56\" rx=\"9\" fill=\"#4A90C8\" stroke=\"#2E4A62\" stroke-width=\"3\"/><rect x=\"160\" y=\"37\" width=\"56\" height=\"56\" rx=\"18\" fill=\"#4A90C8\" stroke=\"#2E4A62\" stroke-width=\"3\"/><rect x=\"236\" y=\"37\" width=\"56\" height=\"56\" rx=\"28\" fill=\"#4A90C8\" stroke=\"#2E4A62\" stroke-width=\"3\"/><polygon points=\"68,59 78,65 68,71\" fill=\"#F29B3B\"/><polygon points=\"144,59 154,65 144,71\" fill=\"#F29B3B\"/><polygon points=\"220,59 230,65 220,71\" fill=\"#F29B3B\"/></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Quatro formas em fila: um quadrado, depois quadrados com cantos cada vez mais redondos e, por fim, um círculo.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Figura 3: Um quadrado virando um círculo, pouco a pouco*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Os cantos ficam cada vez mais redondos, até que o quadrado vira um círculo! Os matemáticos chamam isso de **transformação contínua**: uma mudança feita pouco a pouco, sem rasgar e sem colar.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "e7a746e7-430e-4439-ae26-f5fc3e886791",
+         "prev": "9fbd7eb7-4511-4240-995c-9d03e60de51d",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "e7a746e7-430e-4439-ae26-f5fc3e886791",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "5495e930-b686-42f2-b56c-30531524a3cd",
+               "text": "Weisstein, Eric W.",
+               "page": "https://mathworld.wolfram.com/Homeomorphism.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "5",
+                  "day": "30"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "81e9393b-d5b6-4b04-91bd-417e943d3e97",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Transforme você mesmo!\n\nAgora é a sua vez! Mova devagar o ponto da barra de Quadrado até Círculo. Veja os cantos ficarem redondos, pouco a pouco.\n\nDepois, mova o ponto de volta: o círculo vira um quadrado de novo!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "41ba1e19-a851-46e3-82c1-2a5c0e4b7753",
+         "prev": "1b9565c4-a161-41ab-b685-6f889b12a038",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "41ba1e19-a851-46e3-82c1-2a5c0e4b7753",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "5495e930-b686-42f2-b56c-30531524a3cd",
+               "text": "Weisstein, Eric W.",
+               "page": "https://mathworld.wolfram.com/Homeomorphism.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "5",
+                  "day": "30"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "81e9393b-d5b6-4b04-91bd-417e943d3e97",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Homeomorfismo\n\nQuando uma figura pode virar outra assim, pouco a pouco, sem rasgar nem colar, os matemáticos dizem que as duas figuras são **homeomorfas**. A própria mudança se chama **homeomorfismo**.\n\nÉ uma palavra grande que vem do grego: *homoios* significa \"parecido\" e *morphe* significa \"forma\".",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 300 132\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"12\" y=\"40\" width=\"50\" height=\"50\" fill=\"#E8604C\" stroke=\"#2E4A62\" stroke-width=\"3\"/><g stroke=\"#2E4A62\" stroke-width=\"3\" stroke-linecap=\"round\"><line x1=\"70\" y1=\"58\" x2=\"92\" y2=\"58\"/><line x1=\"70\" y1=\"72\" x2=\"92\" y2=\"72\"/></g><polygon points=\"92,52 100,58 92,64\" fill=\"#2E4A62\"/><polygon points=\"70,66 62,72 70,78\" fill=\"#2E4A62\"/><circle cx=\"128\" cy=\"65\" r=\"25\" fill=\"#4A90C8\" stroke=\"#2E4A62\" stroke-width=\"3\"/><path d=\"M58,116 L68,126 L86,106\" fill=\"none\" stroke=\"#2E7D32\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"165\" y1=\"10\" x2=\"165\" y2=\"125\" stroke=\"#B0BEC5\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><circle cx=\"200\" cy=\"65\" r=\"22\" fill=\"none\" stroke=\"#2E4A62\" stroke-width=\"4\"/><g stroke=\"#2E4A62\" stroke-width=\"3\" stroke-linecap=\"round\"><line x1=\"230\" y1=\"58\" x2=\"248\" y2=\"58\"/><line x1=\"230\" y1=\"72\" x2=\"248\" y2=\"72\"/><line x1=\"244\" y1=\"50\" x2=\"234\" y2=\"80\"/></g><circle cx=\"275\" cy=\"47\" r=\"17\" fill=\"none\" stroke=\"#2E4A62\" stroke-width=\"4\"/><circle cx=\"275\" cy=\"81\" r=\"17\" fill=\"none\" stroke=\"#2E4A62\" stroke-width=\"4\"/><path d=\"M228,106 L246,124 M246,106 L228,124\" stroke=\"#E8604C\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "À esquerda, um quadrado e um círculo com setas nos dois sentidos e um visto verde. À direita, um círculo, um sinal de diferente e o número 8 feito de dois círculos, com um xis vermelho.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Figura 4: O quadrado pode virar um círculo, mas um círculo não pode virar um 8*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Mas nem toda figura pode virar outra. Para transformar um círculo no número 8, precisaríamos colar dois pontos da linha. Então um círculo e um 8 não são homeomorfos.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "ec70ddaf-ccfb-4fcc-9353-c90718bb8b3b",
+         "prev": "e7a746e7-430e-4439-ae26-f5fc3e886791",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "ec70ddaf-ccfb-4fcc-9353-c90718bb8b3b",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "81e9393b-d5b6-4b04-91bd-417e943d3e97",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Vamos pensar!\n\nNa aula Praticando o método, concluímos que um círculo e um quadrado não têm exatamente a mesma forma.\n\nAgora aprendemos que, com um homeomorfismo, um quadrado pode virar um círculo.\n\nEsse novo conhecimento quer dizer que a nossa primeira conclusão não serviu para nada?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "ab1ece06-6faa-43e7-bf51-d5a9a27a938a",
+         "prev": "41ba1e19-a851-46e3-82c1-2a5c0e4b7753",
+         "jumpTo": "",
+         "answer": "no",
+         "score": 2
+      },
+      {
+         "id": "ab1ece06-6faa-43e7-bf51-d5a9a27a938a",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "5495e930-b686-42f2-b56c-30531524a3cd",
+               "text": "Weisstein, Eric W.",
+               "page": "https://mathworld.wolfram.com/Homeomorphism.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "5",
+                  "day": "30"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "81e9393b-d5b6-4b04-91bd-417e943d3e97",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### As duas estão certas!\n\nA nossa primeira conclusão não foi inútil. Ela continua verdadeira: um quadrado tem cantos e um círculo não tem.\n\nO que mudou foi a **pergunta** que fizemos:\n\n**Eles têm exatamente a mesma forma?** Não.\n\n**Um pode virar o outro, pouco a pouco, sem rasgar nem colar?** Sim.\n\nO novo conhecimento não apagou o antigo. Ele acrescentou um novo jeito de olhar, e o nosso círculo do conhecimento cresceu, como na Figura 1.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "4de3d966-abc9-4c6a-9144-e4997e58b37c",
+         "prev": "ec70ddaf-ccfb-4fcc-9353-c90718bb8b3b",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "4de3d966-abc9-4c6a-9144-e4997e58b37c",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "3b95809f-e017-4f2c-9c30-bc3db69ce7c5",
+               "text": "Platão, pp. 15",
+               "page": "https://archive.org/details/dialoguescontain00platuoft/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "5495e930-b686-42f2-b56c-30531524a3cd",
+               "text": "Weisstein, Eric W.",
+               "page": "https://mathworld.wolfram.com/Homeomorphism.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "5",
+                  "day": "30"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "81e9393b-d5b6-4b04-91bd-417e943d3e97",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusão\n\nNesta aula, vimos que aquilo que sabemos pode mudar com o tempo. Há muito tempo, as pessoas viam um círculo e um quadrado como totalmente diferentes. Mais tarde, os matemáticos descobriram que um quadrado pode virar um círculo, pouco a pouco.\n\nSaber que o conhecimento pode mudar não deixa as nossas conclusões mais fracas. As nossas conclusões são fortes porque combinam com os fatos que conhecemos hoje. E, como aceitamos que elas podem mudar, a porta continua aberta para aprender ainda mais.\n\nÉ assim que o método científico permite a correção: mantemos uma conclusão enquanto os fatos concordam com ela, e a melhoramos quando descobrimos algo novo.\n\nAssim como Sócrates, vamos continuar aprendendo!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "ab1ece06-6faa-43e7-bf51-d5a9a27a938a",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      }
+   ]
+}

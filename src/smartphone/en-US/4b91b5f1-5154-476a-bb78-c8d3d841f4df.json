@@ -1,0 +1,503 @@
+{
+   "title": "Practicing Method",
+   "index": "physics",
+   "sources": [
+      "a86f373e-c908-4796-8a96-427ba5d4c889"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1797200000"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "f95d3613-1b59-4324-b2c1-10fb06192d14",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Let Us Practice!\n\nIn the class The Method, we learned that Francis Bacon used three steps to discover things:\n\n**1. Describe:** look carefully and write down what you see.\n\n**2. Organize:** put what you saw in a table.\n\n**3. Keep or reject:** use the table to decide if an idea agrees with the facts.\n\nNow it is your turn to be a scientist! Take a sheet of paper and a pencil. Draw a circle by going around the bottom of a cup or a coin. Then, with a ruler, draw a square: four straight sides, all the same size. Put a dot in the middle of each figure, as in Figure 1.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 300 130\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"80\" cy=\"65\" r=\"50\" fill=\"#4A90C8\" stroke=\"#2E4A62\" stroke-width=\"4\"/><rect x=\"170\" y=\"15\" width=\"100\" height=\"100\" fill=\"#E8604C\" stroke=\"#2E4A62\" stroke-width=\"4\"/><circle cx=\"80\" cy=\"65\" r=\"4\" fill=\"#2E4A62\"/><circle cx=\"220\" cy=\"65\" r=\"4\" fill=\"#2E4A62\"/></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "A blue circle and a red square side by side, each with a dot in the middle.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Figure 1: A circle and a square*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Some people may think: **a circle and a square have exactly the same shape.** After all, both are flat figures and both have a middle point!\n\nIs that true? Let us not guess. Let us test it with the method, one step per screen.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "df166c8b-a232-4dbb-a602-d7d7eb89d8f4",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "df166c8b-a232-4dbb-a602-d7d7eb89d8f4",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Step 1: Describe the Facts\n\nIn this step, we only look and write. We do not decide anything yet.\n\nLook at your circle and your square and answer on your paper:\n\n**Corners:** a corner is a pointy tip, where two straight lines meet. How many corners does each figure have?\n\n**Straight sides:** how many straight lines does each figure have?\n\n**From the middle to the edge:** put your ruler on the dot in the middle and measure until the edge. Do it in different directions, as in Figure 2.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 300 130\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"80\" cy=\"65\" r=\"50\" fill=\"#DCEBF6\" stroke=\"#2E4A62\" stroke-width=\"3\"/><g stroke=\"#2E7D32\" stroke-width=\"3\" stroke-dasharray=\"6,4\"><line x1=\"80\" y1=\"65\" x2=\"130\" y2=\"65\"/><line x1=\"80\" y1=\"65\" x2=\"80\" y2=\"15\"/><line x1=\"80\" y1=\"65\" x2=\"115.4\" y2=\"100.4\"/></g><circle cx=\"80\" cy=\"65\" r=\"4\" fill=\"#2E4A62\"/><rect x=\"170\" y=\"15\" width=\"100\" height=\"100\" fill=\"#FBE0DB\" stroke=\"#2E4A62\" stroke-width=\"3\"/><line x1=\"220\" y1=\"65\" x2=\"270\" y2=\"65\" stroke=\"#2E7D32\" stroke-width=\"3\" stroke-dasharray=\"6,4\"/><line x1=\"220\" y1=\"65\" x2=\"270\" y2=\"115\" stroke=\"#F29B3B\" stroke-width=\"3\" stroke-dasharray=\"6,4\"/><g fill=\"#E8604C\"><circle cx=\"170\" cy=\"15\" r=\"5\"/><circle cx=\"270\" cy=\"15\" r=\"5\"/><circle cx=\"170\" cy=\"115\" r=\"5\"/><circle cx=\"270\" cy=\"115\" r=\"5\"/></g><circle cx=\"220\" cy=\"65\" r=\"4\" fill=\"#2E4A62\"/></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "A circle with three equal dashed lines from the middle to the edge, and a square with its four corners marked, a short dashed line from the middle to a side and a longer one to a corner.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Figure 2: Measuring from the middle to the edge*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "What did you find? In the circle, all the measures are the same (green lines). In the square, going to the middle of a side is short (green line), but going to a corner is longer (orange line).",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "aa5705b6-9ba3-4e4f-97e4-e6df894e6434",
+         "prev": "f95d3613-1b59-4324-b2c1-10fb06192d14",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "aa5705b6-9ba3-4e4f-97e4-e6df894e6434",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Step 1: Check Your Notes\n\nBefore going to the next step, look again at what you wrote on your paper.\n\nRemember: a corner is a pointy tip, where two straight lines meet. The square has four of them, one at each end of its sides.\n\nNow follow the edge of your circle with your finger, all the way around. Did you find any pointy tip?\n\nDoes the circle have corners like the square?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "5197dd4b-4e47-40c1-a5a6-54abae5142dc",
+         "prev": "df166c8b-a232-4dbb-a602-d7d7eb89d8f4",
+         "jumpTo": "",
+         "answer": "no",
+         "score": 2
+      },
+      {
+         "id": "5197dd4b-4e47-40c1-a5a6-54abae5142dc",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Step 2: Organize in a Table\n\nA table helps us see everything at the same time. Each line is one fact. One column is for the circle, and the other column is for the square.\n\nCompare Table 1 with what you wrote on your paper.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><table style=\"margin:0 auto;border-collapse:collapse;\"><tr><th colspan=\"3\" style=\"border:1px solid #333333;padding:6px 8px;font-weight:bold;background-color:#E0E0E0;text-align:center;\">The Circle and the Square</th></tr><tr><th style=\"border:1px solid #333333;padding:6px 8px;font-weight:bold;background-color:#E0E0E0;\">Fact</th><th style=\"border:1px solid #333333;padding:6px 8px;font-weight:bold;background-color:#E0E0E0;\">Circle</th><th style=\"border:1px solid #333333;padding:6px 8px;font-weight:bold;background-color:#E0E0E0;\">Square</th></tr><tr><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#E8F5E9;font-weight:bold;\">Corners (pointy tips)</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#E8F5E9;\">0</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#E8F5E9;\">4</td></tr><tr><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#ECEFF1;font-weight:bold;\">Straight sides</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#ECEFF1;\">0</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#ECEFF1;\">4</td></tr><tr><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#FFF8E1;font-weight:bold;\">Curved line</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#FFF8E1;\">Yes, all around</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#FFF8E1;\">No</td></tr><tr><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#E3F2FD;font-weight:bold;\">From the middle to the edge</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#E3F2FD;\">Always the same</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#E3F2FD;\">Short to the sides, long to the corners</td></tr><tr><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#FCE4EC;font-weight:bold;\">Rolls on the table (cut out of paper)</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#FCE4EC;\">Yes</td><td style=\"border:1px solid #333333;padding:6px 8px;text-align:left;vertical-align:top;background-color:#FCE4EC;\">No</td></tr></table></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": true,
+               "imgdesc": "Table 1: The facts of the circle and the square",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Table 1: The facts of the circle and the square*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "b9627b0e-c798-4f2d-8138-969b2835145a",
+         "prev": "aa5705b6-9ba3-4e4f-97e4-e6df894e6434",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "b9627b0e-c798-4f2d-8138-969b2835145a",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Step 2: Read the Table\n\nNow read Table 1 one line at a time, from top to bottom. In each line, ask yourself: are the circle and the square equal or different?\n\nTip: if you do not remember the table, press Previous to see it again, or look at the notes on your paper.\n\nIs there at least one line where the circle and the square are different?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "bcd472d3-5b48-4293-9bda-7945216ddc84",
+         "prev": "5197dd4b-4e47-40c1-a5a6-54abae5142dc",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2
+      },
+      {
+         "id": "bcd472d3-5b48-4293-9bda-7945216ddc84",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Step 3: Keep or Reject\n\nNow it is time to decide. Remember the idea we wanted to test:\n\n**a circle and a square have exactly the same shape.**\n\nThink of it like this: if two things are exactly the same, they must be equal in **every** line of the table. If they are different in just **one** line, they are not exactly the same.\n\nFor example, two twins can look very much alike. But if one has short hair and the other has long hair, they are not exactly the same!\n\nLook at Table 1 again. With everything we learned in this class, should we keep the idea that a circle and a square have exactly the same shape?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "334ba1b3-967a-47b2-8195-eedb66005c3e",
+         "prev": "b9627b0e-c798-4f2d-8138-969b2835145a",
+         "jumpTo": "",
+         "answer": "no",
+         "score": 2
+      },
+      {
+         "id": "334ba1b3-967a-47b2-8195-eedb66005c3e",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Different, but Related\n\nThe method showed us that a circle and a square are not the same. But they are still good friends! Look at Figure 3.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 300 220\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"10\" width=\"80\" height=\"80\" fill=\"#FBE0DB\" stroke=\"#2E4A62\" stroke-width=\"3\"/><circle cx=\"85\" cy=\"50\" r=\"40\" fill=\"#4A90C8\" fill-opacity=\"0.85\" stroke=\"#2E4A62\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"50\" r=\"40\" fill=\"#DCEBF6\" stroke=\"#2E4A62\" stroke-width=\"3\"/><rect x=\"186.7\" y=\"21.7\" width=\"56.6\" height=\"56.6\" fill=\"#E8604C\" fill-opacity=\"0.85\" stroke=\"#2E4A62\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"165\" r=\"40\" fill=\"#FFFFFF\" stroke=\"#2E4A62\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><polygon points=\"78.3,193.3 21.7,193.3 21.7,136.7 78.3,136.7\" fill=\"#E8604C\" fill-opacity=\"0.85\" stroke=\"#2E4A62\" stroke-width=\"2.5\"/><text x=\"50\" y=\"171\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#FFFFFF\">4</text><circle cx=\"150\" cy=\"165\" r=\"40\" fill=\"#FFFFFF\" stroke=\"#2E4A62\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><polygon points=\"190.0,165.0 178.3,193.3 150.0,205.0 121.7,193.3 110.0,165.0 121.7,136.7 150.0,125.0 178.3,136.7\" fill=\"#F29B3B\" fill-opacity=\"0.85\" stroke=\"#2E4A62\" stroke-width=\"2.5\"/><text x=\"150\" y=\"171\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#FFFFFF\">8</text><circle cx=\"250\" cy=\"165\" r=\"40\" fill=\"#FFFFFF\" stroke=\"#2E4A62\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><polygon points=\"290.0,165.0 287.0,180.3 278.3,193.3 265.3,202.0 250.0,205.0 234.7,202.0 221.7,193.3 213.0,180.3 210.0,165.0 213.0,149.7 221.7,136.7 234.7,128.0 250.0,125.0 265.3,128.0 278.3,136.7 287.0,149.7\" fill=\"#2E7D32\" fill-opacity=\"0.85\" stroke=\"#2E4A62\" stroke-width=\"2.5\"/><text x=\"250\" y=\"171\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#FFFFFF\">16</text></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Top, a circle inside a square and a square inside a circle; bottom, figures with 4, 8 and 16 sides, each inside a dashed circle.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Figure 3: The circle and the square together*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "**Top left:** a circle fits just right inside a square. It touches the middle of each of the four sides.\n\n**Top right:** a square also fits just right inside a circle. Its four corners touch the circle.\n\n**Bottom:** inside a circle, we can draw a figure with 4 sides (a square), with 8 sides or with 16 sides. Look: the more sides the figure has, the more it looks like a circle!\n\nMore than 2,000 years ago, a Greek thinker named Archimedes used figures with many sides, like these, to measure the circle.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "dfa03d2d-4b4d-4acb-9ef4-58c59340e643",
+         "prev": "bcd472d3-5b48-4293-9bda-7945216ddc84",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      },
+      {
+         "id": "dfa03d2d-4b4d-4acb-9ef4-58c59340e643",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusion\n\nCongratulations! You used the three steps of the method:\n\n**1.** You described the circle and the square.\n\n**2.** You organized the facts in a table.\n\n**3.** You rejected the idea that they have exactly the same shape.\n\nBut being different does not mean having nothing in common: a circle fits inside a square, a square fits inside a circle, and figures with many sides look more and more like a circle.\n\nDid you notice something important? We started with an idea, and the facts showed us that it was wrong. That is not a problem: it is how science works! The scientific method accepts being corrected. We keep an idea while the facts agree with it, and we change it when new facts show something different.\n\nIn the next class, we are going to learn how the method allows this correction.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "334ba1b3-967a-47b2-8195-eedb66005c3e",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1
+      }
+   ]
+}

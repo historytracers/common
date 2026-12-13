@@ -1,0 +1,278 @@
+{
+   "title": "Which Method?",
+   "index": "physics",
+   "sources": [
+      "a86f373e-c908-4796-8a96-427ba5d4c889"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1797100000"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "3f1c2251-d2fa-4dd7-9f80-b5e2442bdee1",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Why Does It Happen?\n\nEvery day, we ask questions about what happens around us. Why does it rain? Why does a flower have colors? Our answer to a \"why?\" is called an **explanation**.\n\nSome explanations sound nice, but when we test them, they turn out to be wrong. Other explanations pass every test, again and again.\n\nSo, how can we know if an explanation is really good? In this class, we will find out.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "a10ca1ce-fa86-4a6d-94a5-1828975d9b5e",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "a10ca1ce-fa86-4a6d-94a5-1828975d9b5e",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Is It True Because It Is Written?\n\nImagine that someone writes in a notebook: \"The Moon is made of cheese.\"",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 240 170\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:220px\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"170\" rx=\"16\" fill=\"#1B2A4A\"/><circle cx=\"28\" cy=\"26\" r=\"2\" fill=\"#FFFFFF\"/><circle cx=\"210\" cy=\"34\" r=\"2.5\" fill=\"#FFFFFF\"/><circle cx=\"200\" cy=\"140\" r=\"2\" fill=\"#FFFFFF\"/><circle cx=\"40\" cy=\"132\" r=\"1.5\" fill=\"#FFFFFF\"/><circle cx=\"58\" cy=\"70\" r=\"1.5\" fill=\"#FFFFFF\"/><circle cx=\"186\" cy=\"88\" r=\"1.5\" fill=\"#FFFFFF\"/><circle cx=\"120\" cy=\"85\" r=\"70\" fill=\"#F4F1DE\" fill-opacity=\"0.15\"/><circle cx=\"120\" cy=\"85\" r=\"60\" fill=\"#F4F1DE\" stroke=\"#D9D3B5\" stroke-width=\"3\"/><circle cx=\"96\" cy=\"64\" r=\"12\" fill=\"#DCD5B2\"/><circle cx=\"146\" cy=\"100\" r=\"16\" fill=\"#DCD5B2\"/><circle cx=\"108\" cy=\"118\" r=\"8\" fill=\"#DCD5B2\"/><circle cx=\"150\" cy=\"58\" r=\"7\" fill=\"#DCD5B2\"/><circle cx=\"84\" cy=\"98\" r=\"5\" fill=\"#DCD5B2\"/><circle cx=\"126\" cy=\"80\" r=\"4\" fill=\"#DCD5B2\"/></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Drawing of the full Moon in the night sky.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "The sentence is written, but writing it does not make it true. Anyone can write anything!\n\nTo understand nature, writing is not enough. We need a way to check if an idea is true. A way of checking, with clear steps, is called a **method**.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "bbca1a16-5f08-4920-b2b4-b7ead2e61efe",
+         "prev": "3f1c2251-d2fa-4dd7-9f80-b5e2442bdee1",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "bbca1a16-5f08-4920-b2b4-b7ead2e61efe",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Let Us Think!\n\nA very old book says that heavy stones float in the air when nobody is looking at them.\n\nBefore answering, think: did anyone check it? Can we check it ourselves?\n\nIs reading this in a book enough to be sure that it is true?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "4706c067-f6a4-4a0e-a2b6-1f9ed8a29221",
+         "prev": "a10ca1ce-fa86-4a6d-94a5-1828975d9b5e",
+         "jumpTo": "",
+         "answer": "no",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "4706c067-f6a4-4a0e-a2b6-1f9ed8a29221",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### A Method Is Like a Recipe\n\nA method is a set of clear steps that anybody can follow and check. A cake recipe is a good example.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 240 170\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:220px\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"240\" height=\"170\" rx=\"16\" fill=\"#FFF4E6\"/><ellipse cx=\"120\" cy=\"148\" rx=\"92\" ry=\"10\" fill=\"#D6D6D6\"/><rect x=\"48\" y=\"96\" width=\"144\" height=\"50\" rx=\"8\" fill=\"#C98B4F\"/><rect x=\"48\" y=\"114\" width=\"144\" height=\"8\" fill=\"#F6D7E0\"/><circle cx=\"70\" cy=\"134\" r=\"3\" fill=\"#E85D75\"/><circle cx=\"100\" cy=\"104\" r=\"3\" fill=\"#5DADE2\"/><circle cx=\"132\" cy=\"136\" r=\"3\" fill=\"#F4D03F\"/><circle cx=\"168\" cy=\"106\" r=\"3\" fill=\"#58D68D\"/><rect x=\"60\" y=\"62\" width=\"120\" height=\"38\" rx=\"8\" fill=\"#D9A066\"/><path d=\"M58,72 Q58,58 72,58 L168,58 Q182,58 182,72 L182,76 Q176,86 170,76 Q164,88 156,76 Q150,86 142,76 Q136,90 128,76 Q122,86 114,76 Q108,88 100,76 Q94,86 86,76 Q80,88 72,76 Q66,86 58,76Z\" fill=\"#F8C8D8\"/><rect x=\"115\" y=\"32\" width=\"10\" height=\"26\" rx=\"2\" fill=\"#6FA8DC\"/><path d=\"M120,14 Q129,25 120,31 Q111,25 120,14Z\" fill=\"#F6B026\"/></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Drawing of a cake with a candle.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "The recipe tells us which ingredients to use, how much of each one, and what to do in each step: mix, pour into a pan, and bake for a certain time.\n\nThe recipe does not ask us to believe it. It shows us exactly what to do.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "6f0bdc5a-4a5a-4a07-8377-eeba426b0753",
+         "prev": "bbca1a16-5f08-4920-b2b4-b7ead2e61efe",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "6f0bdc5a-4a5a-4a07-8377-eeba426b0753",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Anyone Can Check It\n\nTake a recipe and try it yourself. If you follow every step and the cake turns out as the recipe promised, the recipe is right.\n\nIf the cake does not turn out well, something must be checked: maybe a step is wrong, or an ingredient is missing.\n\nWhen many different people follow the same recipe and all of them bake the same cake, we can trust it. Nobody needs to believe the cook's word: everybody can see and taste the result!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "8894df9f-d2d7-480f-9460-7c306230c498",
+         "prev": "4706c067-f6a4-4a0e-a2b6-1f9ed8a29221",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "8894df9f-d2d7-480f-9460-7c306230c498",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusion\n\nIn this class, we learned that writing something is not enough to describe nature. Anyone can write anything!\n\nTo know if an explanation is good, we need a method: clear steps that anybody can follow to test the idea, just like a cake recipe.\n\nWhen many people follow the same steps and find the same result, we can trust the explanation. This is how science studies nature.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "6f0bdc5a-4a5a-4a07-8377-eeba426b0753",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
