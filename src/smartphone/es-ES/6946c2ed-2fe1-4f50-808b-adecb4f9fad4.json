@@ -1,0 +1,575 @@
+{
+   "title": "El método",
+   "index": "physics",
+   "sources": [
+      "a86f373e-c908-4796-8a96-427ba5d4c889"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1797200000"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "428541af-c37b-4cbd-85c8-249f4fd17412",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Un método para descubrir\n\n¿Cómo podemos estar seguros de que una explicación es buena? Algunas explicaciones parecen correctas, pero fallan cuando las ponemos a prueba. Otras superan todas las pruebas que hacemos.\n\nFrancis Bacon fue un filósofo y abogado inglés, nacido el <htdate0> y fallecido el <htdate1>. En <htdate2>, publicó un libro llamado *Novum Organum*, que significa \"Nuevo Instrumento\". En él, describió un método para estudiar la naturaleza observando los hechos con cuidado, en lugar de adivinar o simplemente repetir lo que decían personas famosas.\n\nHoy lo llamamos método baconiano. En esta clase, vamos a aprenderlo paso a paso y a usarlo en experimentos que puedes hacer en casa.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "1561",
+                     "month": "1",
+                     "day": "22"
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "1626",
+                     "month": "4",
+                     "day": "9"
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "1620",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "a43fd9a9-846b-44f9-b40f-719274306aec",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "a43fd9a9-846b-44f9-b40f-719274306aec",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Los tres pasos\n\nAntes de empezar, Bacon pedía que dejáramos de lado nuestros prejuicios, es decir, lo que creemos que ya sabemos. Después, seguimos tres pasos, mostrados en la Figura 1.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 300 112\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"6\" width=\"86\" height=\"100\" rx=\"12\" fill=\"#E3F2FD\"/><circle cx=\"18\" cy=\"22\" r=\"11\" fill=\"#3F8FBF\"/><text x=\"18\" y=\"27\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#FFFFFF\">1</text><path d=\"M22,52 Q45,34 68,52 Q45,70 22,52Z\" fill=\"#FFFFFF\" stroke=\"#2E4A62\" stroke-width=\"2.5\"/><circle cx=\"45\" cy=\"52\" r=\"8\" fill=\"#3F8FBF\"/><circle cx=\"45\" cy=\"52\" r=\"4\" fill=\"#1B2A38\"/><rect x=\"24\" y=\"74\" width=\"42\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#2E4A62\" stroke-width=\"2\"/><g stroke=\"#2E4A62\" stroke-width=\"2\" stroke-linecap=\"round\"><line x1=\"30\" y1=\"82\" x2=\"60\" y2=\"82\"/><line x1=\"30\" y1=\"88\" x2=\"56\" y2=\"88\"/><line x1=\"30\" y1=\"94\" x2=\"50\" y2=\"94\"/></g><polygon points=\"92,52 102,56 92,60\" fill=\"#F29B3B\"/><rect x=\"107\" y=\"6\" width=\"86\" height=\"100\" rx=\"12\" fill=\"#FFF8E1\"/><circle cx=\"123\" cy=\"22\" r=\"11\" fill=\"#F29B3B\"/><text x=\"123\" y=\"27\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#FFFFFF\">2</text><rect x=\"117\" y=\"38\" width=\"66\" height=\"60\" fill=\"#FFFFFF\" stroke=\"#2E4A62\" stroke-width=\"2\"/><g stroke=\"#2E4A62\" stroke-width=\"2\"><line x1=\"117\" y1=\"58\" x2=\"183\" y2=\"58\"/><line x1=\"117\" y1=\"78\" x2=\"183\" y2=\"78\"/><line x1=\"139\" y1=\"38\" x2=\"139\" y2=\"98\"/></g><path d=\"M122,48 L126,52 L134,44\" fill=\"none\" stroke=\"#4CAF50\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M123,63 L133,73 M133,63 L123,73\" stroke=\"#E85D75\" stroke-width=\"3\" stroke-linecap=\"round\"/><g fill=\"#F29B3B\"><rect x=\"122\" y=\"90\" width=\"3\" height=\"5\"/><rect x=\"127\" y=\"86\" width=\"3\" height=\"9\"/><rect x=\"132\" y=\"82\" width=\"3\" height=\"13\"/></g><g stroke=\"#9DB2C3\" stroke-width=\"2\" stroke-linecap=\"round\"><line x1=\"145\" y1=\"48\" x2=\"176\" y2=\"48\"/><line x1=\"145\" y1=\"68\" x2=\"170\" y2=\"68\"/><line x1=\"145\" y1=\"88\" x2=\"174\" y2=\"88\"/></g><polygon points=\"197,52 207,56 197,60\" fill=\"#F29B3B\"/><rect x=\"212\" y=\"6\" width=\"86\" height=\"100\" rx=\"12\" fill=\"#E8F5E9\"/><circle cx=\"228\" cy=\"22\" r=\"11\" fill=\"#4CAF50\"/><text x=\"228\" y=\"27\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#FFFFFF\">3</text><circle cx=\"255\" cy=\"50\" r=\"17\" fill=\"#4CAF50\"/><path d=\"M246,50 L253,57 L265,43\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"255\" cy=\"88\" r=\"12\" fill=\"#E85D75\"/><path d=\"M249,82 L261,94 M261,82 L249,94\" stroke=\"#FFFFFF\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Tres paneles: 1, un ojo y un cuaderno; 2, una tabla con una marca de verificación, una cruz y barras crecientes; 3, una marca verde y una cruz roja.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Figura 1: Los tres pasos del método baconiano*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "**1. Describir:** observa con atención y anota los hechos que ves.\n\n**2. Organizar:** coloca los hechos en una tabla con tres grupos: cuando lo que estudiamos está presente, cuando está ausente y cuando aparece con más o menos fuerza.\n\n**3. Mantener o rechazar:** mirando la tabla, rechaza lo que no tiene relación con lo que estudiamos y mantén lo que sí la tiene.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "617f44da-f527-4b7b-aafb-7b4199e8974d",
+         "prev": "428541af-c37b-4cbd-85c8-249f4fd17412",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "617f44da-f527-4b7b-aafb-7b4199e8974d",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Paso 1: Describir los hechos\n\n¡Vamos a usar el método con una caja! Busca una caja pequeña y tres objetos que quepan dentro, por ejemplo un trozo de algodón, un frijol y una piedrita.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><svg viewBox=\"0 0 260 130\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%;height:auto;max-width:300px\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"130\" rx=\"14\" fill=\"#FFF8E1\"/><rect x=\"70\" y=\"42\" width=\"120\" height=\"74\" rx=\"4\" fill=\"#C98B4E\" stroke=\"#6D4426\" stroke-width=\"3\"/><path d=\"M64,42 L196,42 L190,28 L70,28Z\" fill=\"#DDA463\" stroke=\"#6D4426\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g fill=\"#FFFFFF\" stroke=\"#B0BEC5\" stroke-width=\"1.5\"><circle cx=\"94\" cy=\"92\" r=\"8\"/><circle cx=\"104\" cy=\"88\" r=\"9\"/><circle cx=\"112\" cy=\"94\" r=\"7\"/></g><ellipse cx=\"135\" cy=\"96\" rx=\"8\" ry=\"5\" fill=\"#8B4A2B\"/><path d=\"M154,102 L158,88 L170,84 L178,94 L172,104Z\" fill=\"#8A949E\" stroke=\"#5A6B7B\" stroke-width=\"2\" stroke-linejoin=\"round\"/><g fill=\"none\" stroke=\"#3F8FBF\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M200,62 Q208,78 200,94\"/><path d=\"M212,54 Q224,78 212,102\"/><path d=\"M224,46 Q240,78 224,110\"/><path d=\"M60,62 Q52,78 60,94\"/><path d=\"M48,54 Q36,78 48,102\"/></g></svg></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Una caja de cartón con un trozo de algodón, un frijol y una piedra dentro, y ondas de sonido saliendo de ella.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Figura 2: La caja ruidosa*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Antes de agitarla, escribe en una hoja de papel el ruido que esperas de cada objeto, con un número del 1 (bajo) al 3 (alto):\n\nAlgodón: muy bajo - 1\nFrijol: medio - 2\nPiedra: alto - 3\n\nEsta suposición se llama predicción. Ahora coloca un objeto cada vez dentro de la caja, ciérrala y agítala. Escucha con atención y anota lo que realmente oíste. ¡Agita también la caja vacía!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "b93bf8d7-0210-4875-a091-fb74ac66e753",
+         "prev": "a43fd9a9-846b-44f9-b40f-719274306aec",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "b93bf8d7-0210-4875-a091-fb74ac66e753",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Paso 2: Organizar en una tabla\n\nAhora organizamos lo que oímos en una tabla con los tres grupos de Bacon, como en la Tabla 1.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><table style=\"margin:0 auto;border-collapse:collapse;\"><tr><th colspan=\"2\" style=\"border:1px solid #333333;padding:6px 10px;font-weight:bold;background-color:#E0E0E0;text-align:center;\">La caja ruidosa</th></tr><tr><th style=\"border:1px solid #333333;padding:6px 10px;font-weight:bold;background-color:#E0E0E0;\">Grupo</th><th style=\"border:1px solid #333333;padding:6px 10px;font-weight:bold;background-color:#E0E0E0;\">Lo que oímos</th></tr><tr><td style=\"border:1px solid #333333;padding:6px 10px;text-align:left;vertical-align:top;background-color:#E8F5E9;font-weight:bold;\">Presente (hay ruido)</td><td style=\"border:1px solid #333333;padding:6px 10px;text-align:left;vertical-align:top;background-color:#E8F5E9;\">Frijol y piedra</td></tr><tr><td style=\"border:1px solid #333333;padding:6px 10px;text-align:left;vertical-align:top;background-color:#ECEFF1;font-weight:bold;\">Ausente (sin ruido)</td><td style=\"border:1px solid #333333;padding:6px 10px;text-align:left;vertical-align:top;background-color:#ECEFF1;\">Caja vacía</td></tr><tr><td style=\"border:1px solid #333333;padding:6px 10px;text-align:left;vertical-align:top;background-color:#FFF8E1;font-weight:bold;\">Más o menos (grados)</td><td style=\"border:1px solid #333333;padding:6px 10px;text-align:left;vertical-align:top;background-color:#FFF8E1;\">Algodón: muy bajo. Frijol: medio. Piedra: alto.</td></tr></table></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": true,
+               "imgdesc": "Tabla 1: Los hechos de la caja ruidosa",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Tabla 1: Los hechos de la caja ruidosa*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Compara la tabla con tu predicción. ¿Acertaste?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "7a83a063-8928-4aec-99fb-31805a847a21",
+         "prev": "617f44da-f527-4b7b-aafb-7b4199e8974d",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "7a83a063-8928-4aec-99fb-31805a847a21",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Paso 3: Mantener o rechazar\n\nVamos a mirar la Tabla 1 y hacer preguntas.\n\n¿Importa el color? Un frijol blanco y un frijol negro hacen el mismo ruido, así que rechazamos el color.\n\n¿Importa la dureza del objeto? El algodón blando es silencioso y la piedra dura es ruidosa, ¡así que lo mantenemos!\n\nNuestra conclusión: los objetos más duros y más pesados hacen más ruido cuando los agitamos dentro de la caja.\n\nPara estar seguros, repite el experimento con otros objetos, como un grano de arroz, una cucharada de azúcar y un trozo de papel arrugado. Si los resultados coinciden con tu predicción, tu idea se vuelve más fuerte. Si no coinciden, ¡es hora de volver a pensar!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "346fd104-797f-4121-a0bb-09cfb4044062",
+         "prev": "b93bf8d7-0210-4875-a091-fb74ac66e753",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "346fd104-797f-4121-a0bb-09cfb4044062",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "4d2fb282-dab9-4d6e-8bf2-d679338020c7",
+               "text": "Lorch, R. (2026)",
+               "page": "https://www.britannica.com/biography/Ibn-al-Haytham",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "8",
+                  "day": "3"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### La habitación de Ibn al-Haytham, paso a paso\n\nEn la clase La visión de Ibn al-Haytham, apagamos la luz de una habitación para probar su idea. ¡Vamos a organizar ese experimento con los pasos de Bacon!\n\n**Paso 1 - Describir:** en una habitación cerrada con la luz apagada, no podemos ver nada, ni siquiera con los ojos bien abiertos. Con la luz encendida, vemos la cama, las paredes y todo lo demás.\n\n**Paso 2 - Organizar:** escribimos los hechos en la Tabla 2.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<div><table style=\"margin:0 auto;border-collapse:collapse;\"><tr><th colspan=\"2\" style=\"border:1px solid #333333;padding:6px 10px;font-weight:bold;background-color:#E0E0E0;text-align:center;\">La luz en la habitación</th></tr><tr><th style=\"border:1px solid #333333;padding:6px 10px;font-weight:bold;background-color:#E0E0E0;\">Grupo</th><th style=\"border:1px solid #333333;padding:6px 10px;font-weight:bold;background-color:#E0E0E0;\">Lo que vemos</th></tr><tr><td style=\"border:1px solid #333333;padding:6px 10px;text-align:left;vertical-align:top;background-color:#E8F5E9;font-weight:bold;\">Presente (luz encendida)</td><td style=\"border:1px solid #333333;padding:6px 10px;text-align:left;vertical-align:top;background-color:#E8F5E9;\">Vemos todo, con todos sus colores.</td></tr><tr><td style=\"border:1px solid #333333;padding:6px 10px;text-align:left;vertical-align:top;background-color:#ECEFF1;font-weight:bold;\">Ausente (luz apagada)</td><td style=\"border:1px solid #333333;padding:6px 10px;text-align:left;vertical-align:top;background-color:#ECEFF1;\">No vemos nada, ni siquiera con los ojos abiertos.</td></tr><tr><td style=\"border:1px solid #333333;padding:6px 10px;text-align:left;vertical-align:top;background-color:#FFF8E1;font-weight:bold;\">Más o menos (cortina entreabierta)</td><td style=\"border:1px solid #333333;padding:6px 10px;text-align:left;vertical-align:top;background-color:#FFF8E1;\">Vemos un poco, y los colores parecen apagados.</td></tr></table></div>",
+               "source": [],
+               "date_time": null,
+               "isTable": true,
+               "imgdesc": "Tabla 2: Los hechos de la habitación",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Tabla 2: Los hechos de la habitación*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "**Paso 3 - Mantener o rechazar:** nuestros ojos eran los mismos en todas las filas de la tabla, así que rechazamos la idea de que los ojos envían rayos. Lo que cambió fue la luz, así que la mantenemos: vemos gracias a la luz que los objetos reflejan hacia nuestros ojos, tal como decía Ibn al-Haytham.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "10d3bf4a-238b-409c-a4a7-df8e1a960416",
+         "prev": "7a83a063-8928-4aec-99fb-31805a847a21",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "10d3bf4a-238b-409c-a4a7-df8e1a960416",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "4d2fb282-dab9-4d6e-8bf2-d679338020c7",
+               "text": "Lorch, R. (2026)",
+               "page": "https://www.britannica.com/biography/Ibn-al-Haytham",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "8",
+                  "day": "3"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¡Vamos a pensar!\n\nIbn al-Haytham vivió más de 500 años antes que Francis Bacon. Aun así, anotaba lo que observaba, describía sus experimentos paso a paso y rechazaba las ideas que sus experimentos no confirmaban.\n\n¿Podemos decir que Ibn al-Haytham ya usaba pasos parecidos a los del método baconiano?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "ee9aa31e-fa1e-41a6-95cf-b60410b5f50d",
+         "prev": "346fd104-797f-4121-a0bb-09cfb4044062",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "ee9aa31e-fa1e-41a6-95cf-b60410b5f50d",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a8eff431-07fc-4e9f-8654-5d144783218c",
+               "text": "Britannica Editors (2020)",
+               "page": "https://www.britannica.com/science/Baconian-method",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "4",
+                  "day": "17"
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "4d2fb282-dab9-4d6e-8bf2-d679338020c7",
+               "text": "Lorch, R. (2026)",
+               "page": "https://www.britannica.com/biography/Ibn-al-Haytham",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "8",
+                  "day": "3"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a86f373e-c908-4796-8a96-427ba5d4c889",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a86f373e-c908-4796-8a96-427ba5d4c889",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusión\n\nEl método baconiano tiene tres pasos: describir los hechos, organizarlos en una tabla y mantener o rechazar. Lo usaste con una caja ruidosa y con la luz de una habitación.\n\nIbn al-Haytham y Francis Bacon vivieron en lugares y épocas diferentes, pero ambos mostraron que aprendemos sobre la naturaleza observando y probando, y no solo creyendo.\n\nMás tarde, los científicos mejoraron el método con hipótesis: buenas suposiciones que ponemos a prueba con experimentos, como la predicción que escribiste antes de agitar la caja. Hoy, los científicos siguen compartiendo sus resultados, para que otras personas puedan repetir los experimentos y comprobarlos.\n\n¡Ahora tú también sabes investigar como un científico!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "10d3bf4a-238b-409c-a4a7-df8e1a960416",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
