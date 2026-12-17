@@ -1,5 +1,5 @@
 {
-   "title": "My hands",
+   "title": "My Hands",
    "index": "FirstStepsScreen",
    "sources": [
       "8afa1bd2-2d16-4224-a7c2-d02cb31dc69f"
@@ -161,7 +161,7 @@
          ],
          "text": [
             {
-               "text": "#### My name is...\n\nMost of us find it easier to work with things we know than with things we do not know. Because of that, we give names to our fingers, as shown below.",
+               "text": "#### My Name Is...\n\nMost of us find it easier to work with things we know than with things we do not know. Because of that, we give names to our fingers, as shown below.",
                "source": [],
                "date_time": null,
                "isTable": false,
