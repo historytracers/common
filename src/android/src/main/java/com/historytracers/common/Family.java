@@ -48,6 +48,9 @@ public class Family {
     @SerializedName("exercise_v2")
     public List<HTExercise> exercises;
 
+    @SerializedName("game_v2")
+    public List<HTGameDesc> gameV2;
+
     @SerializedName("date_time")
     public List<HTDate> dateTime;
 }
