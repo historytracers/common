@@ -374,6 +374,7 @@ type Family struct {
 	Type          string         `json:"type"`
 	Families      []FamilyBody   `json:"families"`
 	Exercises     []HTExercise   `json:"exercise_v2"`
+	GameV2        []HTGameDesc   `json:"game_v2,omitempty"`
 	DateTime      []HTDate       `json:"date_time"`
 }
 
