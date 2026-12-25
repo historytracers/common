@@ -17,6 +17,8 @@ public class FamilyPersonChild {
 
     public String name;
 
+    public String sex;
+
     @SerializedName("family_id")
     public String familyId;
 
