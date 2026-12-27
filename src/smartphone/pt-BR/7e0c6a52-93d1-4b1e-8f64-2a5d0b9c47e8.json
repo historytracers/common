@@ -1,0 +1,582 @@
+{
+   "title": "Qual fonte eu uso?",
+   "index": "literature_and_facts",
+   "sources": [
+      "sources"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798393245"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "592d33d5-9126-4090-bb04-9102934f3557",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "0eff7270-c6b4-4bab-b685-67d3c2970a93",
+               "text": "Library of Congress",
+               "page": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "sources",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=sources",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Um detetive da história\n\nImagine que você é um detetive. Você quer saber o que aconteceu há muito tempo, antes de seus avós nascerem. Você não estava lá, então precisa de pistas.\n\nTudo o que nos dá informação é chamado de **fonte**. Uma fonte pode ser uma pedra, uma carta, um livro ou um vídeo.\n\nPodemos confiar em todas da mesma maneira? Nesta aula, vamos descobrir quais fontes mais nos ajudam a construir a nossa história.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "e65cbfc2-6fa1-4642-acab-5f90ebd49784",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "e65cbfc2-6fa1-4642-acab-5f90ebd49784",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "0eff7270-c6b4-4bab-b685-67d3c2970a93",
+               "text": "Library of Congress",
+               "page": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "3ec8a96e-09c1-4241-891a-db9476761232",
+               "text": "Ajayi, V. O. (2017)",
+               "page": "https://www.researchgate.net/publication/320010397_Primary_Sources_of_Data_and_Secondary_Sources_of_Data",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2017",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "sources",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=sources",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Feita naquela época\n\nUma **fonte primária** vem diretamente da época que queremos conhecer. Ela foi feita por pessoas que estavam lá.\n\nVeja alguns exemplos:\n\n📜 Uma carta antiga ou um diário.\n\n👶 Um documento que diz quando uma pessoa nasceu.\n\n🏛️ Um papel escrito por um governo há muito tempo.\n\n🔬 Um resultado que um cientista encontrou e que outros cientistas podem testar de novo.\n\nEstas são as fontes mais confiáveis, porque ninguém precisou recontar a história antes de ela chegar até nós.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "fcb36bd6-a9a8-408c-b224-7b36e01d0db0",
+         "prev": "592d33d5-9126-4090-bb04-9102934f3557",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "fcb36bd6-a9a8-408c-b224-7b36e01d0db0",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "1e007481-9bd3-4a09-ad4d-6e812fe79641",
+               "text": "Parque Arqueológico de Copán",
+               "page": "https://ihah.hn/parque-arqueologico-copan/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "217bfbe4-4194-4fa1-bd0f-d44a9b783488",
+               "text": "Hutnick, Anastasia (2020)",
+               "page": "https://ahutnick.github.io/copanaltarqkings/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "sources",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=sources",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Uma pedra que conta uma história\n\nAlgumas fontes primárias são objetos. Um objeto feito por pessoas há muito tempo é chamado de **artefato arqueológico**. Pode ser um pote, uma ferramenta ou uma grande pedra, como o Altar Q:",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<img src=\"https://www.historytracers.org/images/Copan/CopanAltarGenealogy0.jpg\" />",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Um altar quadrado de pedra com reis esculpidos nos lados, sentados um ao lado do outro.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Imagem do Altar Q em Copán, Honduras. Foto tirada durante uma visita ao sítio.*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "O povo maia esculpiu este altar por volta do ano <htdate0>. Ele mostra 16 reis da cidade de Copán.\n\nO altar ainda está lá. Qualquer pessoa pode olhar para ele, medi-lo e estudá-lo. É por isso que um artefato é uma pista tão forte.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "776",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "4c8a3306-5f6e-4827-906d-5241d76cf9ee",
+         "prev": "e65cbfc2-6fa1-4642-acab-5f90ebd49784",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "4c8a3306-5f6e-4827-906d-5241d76cf9ee",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "2659babf-36dc-480f-a3d9-d37b8c4e1159",
+               "text": "Templeton A. R. (2013)",
+               "page": "https://doi.org/10.1016/j.shpsc.2013.04.010",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2013",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "sources",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=sources",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Uma pista dentro de você\n\nTambém existe uma fonte primária dentro do seu corpo: o **DNA**. Ele funciona como um pequenino livro de instruções que você recebeu dos seus pais.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<img src=\"https://www.historytracers.org/images/HistoryTracers/DNA.png\" />",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Desenho do DNA: duas fitas azuis enroladas uma na outra, ligadas por barras coloridas.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Desenho do DNA. Cada cor é uma de suas quatro partes: adenina (Adenine), timina (Thymine), citosina (Cytosine) e guanina (Guanine).*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Algumas partes do seu DNA tornam você único. Outras partes são iguais na sua família, em todos os humanos e até em outros seres vivos.\n\nOs cientistas podem testar o DNA muitas vezes. Quando cientistas diferentes encontram o mesmo resultado, podemos confiar mais nele.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "060ba9b9-d036-450c-8e32-00a94a95fe9d",
+         "prev": "fcb36bd6-a9a8-408c-b224-7b36e01d0db0",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "060ba9b9-d036-450c-8e32-00a94a95fe9d",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### Vamos pensar!\n\nAs fontes primárias e os artefatos são as pistas mais confiáveis que temos.\n\nIsso significa que eles são sempre perfeitos?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "6d0471d8-1dde-4c3b-93ee-ce38cca37140",
+         "prev": "4c8a3306-5f6e-4827-906d-5241d76cf9ee",
+         "jumpTo": "",
+         "answer": "no",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "6d0471d8-1dde-4c3b-93ee-ce38cca37140",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "217bfbe4-4194-4fa1-bd0f-d44a9b783488",
+               "text": "Hutnick, Anastasia (2020)",
+               "page": "https://ahutnick.github.io/copanaltarqkings/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "b43eff03-c370-4692-875a-2455e2c99d03",
+               "text": "Juste, Alberto C. (1980)",
+               "page": "https://dialnet.unirioja.es/servlet/articulo?codigo=15651",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1980",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "sources",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=sources",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Compare as pistas\n\nAs fontes primárias não são perfeitas. As pessoas podem esquecer, errar ou contar somente a parte de que gostam.\n\nDois textos antigos falam da morte de um homem chamado Musa ibn Fortún. Um diz que ele morreu em <htdate0>. O outro diz <htdate1>. Os dois não podem estar certos.\n\nO Altar Q também precisa de ajuda. Quando ele foi esculpido, muitos de seus reis já tinham morrido havia muito tempo. Por isso, os arqueólogos procuram outras pistas sobre eles.\n\nUm bom detetive nunca para na primeira pista. Quando muitas pistas concordam, estamos mais perto do que realmente aconteceu.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "789",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "802",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "880ac3f0-c4eb-489b-9cf0-0b219ea12470",
+         "prev": "060ba9b9-d036-450c-8e32-00a94a95fe9d",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "880ac3f0-c4eb-489b-9cf0-0b219ea12470",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "3ec8a96e-09c1-4241-891a-db9476761232",
+               "text": "Ajayi, V. O. (2017)",
+               "page": "https://www.researchgate.net/publication/320010397_Primary_Sources_of_Data_and_Secondary_Sources_of_Data",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2017",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "sources",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=sources",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Alguém me contou\n\nMuitos livros e artigos foram escritos por pessoas que não estavam lá. Elas estudaram as fontes primárias e depois escreveram sobre elas. Chamamos esses textos de **referências**, ou fontes secundárias.\n\nPense em um bolo. Provar o bolo é como usar uma fonte primária. Ouvir um amigo que provou o bolo é como usar uma referência.\n\nUma boa referência diz de onde veio a sua informação. Assim, você pode ir até a fonte primária e conferir.\n\nCuidado: alguns textos dizem muitas coisas, mas não mostram onde as encontraram.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "9dadf869-e02f-4783-b74a-e360601ae65b",
+         "prev": "6d0471d8-1dde-4c3b-93ee-ce38cca37140",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "9dadf869-e02f-4783-b74a-e360601ae65b",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "97ad972d-e3f9-443a-9038-965df6c99fd5",
+               "text": "Calvillo, J., & Martínez, C. E. A. (2016)",
+               "page": "https://www.researchgate.net/profile/Martin-Echeverria/publication/324503500_Del_Homo_Videns_al_Homo_Twitter_Democracia_y_redes_sociales/links/5ad0b96aaca272fdaf76354a/Del-Homo-Videns-al-Homo-Twitter-Democracia-y-redes-sociales.pdf",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2016",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "sources",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=sources",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Uma ideia não é uma prova\n\nTambém existem outras fontes, como vídeos, mensagens, publicações nas redes sociais e lendas.\n\nElas podem nos dar boas ideias e nos deixar curiosos. Mas qualquer pessoa pode publicar um vídeo, mesmo sem conferir se ele é verdadeiro. Por isso, essas fontes **não são provas**.\n\nOs livros religiosos são muito importantes para muitas pessoas, e respeitamos aquilo em que cada uma acredita. Para usá-los na história, também procuramos pistas que possamos conferir.\n\nQuando alguém contar algo a você, pergunte: *Como você sabe disso?*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "3480b83a-a58f-4138-9308-e7722ca6518f",
+         "prev": "880ac3f0-c4eb-489b-9cf0-0b219ea12470",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "3480b83a-a58f-4138-9308-e7722ca6518f",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### Escolhendo uma fonte\n\nVocê quer saber quem foram os reis de Copán. Você tem duas fontes:\n\n🗿 O Altar Q, esculpido pelo povo maia.\n\n📱 Um vídeo que não diz de onde veio a sua informação.\n\nO Altar Q é a fonte mais confiável?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "cb8c2bfc-f8a5-4d0d-a4d8-b4a6499180b9",
+         "prev": "9dadf869-e02f-4783-b74a-e360601ae65b",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "cb8c2bfc-f8a5-4d0d-a4d8-b4a6499180b9",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "0eff7270-c6b4-4bab-b685-67d3c2970a93",
+               "text": "Library of Congress",
+               "page": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "3ec8a96e-09c1-4241-891a-db9476761232",
+               "text": "Ajayi, V. O. (2017)",
+               "page": "https://www.researchgate.net/publication/320010397_Primary_Sources_of_Data_and_Secondary_Sources_of_Data",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2017",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "sources",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=sources",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Qual fonte vem primeiro?\n\nAgora você sabe como escolher as suas fontes:\n\n🥇 **Fontes primárias e artefatos**: documentos antigos, o Altar Q e o DNA. São os mais confiáveis, e nós os usamos para construir a nossa história.\n\n🥈 **Referências**: livros e artigos que falam das fontes primárias. Eles nos ajudam a entender e mostram onde procurar.\n\n🥉 **Outras fontes**: vídeos, publicações e lendas. Elas podem nos dar ideias, mas não são provas.\n\nE lembre-se de comparar as pistas, como um detetive.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "3480b83a-a58f-4138-9308-e7722ca6518f",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
