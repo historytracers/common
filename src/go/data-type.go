@@ -279,6 +279,7 @@ type FamilyPersonChild struct {
 	ID           string   `json:"id"`
 	MarriageID   string   `json:"marriage_id"`
 	Name         string   `json:"name"`
+	Sex          string   `json:"sex,omitempty"`
 	FamilyID     string   `json:"family_id"`
 	ExternalFile bool     `json:"external_family_file"`
 	AddLink      bool     `json:"add_link"`
