@@ -1,0 +1,1219 @@
+{
+   "title": "Middle-East Archaeology",
+   "index": "literature_and_facts",
+   "sources": [
+      "d13c692c-e678-4c06-bf8b-00e23a51ade9"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798405000"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "0cbccce4-934d-4500-8071-048a51a79033",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "72b8a10d-1a15-4a10-aff6-1210b7bd94fc",
+               "text": "Ashmolean Museum Oxford",
+               "page": "https://www.ashmolean.org/sumerian-king-list",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Translation",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### The Sumerian King List\n\nLong ago, in the land we now call Iraq, lived the **Sumerians**. They wrote on clay with marks shaped like wedges, called **cuneiform**.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<img src=\"https://www.historytracers.org/images/Ashmolean/KingList.jpg\" />",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "A clay block with four sides, covered with small cuneiform signs.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Sumerian King List. © Ashmolean Museum, University of Oxford.*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "This clay object has a list of kings and says how long each one ruled. It was written long after the first of them.\n\nSome of these kings were real. Others were never confirmed, and one of them would have ruled for 43,200 years.\n\nIn the game, you will compare this list with other sources and decide what we can accept.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "7a6b664e-678f-4d55-bfd1-01e06f435117",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "7a6b664e-678f-4d55-bfd1-01e06f435117",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Rules\n\n**Goal:** Read what different sources say about the Sumerians and decide which information is the most reliable.\n\n**Rules:** There are 13 levels, and every game draws five of them at random, so you can play again and find new levels. Each level has two questions.\n\nTap the answer that you consider correct. A message explains every answer. When you answer correctly, tap **Next** to continue.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "ff1f200a-03ee-4fdb-a586-df3a1697af38",
+         "prev": "0cbccce4-934d-4500-8071-048a51a79033",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "ff1f200a-03ee-4fdb-a586-df3a1697af38",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "55e5065b-f9c7-4a51-a1bd-bf2df0f1fb2a",
+               "text": "History Tracers Team. Sumerians - The Mythological Kings",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=376a5f3c-c598-40ee-95ad-5db9046ab8e2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Translation",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Kings Before the Flood\n\n**What the sources say:**\n\n• The Weld-Blundell prism lists eight kings who held the kingship before the flood, in Eridu, Bad-tibira, Larag, Zimbir (Sippar) and Curuppag.\n\n• According to the list, Alulim ruled for 28,800 years and Alaljar for 36,000 years.\n\n• No evidence other than the prism has been found for these kings.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "8c4bb513-f85c-411d-b7f6-b7301870a9e6",
+         "prev": "7a6b664e-678f-4d55-bfd1-01e06f435117",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "8c4bb513-f85c-411d-b7f6-b7301870a9e6",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "360c94d8-f1aa-4607-94a7-2773a57c08e8",
+               "text": "History Tracers Team. Sumerians - Dynasties of Kish",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=3b7f79c2-f6f0-4e8a-b233-8170d34cf4f0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Translation",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Two Readings of the Same Reign\n\n**What the sources say:**\n\n• The *Sumerian King List* survives in more than one manuscript.\n\n• For Kullassina-bel, king of Kish, one reading gives 960 years and another gives 900 years, written as 960/900.\n\n• A question mark (?) marks readings that are damaged or uncertain.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "9bef2a31-e1bf-4303-9f30-671811f3d9e3",
+         "prev": "ff1f200a-03ee-4fdb-a586-df3a1697af38",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "9bef2a31-e1bf-4303-9f30-671811f3d9e3",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "360c94d8-f1aa-4607-94a7-2773a57c08e8",
+               "text": "History Tracers Team. Sumerians - Dynasties of Kish",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=3b7f79c2-f6f0-4e8a-b233-8170d34cf4f0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Translation",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Enmebaragesi: The Vase and the List\n\n**What the sources say:**\n\n• A vase inscription reads “me-bara2-si lugal kisz”: (En)mebaragesi, king of Kish.\n\n• The *Sumerian King List*, written much later, says that Enmebaragesi ruled for 900 years and conquered Elam.\n\n• He is the first king of Kish whose existence has been confirmed by archaeological evidence.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "06e0985b-c959-49da-b64d-6bbfb219ec0a",
+         "prev": "8c4bb513-f85c-411d-b7f6-b7301870a9e6",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "06e0985b-c959-49da-b64d-6bbfb219ec0a",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "360c94d8-f1aa-4607-94a7-2773a57c08e8",
+               "text": "History Tracers Team. Sumerians - Dynasties of Kish",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=3b7f79c2-f6f0-4e8a-b233-8170d34cf4f0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Translation",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Aga, Son of Enmebaragesi\n\n**What the sources say:**\n\n• The *Sumerian King List* says that Aga, son of Enmebaragesi, ruled for 625 years.\n\n• The poem *Gilgamesh and Aga* tells of a meeting between Aga and Gilgamesh, king of Uruk.\n\n• Unlike his father, Aga has no inscription from his time confirming him.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "49c753bc-9341-4da6-8dc3-53b7336d7735",
+         "prev": "9bef2a31-e1bf-4303-9f30-671811f3d9e3",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "49c753bc-9341-4da6-8dc3-53b7336d7735",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "588efb78-d411-4179-bbb4-3a45b7c5212b",
+               "text": "History Tracers Team. Sumerians - Kings of Uruk",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=d1b4c9ce-202a-428c-9533-b27932aa8663",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Translation",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Enmerkar: Son or Grandson of Utu?\n\n**What the sources say:**\n\n• The *Sumerian King List* names Mec-ki-aj-gacer, son of Utu, as the first king of Eanna (Uruk), and Enmerkar as his son.\n\n• The epics *Enmerkar and the Lord of Aratta* and *Lugalbanda* describe Enmerkar as the son, not the grandson, of Utu.\n\n• According to the list, Enmerkar ruled for 420 years.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "885bced0-aae9-43ad-af36-073d73c3ede8",
+         "prev": "06e0985b-c959-49da-b64d-6bbfb219ec0a",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "885bced0-aae9-43ad-af36-073d73c3ede8",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "588efb78-d411-4179-bbb4-3a45b7c5212b",
+               "text": "History Tracers Team. Sumerians - Kings of Uruk",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=d1b4c9ce-202a-428c-9533-b27932aa8663",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Translation",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Gilgamesh: The King and the Epic\n\n**What the sources say:**\n\n• The *Epic of Gilgamesh* presents him as half human and half divine, and as a descendant of Lugalbanda.\n\n• The epic as we know it today is a compilation of older texts, such as *Gilgamesh and Aga*.\n\n• Inscriptions on the walls of Uruk attributed to Gilgamesh suggest that he may have existed.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "c64817c5-adfb-48e3-95c2-b0b0e0073047",
+         "prev": "49c753bc-9341-4da6-8dc3-53b7336d7735",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "c64817c5-adfb-48e3-95c2-b0b0e0073047",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "dea51388-86f3-4f89-ace6-b0e2ad59f7c3",
+               "text": "History Tracers Team. Sumerians - First Ur Dynasty",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=3d79495e-7f3b-45a8-ade2-6da246ee3d76",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Translation",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "4a9c4317-a2ce-4a71-826b-3e2712fbacf7",
+               "text": "Reade, J. (2001)",
+               "page": "http://www.jstor.org/stable/545577",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2001",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Meskalamdug: A King Missing from the List\n\n**What the sources say:**\n\n• Meskalamdug is not mentioned in the *Sumerian King List*, which Julian Reade describes as a list of kings “we cannot trust”.\n\n• Objects from his tomb and a cylinder seal identify him as *lugal* (king); Reade places the burials of these kings between <htdate0> and <htdate1>.\n\n• Reade suggests that Meskalamdug may have been the grandfather, rather than the father, of Mesannepada.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "-2390",
+                     "month": "-1",
+                     "day": "-1"
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "-2280",
+                     "month": "-1",
+                     "day": "-1"
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "55b69c5f-6bfe-48be-ba48-b05c3398fb36",
+         "prev": "885bced0-aae9-43ad-af36-073d73c3ede8",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "55b69c5f-6bfe-48be-ba48-b05c3398fb36",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "dea51388-86f3-4f89-ace6-b0e2ad59f7c3",
+               "text": "History Tracers Team. Sumerians - First Ur Dynasty",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=3d79495e-7f3b-45a8-ade2-6da246ee3d76",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Translation",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Aannepada and Meskiagunna\n\n**What the sources say:**\n\n• A tablet found at Tell Al-'Ubaid, dated around <htdate0>, says: “A'annepada, king of Ur, son of Mesannepada, king of Ur, built the Ninhursag temple”.\n\n• The *Sumerian King List* does not mention Aannepada; it names Meskiagunna as a king of the First Dynasty of Ur.\n\n• No contemporary record of Meskiagunna has been found, and the list was probably compiled from oral traditions.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "-2500",
+                     "month": "-1",
+                     "day": "-1"
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "7bc45bd9-dfc8-42a3-bd60-2cd1e3751358",
+         "prev": "c64817c5-adfb-48e3-95c2-b0b0e0073047",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "7bc45bd9-dfc8-42a3-bd60-2cd1e3751358",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "dea51388-86f3-4f89-ace6-b0e2ad59f7c3",
+               "text": "History Tracers Team. Sumerians - First Ur Dynasty",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=3d79495e-7f3b-45a8-ade2-6da246ee3d76",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Translation",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Mesannepada, “King of Kish”\n\n**What the sources say:**\n\n• Artifacts from the royal cemetery and the tablet of Tell Al-'Ubaid confirm that Mesannepada existed.\n\n• Although he was king of Ur, Mesannepada used the title “King of Kish”, probably the dominant city of his time.\n\n• A cylinder names his wife *Ninbanda*; Glenn Magid notes that *Nin*+*Banda* may mean “young lady/queen”, and another text names *NU.GIG* as his wife.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "5039bc17-662f-4c09-9ceb-07e357655b6e",
+         "prev": "55b69c5f-6bfe-48be-ba48-b05c3398fb36",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "5039bc17-662f-4c09-9ceb-07e357655b6e",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "476957d7-8570-459f-860d-5bd6fd148a86",
+               "text": "History Tracers Team. Elamites – Dynasty of Awan",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=25634853-9132-45fa-a6d9-3285e16922e8",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Translation",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Three Kings of Awan without Names\n\n**What the sources say:**\n\n• The *Sumerian King List* says that three kings ruled in Awan, for a total of 356 years.\n\n• Only the name of the third king is partially preserved: Ku-ul-..., who ruled for 36 years.\n\n• A second list, found in Susa, names twelve kings of Awan, and there is no known connection between the two lists.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "652bb03e-b127-4478-904c-e45a2ff18a7f",
+         "prev": "7bc45bd9-dfc8-42a3-bd60-2cd1e3751358",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "652bb03e-b127-4478-904c-e45a2ff18a7f",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "476957d7-8570-459f-860d-5bd6fd148a86",
+               "text": "History Tracers Team. Elamites – Dynasty of Awan",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=25634853-9132-45fa-a6d9-3285e16922e8",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Translation",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### The Twelve Kings of Awan\n\n**What the sources say:**\n\n• The list of twelve kings of Awan found in Susa was probably written between <htdate0> and <htdate1>.\n\n• The first seven kings, from Peli to Kikku-siwe-tempt, are not mentioned in any other known source.\n\n• An inscription dated to <htdate2> mentions “Luh-ishshan”, the eighth king, as a vassal of Sargon of Akkad.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "-1800",
+                     "month": "-1",
+                     "day": "-1"
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "-1600",
+                     "month": "-1",
+                     "day": "-1"
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "-2325",
+                     "month": "-1",
+                     "day": "-1"
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "bb977734-e263-42d9-9358-7d433ab55793",
+         "prev": "5039bc17-662f-4c09-9ceb-07e357655b6e",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "bb977734-e263-42d9-9358-7d433ab55793",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "476957d7-8570-459f-860d-5bd6fd148a86",
+               "text": "History Tracers Team. Elamites – Dynasty of Awan",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=25634853-9132-45fa-a6d9-3285e16922e8",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Translation",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "e88a66b0-8ff9-4d5d-ae64-0c36bfd0c833",
+               "text": "Potts, D. T. (1999)",
+               "page": "https://doi.org/10.1017/cbo9780511489617.006",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1999",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Kutik-Inshushinak or Puzur-Inshushinak?\n\n**What the sources say:**\n\n• The last king of the list of twelve kings of Awan, Kutik-Inshushinak, is identified in some sources with Puzur-Inshushinak.\n\n• Puzur-Inshushinak is documented in at least twelve inscriptions, first as governor and later as king (*lugal*).\n\n• The previous king, Hita, may be mentioned in a treaty of <htdate0>, while Puzur-Inshushinak lived around <htdate1>.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "-2280",
+                     "month": "-1",
+                     "day": "-1"
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "-2100",
+                     "month": "-1",
+                     "day": "-1"
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "34db93b1-a3f1-4089-a324-16df199ac5c6",
+         "prev": "652bb03e-b127-4478-904c-e45a2ff18a7f",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "34db93b1-a3f1-4089-a324-16df199ac5c6",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "1462a3f9-7f4a-4de0-991b-a766108f6172",
+               "text": "History Tracers Team. Sumerians – Dynasties of Kish (Part II)",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=30897c65-37fc-40e9-b73d-a1e55e034a41",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Translation",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### A King Whose Name Is Not Understood\n\n**What the sources say:**\n\n• In the second group of kings of Kish, the name of the last king has not been fully understood; researchers propose “Ibbi-Ea” or “Enbi-Ištar”.\n\n• The *Sumerian King List* says that he ruled for 290 years.\n\n• According to the list, the 8 kings of this group ruled for 3,195 years, about 399 years per king.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "cc4d4e37-affb-4605-88e7-1e60f0ca1d9b",
+         "prev": "bb977734-e263-42d9-9358-7d433ab55793",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "cc4d4e37-affb-4605-88e7-1e60f0ca1d9b",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Congratulations!\n\nYou finished all levels for this family.\n\nRemember: prefer documents written during the life of the people (primary sources) to books written centuries later. When two primary sources disagree, affirm that the event happened, without fixing the details on which they disagree. Also ask what the author wanted to show, and look for the people who may have been left out of the story.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "34db93b1-a3f1-4089-a324-16df199ac5c6",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}

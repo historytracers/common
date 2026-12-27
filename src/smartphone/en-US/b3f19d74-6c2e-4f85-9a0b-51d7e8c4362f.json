@@ -1,0 +1,889 @@
+{
+   "title": "Are We the First Humans?",
+   "index": "literature_and_facts",
+   "sources": [
+      "33c83383-b9b5-43ec-987d-68f027f342b2"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798400000"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "76e8a1e7-dd51-445b-8129-d99a92593d02",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "ab1dda1e-95c2-4087-8299-e851e58bdc6f",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=33c83383-b9b5-43ec-987d-68f027f342b2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### A Big Question\n\nToday, all the people on Earth belong to the same species. Its name is *Homo sapiens*. That is us.\n\nBut was it always like this? Were we the first humans? Were we always the only ones?\n\nWe cannot travel to the past and look. But we can use primary sources and artifacts, as we learned in the previous class. Many of them are under our feet.\n\nIn this class, we will dig, layer by layer, to find the answer.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "835f43cf-45fb-4289-8df1-c3c85fed2169",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "835f43cf-45fb-4289-8df1-c3c85fed2169",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "ab1dda1e-95c2-4087-8299-e851e58bdc6f",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=33c83383-b9b5-43ec-987d-68f027f342b2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Reading the Ground\n\nThe ground is made of layers, like a cake. New layers cover the old ones. So, the deeper we dig, the older the things we usually find.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"100%\" role=\"img\" aria-labelledby=\"htBoneToolTitle\" aria-describedby=\"htBoneToolDesc\" style=\"max-width:400px;height:auto;display:block;margin:0 auto;\"><title id=\"htBoneToolTitle\">Rock layers with a buried bone and stone tool</title><desc id=\"htBoneToolDesc\">Four layers of sediment. The top layers are younger and the bottom layers are older. A bone and a stone tool are buried together in one of the deep layers.</desc><rect x=\"20\" y=\"28\" width=\"280\" height=\"8\" fill=\"#7cae53\"/><rect x=\"20\" y=\"36\" width=\"280\" height=\"58\" fill=\"#e8d7ad\"/><rect x=\"20\" y=\"94\" width=\"280\" height=\"57\" fill=\"#d2bc8b\"/><rect x=\"20\" y=\"151\" width=\"280\" height=\"58\" fill=\"#b9a06a\"/><rect x=\"20\" y=\"209\" width=\"280\" height=\"57\" fill=\"#9a7f50\"/><rect x=\"20\" y=\"36\" width=\"280\" height=\"230\" fill=\"none\" stroke=\"#5d4a2c\" stroke-width=\"2\"/><line x1=\"20\" y1=\"94\" x2=\"300\" y2=\"94\" stroke=\"#5d4a2c\" stroke-width=\"2\"/><line x1=\"20\" y1=\"151\" x2=\"300\" y2=\"151\" stroke=\"#5d4a2c\" stroke-width=\"2\"/><line x1=\"20\" y1=\"209\" x2=\"300\" y2=\"209\" stroke=\"#5d4a2c\" stroke-width=\"2\"/><g fill=\"#7a6845\" opacity=\"0.28\"><circle cx=\"55\" cy=\"60\" r=\"2.5\"/><circle cx=\"110\" cy=\"78\" r=\"2\"/><circle cx=\"250\" cy=\"66\" r=\"2.5\"/><circle cx=\"80\" cy=\"120\" r=\"2\"/><circle cx=\"210\" cy=\"132\" r=\"2.5\"/><circle cx=\"265\" cy=\"118\" r=\"2\"/><circle cx=\"45\" cy=\"196\" r=\"2.5\"/><circle cx=\"170\" cy=\"162\" r=\"2\"/><circle cx=\"280\" cy=\"198\" r=\"2.5\"/><circle cx=\"95\" cy=\"238\" r=\"2.5\"/><circle cx=\"200\" cy=\"250\" r=\"2\"/><circle cx=\"265\" cy=\"232\" r=\"2.5\"/></g><g transform=\"translate(110 182) rotate(-12)\"><rect x=\"-34\" y=\"-7\" width=\"68\" height=\"14\" rx=\"7\" fill=\"#f8f3e5\" stroke=\"#6b5a3f\" stroke-width=\"2.5\"/><circle cx=\"-34\" cy=\"-7\" r=\"9\" fill=\"#f8f3e5\" stroke=\"#6b5a3f\" stroke-width=\"2.5\"/><circle cx=\"-34\" cy=\"7\" r=\"9\" fill=\"#f8f3e5\" stroke=\"#6b5a3f\" stroke-width=\"2.5\"/><circle cx=\"34\" cy=\"-7\" r=\"9\" fill=\"#f8f3e5\" stroke=\"#6b5a3f\" stroke-width=\"2.5\"/><circle cx=\"34\" cy=\"7\" r=\"9\" fill=\"#f8f3e5\" stroke=\"#6b5a3f\" stroke-width=\"2.5\"/></g><g transform=\"translate(222 180) rotate(18)\"><polygon points=\"0,-22 12,-12 16,4 9,20 -9,20 -16,4 -12,-12\" fill=\"#a3a7ab\" stroke=\"#4f5358\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><g fill=\"none\" stroke=\"#5f6468\" stroke-width=\"1.5\" stroke-linecap=\"round\"><polyline points=\"0,-22 -3,-6 -16,4\"/><polyline points=\"-3,-6 6,8 9,20\"/><polyline points=\"12,-12 6,8\"/><polyline points=\"-9,20 -3,-6\"/></g></g><line x1=\"325\" y1=\"52\" x2=\"325\" y2=\"240\" stroke=\"#555\" stroke-width=\"2.5\"/><polygon points=\"325,256 316,240 334,240\" fill=\"#555\"/><text x=\"20\" y=\"20\" font-family=\"Verdana, Arial, sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#333\">Younger layers</text><text x=\"20\" y=\"292\" font-family=\"Verdana, Arial, sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#333\">Older layers</text></svg>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Four layers of sediment. The top layers are younger and the bottom layers are older. A bone and a stone tool are buried together in one of the deep layers.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Layers of sediment. The bone and the stone tool were buried in the same layer, so they have about the same age, and both are older than the layers above them.*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "When scientists find a bone, they study its shape, its layer and the objects next to it. This is how a bone tells its story.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "2477637e-b441-4e05-bdf1-b475cabff54e",
+         "prev": "76e8a1e7-dd51-445b-8129-d99a92593d02",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "2477637e-b441-4e05-bdf1-b475cabff54e",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### What Should We Find?\n\nThink like a scientist.\n\nImagine that we had always been the only humans on Earth. If we dug very deep, would all the human bones be from people like us?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "808d2e58-f484-4aa1-a7e3-6ea3c342093d",
+         "prev": "835f43cf-45fb-4289-8df1-c3c85fed2169",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "808d2e58-f484-4aa1-a7e3-6ea3c342093d",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "6830dfc3-a5eb-42b5-bccd-1453014454e7",
+               "text": "Dorey, Fran (2020). Homo sapiens",
+               "page": "https://australian.museum/learn/science/human-evolution/homo-sapiens-modern-humans/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "10",
+                  "day": "16"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "0be2ea18-ab78-4cb1-b3be-1ff0ba4ade95",
+               "text": "Museo Nacional de Antropología - México",
+               "page": "https://www.mna.inah.gob.mx/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "ab1dda1e-95c2-4087-8299-e851e58bdc6f",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=33c83383-b9b5-43ec-987d-68f027f342b2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### The First Layer: Us\n\nIn the layers closest to the surface, we find bones of *Homo sapiens*, people like you and me.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<img src=\"https://www.historytracers.org/images/MexicoCityMuseo/HomoSapiens.jpg\" />",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Poster with the drawing of a Homo sapiens skeleton.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Skeleton of Homo sapiens. Image taken during a visit to the Museo Nacional de Antropología - México.*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Look at the skull: it is high and round, and it has a chin.\n\nOur species appeared in Africa at least 200,000 years ago. It seems a long time, but let us keep digging.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "5a109974-6658-40f7-b383-6f04a8a47593",
+         "prev": "2477637e-b441-4e05-bdf1-b475cabff54e",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "5a109974-6658-40f7-b383-6f04a8a47593",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "6280467d-0047-4a19-874e-b4e51d3a55e5",
+               "text": "Dorey, Fran (2021). Homo neanderthalensis",
+               "page": "https://australian.museum/learn/science/human-evolution/homo-neanderthalensis/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "06",
+                  "day": "28"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "4c4ac42b-d2a9-45e9-ab2c-3420e19be902",
+               "text": "Hitchcock, Don (2015). La Ferrassie",
+               "page": "https://donsmaps.com/heidelbergensis.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2015",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "ab1dda1e-95c2-4087-8299-e851e58bdc6f",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=33c83383-b9b5-43ec-987d-68f027f342b2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Our Close Relatives\n\nWe dig a little more, and something changes. These bones are human, but they are not like ours. They are from *Homo neanderthalensis*, the **Neanderthals**.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<img src=\"https://www.historytracers.org/images/DonsMaps/img_6801ferrassie.jpg\" />",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Standing skeleton of a Neanderthal in a museum.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Skeleton of a Neanderthal. Image made by Don Hitchcock and available on Don's Maps.*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "They lived in Europe and in parts of Asia, from about 300,000 to 28,000 years ago. Their bodies were strong, and their brains were as big as ours. They made tools and used fire.\n\nThey met our species, and they had children together. This is why many people today have a small part of Neanderthal DNA.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "799583fb-a11f-481f-8d97-6143df7f131c",
+         "prev": "808d2e58-f484-4aa1-a7e3-6ea3c342093d",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "799583fb-a11f-481f-8d97-6143df7f131c",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "beca7289-931c-4767-97b0-b97102df6a3c",
+               "text": "Dorey, Fran (2021). The Denisovans",
+               "page": "https://australian.museum/learn/science/human-evolution/the-denisovans/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "06",
+                  "day": "28"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "ab1dda1e-95c2-4087-8299-e851e58bdc6f",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=33c83383-b9b5-43ec-987d-68f027f342b2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Known by Their DNA\n\nIn a cave called Denisova, in Russia, scientists found a tiny finger bone. It was from a girl. They studied her DNA and had a surprise: she was not like us, and she was not a Neanderthal.\n\nShe belonged to another group of humans, the **Denisovans**.\n\nWe have only a few bones and teeth from them, so we do not know their faces. This is why there is no photo on this screen.\n\nWe also know that the groups met. One bone is from a girl whose mother was a Neanderthal and whose father was a Denisovan. And some people in Asia and Oceania still have Denisovan DNA today.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "99e19514-b5dc-4a3e-8f76-2380fb633c7d",
+         "prev": "5a109974-6658-40f7-b383-6f04a8a47593",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "99e19514-b5dc-4a3e-8f76-2380fb633c7d",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "d2e23ebe-5590-4bfa-adc3-3f3d77f9499d",
+               "text": "Dorey, Fran (2019). Homo floresiensis",
+               "page": "https://australian.museum/learn/science/human-evolution/homo-floresiensis/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2019",
+                  "month": "12",
+                  "day": "23"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "4dc9252b-923d-4d86-96c8-5e3e11f98e99",
+               "text": "Hitchcock, Don. Homo floresiensis",
+               "page": "https://donsmaps.com/hobbitsflores.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "ab1dda1e-95c2-4087-8299-e851e58bdc6f",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=33c83383-b9b5-43ec-987d-68f027f342b2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### The Small Humans of an Island\n\nIn <htdate0>, on the island of Flores, in Indonesia, scientists found another human: *Homo floresiensis*.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "2003",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<img src=\"https://www.historytracers.org/images/DonsMaps/dsc03345flores.jpg\" />",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Bones of a small human laid out in the shape of a body.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Bones of Homo floresiensis. Image made by Don Hitchcock and available on Don's Maps.*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "This adult woman was only about 1 meter tall, like a small child today. Her brain was small too, but stone tools were found in the same cave.\n\nThe bones found there are between 100,000 and 60,000 years old.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "d19c85a6-94ea-46aa-b9a3-f859739e2222",
+         "prev": "799583fb-a11f-481f-8d97-6143df7f131c",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "d19c85a6-94ea-46aa-b9a3-f859739e2222",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### Let Us Think!\n\nNeanderthals, Denisovans and *Homo floresiensis* lived on Earth when our species already existed.\n\nWere we the only humans at that time?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "568cdc07-2c5b-4265-abea-e1e23eaec855",
+         "prev": "99e19514-b5dc-4a3e-8f76-2380fb633c7d",
+         "jumpTo": "",
+         "answer": "no",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "568cdc07-2c5b-4265-abea-e1e23eaec855",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "4a3de4c9-f79d-4426-a447-e1272ff3a6f7",
+               "text": "Dorey, Fran (2020). Homo erectus",
+               "page": "https://australian.museum/learn/science/human-evolution/homo-erectus/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "10",
+                  "day": "16"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "e9309ef1-64dc-4e30-8991-2d4e1c7dd055",
+               "text": "Hitchcock, Don (2015). Homo erectus",
+               "page": "https://donsmaps.com/dmanisi.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2015",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "ab1dda1e-95c2-4087-8299-e851e58bdc6f",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=33c83383-b9b5-43ec-987d-68f027f342b2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### A Big Jump\n\nNow we are going to make a big jump. We dig much deeper, to more than 1 million years ago. There, we no longer find people like us. We find *Homo erectus*.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<img src=\"https://www.historytracers.org/images/DonsMaps/img_6776erectusdmanisi.jpg\" />",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Skull with a low forehead and a thick bone above the eyes.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Skull of Homo erectus. Image made by Don Hitchcock and available on Don's Maps.*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Its name means \"upright human\", because it stood and walked on two legs, as we do.\n\nMany of its bones were found in China and Indonesia. It made stone tools, and maybe it also used fire.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "6715fd10-2c2b-44bd-ba64-b2293f1a344e",
+         "prev": "d19c85a6-94ea-46aa-b9a3-f859739e2222",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "6715fd10-2c2b-44bd-ba64-b2293f1a344e",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a27bf40a-6cf8-4c9a-8b53-efcd80864c83",
+               "text": "Dorey, Fran (2020). Homo habilis",
+               "page": "https://australian.museum/learn/science/human-evolution/homo-habilis/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "10",
+                  "day": "02"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "e4e24b02-9e06-479a-8f5e-33c6576e79eb",
+               "text": "Hitchcock, Don (2015). Homo habilis",
+               "page": "https://donsmaps.com/habilis.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2015",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "ab1dda1e-95c2-4087-8299-e851e58bdc6f",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=33c83383-b9b5-43ec-987d-68f027f342b2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### The Skillful Human\n\nWe keep digging, now in Africa. In layers from about 2.3 to 1.5 million years ago, we find *Homo habilis*.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<img src=\"https://www.historytracers.org/images/DonsMaps/img_6652habilissm.jpg\" />",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Rebuilt skull of Homo habilis, with a small head and a large face.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Skull of Homo habilis. Image made by Don Hitchcock and available on Don's Maps.*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Its name means \"skillful human\", because stone tools were found near its bones.\n\nIt was small: an adult was about as tall as a child of 5 to 8 years old today. Its bones were found in Kenya and Tanzania.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "188b6fd6-5bed-4668-826e-69d6e384c818",
+         "prev": "568cdc07-2c5b-4265-abea-e1e23eaec855",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "188b6fd6-5bed-4668-826e-69d6e384c818",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "2f0df73b-ad00-4e0f-b81d-f394cd9c0b70",
+               "text": "Dorey, Fran (2018). Homo rudolfensis",
+               "page": "https://australian.museum/learn/science/human-evolution/homo-rudolfensis/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2018",
+                  "month": "11",
+                  "day": "04"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "de46261a-f4ef-4dc5-b5ae-f2afe319858c",
+               "text": "Hitchcock, Don (2013). Homo rudolfensis",
+               "page": "https://donsmaps.com/rudolfensis.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2013",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "ab1dda1e-95c2-4087-8299-e851e58bdc6f",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=33c83383-b9b5-43ec-987d-68f027f342b2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### A Neighbor From Long Ago\n\nIn layers of almost the same age, there was another human: *Homo rudolfensis*. It lived from about 2.4 to 1.8 million years ago.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<img src=\"https://www.historytracers.org/images/DonsMaps/img_6647rudolfensis.jpg\" />",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Rebuilt skull of Homo rudolfensis, with a wide and flat face.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Skull of Homo rudolfensis. Image made by Don Hitchcock and available on Don's Maps.*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Its bones were found in Kenya and Malawi. Near Lake Turkana, in Kenya, scientists found both *Homo rudolfensis* and *Homo habilis*.\n\nIts brain was about half the size of ours. We still have few bones of this species, so scientists keep studying to understand it better.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "945667f0-ca4b-4630-b747-c7db2d132239",
+         "prev": "6715fd10-2c2b-44bd-ba64-b2293f1a344e",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "945667f0-ca4b-4630-b747-c7db2d132239",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "6280467d-0047-4a19-874e-b4e51d3a55e5",
+               "text": "Dorey, Fran (2021). Homo neanderthalensis",
+               "page": "https://australian.museum/learn/science/human-evolution/homo-neanderthalensis/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "06",
+                  "day": "28"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "beca7289-931c-4767-97b0-b97102df6a3c",
+               "text": "Dorey, Fran (2021). The Denisovans",
+               "page": "https://australian.museum/learn/science/human-evolution/the-denisovans/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "06",
+                  "day": "28"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d2e23ebe-5590-4bfa-adc3-3f3d77f9499d",
+               "text": "Dorey, Fran (2019). Homo floresiensis",
+               "page": "https://australian.museum/learn/science/human-evolution/homo-floresiensis/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2019",
+                  "month": "12",
+                  "day": "23"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "4a3de4c9-f79d-4426-a447-e1272ff3a6f7",
+               "text": "Dorey, Fran (2020). Homo erectus",
+               "page": "https://australian.museum/learn/science/human-evolution/homo-erectus/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "10",
+                  "day": "16"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a27bf40a-6cf8-4c9a-8b53-efcd80864c83",
+               "text": "Dorey, Fran (2020). Homo habilis",
+               "page": "https://australian.museum/learn/science/human-evolution/homo-habilis/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "10",
+                  "day": "02"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "2f0df73b-ad00-4e0f-b81d-f394cd9c0b70",
+               "text": "Dorey, Fran (2018). Homo rudolfensis",
+               "page": "https://australian.museum/learn/science/human-evolution/homo-rudolfensis/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2018",
+                  "month": "11",
+                  "day": "04"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "ab1dda1e-95c2-4087-8299-e851e58bdc6f",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=33c83383-b9b5-43ec-987d-68f027f342b2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### So, Are We the First Humans?\n\nNo. When we dig, we also find other humans:",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\" width=\"100%\" role=\"img\" aria-labelledby=\"htHumanLayersTitle\" aria-describedby=\"htHumanLayersDesc\" style=\"max-width:400px;height:auto;display:block;margin:0 auto;\"><title id=\"htHumanLayersTitle\">Layers of the ground with the human species found in each one</title><desc id=\"htHumanLayersDesc\">Homo sapiens / Neanderthals, Denisovans, Homo floresiensis / Homo erectus / Homo habilis, Homo rudolfensis</desc><rect x=\"20\" y=\"28\" width=\"280\" height=\"8\" fill=\"#7cae53\"/><rect x=\"20\" y=\"36\" width=\"280\" height=\"58\" fill=\"#e8d7ad\"/><rect x=\"20\" y=\"94\" width=\"280\" height=\"57\" fill=\"#d2bc8b\"/><rect x=\"20\" y=\"151\" width=\"280\" height=\"58\" fill=\"#b9a06a\"/><rect x=\"20\" y=\"209\" width=\"280\" height=\"57\" fill=\"#9a7f50\"/><rect x=\"20\" y=\"36\" width=\"280\" height=\"230\" fill=\"none\" stroke=\"#5d4a2c\" stroke-width=\"2\"/><line x1=\"20\" y1=\"94\" x2=\"300\" y2=\"94\" stroke=\"#5d4a2c\" stroke-width=\"2\"/><line x1=\"20\" y1=\"151\" x2=\"300\" y2=\"151\" stroke=\"#5d4a2c\" stroke-width=\"2\"/><line x1=\"20\" y1=\"209\" x2=\"300\" y2=\"209\" stroke=\"#5d4a2c\" stroke-width=\"2\"/><g fill=\"#7a6845\" opacity=\"0.28\"><circle cx=\"55\" cy=\"60\" r=\"2.5\"/><circle cx=\"110\" cy=\"78\" r=\"2\"/><circle cx=\"250\" cy=\"66\" r=\"2.5\"/><circle cx=\"80\" cy=\"120\" r=\"2\"/><circle cx=\"210\" cy=\"132\" r=\"2.5\"/><circle cx=\"265\" cy=\"118\" r=\"2\"/><circle cx=\"45\" cy=\"196\" r=\"2.5\"/><circle cx=\"170\" cy=\"162\" r=\"2\"/><circle cx=\"280\" cy=\"198\" r=\"2.5\"/><circle cx=\"95\" cy=\"238\" r=\"2.5\"/><circle cx=\"200\" cy=\"250\" r=\"2\"/><circle cx=\"265\" cy=\"232\" r=\"2.5\"/></g><line x1=\"325\" y1=\"52\" x2=\"325\" y2=\"240\" stroke=\"#555\" stroke-width=\"2.5\"/><polygon points=\"325,256 316,240 334,240\" fill=\"#555\"/><text x=\"20\" y=\"20\" font-family=\"Verdana, Arial, sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#333\">Younger layers</text><text x=\"20\" y=\"292\" font-family=\"Verdana, Arial, sans-serif\" font-size=\"15\" font-weight=\"bold\" fill=\"#333\">Older layers</text><text x=\"160\" y=\"71\" text-anchor=\"middle\" font-family=\"Verdana, Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\" font-style=\"italic\" fill=\"#2b2113\">Homo sapiens</text><text x=\"160\" y=\"117\" text-anchor=\"middle\" font-family=\"Verdana, Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#2b2113\">Neanderthals, Denisovans</text><text x=\"160\" y=\"139\" text-anchor=\"middle\" font-family=\"Verdana, Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\" font-style=\"italic\" fill=\"#2b2113\">Homo floresiensis</text><text x=\"160\" y=\"186\" text-anchor=\"middle\" font-family=\"Verdana, Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\" font-style=\"italic\" fill=\"#2b2113\">Homo erectus</text><text x=\"160\" y=\"232\" text-anchor=\"middle\" font-family=\"Verdana, Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\" font-style=\"italic\" fill=\"#2b2113\">Homo habilis</text><text x=\"160\" y=\"254\" text-anchor=\"middle\" font-family=\"Verdana, Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\" font-style=\"italic\" fill=\"#2b2113\">Homo rudolfensis</text></svg>",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Homo sapiens / Neanderthals, Denisovans, Homo floresiensis / Homo erectus / Homo habilis, Homo rudolfensis",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*The order in time. These bones are from different places.*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Some lived long before us, and some at the same time as us. We are not the first humans, but we are the only ones still here.\n\nThere were other human species too, and new bones may still be found.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "188b6fd6-5bed-4668-826e-69d6e384c818",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
