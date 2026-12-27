@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1798405000"
+      "1798425000"
    ],
    "authors": "",
    "reviewers": "",
@@ -99,7 +99,7 @@
                "PostMention": ""
             },
             {
-               "text": "Este objeto de arcilla tiene una lista de reyes y dice cuánto tiempo gobernó cada uno. Se escribió mucho después de los primeros de ellos.\n\nAlgunos de estos reyes fueron reales. Otros nunca se comprobaron, y uno de ellos habría gobernado durante 43.200 años.\n\nEn el juego vas a comparar esta lista con otras fuentes y decidir qué podemos aceptar.",
+               "text": "Este objeto de arcilla tiene una lista de reyes y dice cuánto tiempo gobernó cada uno. Se escribió mucho después de los primeros de ellos.\n\nAlgunos de estos reyes fueron reales. Otros nunca se confirmaron: ¡la lista dice que uno de ellos gobernó 43.200 años!\n\nEn el juego vas a ser un detective. Vas a comparar esta lista con otras pistas y descubrir qué podemos aceptar.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -136,7 +136,7 @@
          ],
          "text": [
             {
-               "text": "#### Reglas\n\n**Objetivo:** Lee lo que dicen diferentes fuentes sobre los sumerios y decide cuál es la información más confiable.\n\n**Reglas:** Hay 13 niveles, y cada partida sortea cinco de ellos, así que puedes jugar de nuevo y encontrar niveles nuevos. Cada nivel tiene dos preguntas.\n\nToca la respuesta que consideres correcta. Un mensaje explica cada respuesta. Cuando respondas correctamente, toca **Siguiente** para continuar.",
+               "text": "#### Reglas\n\nEres un detective, y tu misión es conocer a los reyes sumerios.\n\n1️⃣ Lee las pistas.\n\n2️⃣ Lee la pregunta y toca la mejor respuesta.\n\n3️⃣ Un mensaje explica cada respuesta. Si te equivocas, puedes intentarlo de nuevo.\n\n4️⃣ Cuando encuentres la respuesta correcta, toca **Siguiente**.\n\nCada partida tiene 5 niveles, y cada nivel tiene 2 preguntas. Hay 13 niveles en total, así que puedes jugar de nuevo y encontrar otros.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -209,7 +209,7 @@
          ],
          "text": [
             {
-               "text": "#### Reyes antes del diluvio\n\n**Lo que dicen las fuentes:**\n\n• El prisma Weld-Blundell enumera ocho reyes que tuvieron la realeza antes del diluvio, en Eridu, Bad-tibira, Larag, Zimbir (Sippar) y Curuppag.\n\n• Según la lista, Alulim gobernó durante 28.800 años y Alaljar durante 36.000 años.\n\n• No se ha encontrado ninguna evidencia de estos reyes además del prisma.",
+               "text": "#### Reyes antes del diluvio\n\n**Lo que dicen las pistas:**\n\n• La Lista de los Reyes Sumerios nombra a ocho reyes que gobernaron antes de un gran diluvio.\n\n• La lista dice que el rey Alulim gobernó 28.800 años, y el rey Alaljar 36.000 años.\n\n• Nadie ha encontrado otra pista sobre estos reyes.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -282,7 +282,7 @@
          ],
          "text": [
             {
-               "text": "#### Dos lecturas del mismo reinado\n\n**Lo que dicen las fuentes:**\n\n• La *Lista de los Reyes Sumerios* se conserva en más de un manuscrito.\n\n• Para Kullassina-bel, rey de Kish, una lectura da 960 años y otra da 900 años, escrito como 960/900.\n\n• Un signo de interrogación (?) marca las lecturas dañadas o inciertas.",
+               "text": "#### Dos números para el mismo rey\n\n**Lo que dicen las pistas:**\n\n• Hay más de una copia antigua de la Lista de los Reyes Sumerios.\n\n• Una copia dice que el rey Kullassina-bel gobernó 960 años. Otra copia dice 900 años.\n\n• Algunas partes de las copias están rotas o son difíciles de leer.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -355,7 +355,7 @@
          ],
          "text": [
             {
-               "text": "#### Enmebaragesi: el vaso y la lista\n\n**Lo que dicen las fuentes:**\n\n• La inscripción de un vaso dice “me-bara2-si lugal kisz”: (En)mebaragesi, rey de Kish.\n\n• La *Lista de los Reyes Sumerios*, escrita mucho después, dice que Enmebaragesi gobernó durante 900 años y conquistó Elam.\n\n• Es el primer rey de Kish cuya existencia fue confirmada por evidencia arqueológica.",
+               "text": "#### Enmebaragesi: el vaso y la lista\n\n**Lo que dicen las pistas:**\n\n• Alguien encontró un vaso antiguo con escritura. Dice: \"Mebaragesi, rey de Kish\". Kish era una ciudad sumeria.\n\n• La Lista de los Reyes Sumerios se escribió mucho después. Dice que este rey, Enmebaragesi, gobernó 900 años.\n\n• Es el primer rey de Kish que conocemos por un objeto encontrado por arqueólogos.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -428,7 +428,7 @@
          ],
          "text": [
             {
-               "text": "#### Aga, hijo de Enmebaragesi\n\n**Lo que dicen las fuentes:**\n\n• La *Lista de los Reyes Sumerios* dice que Aga, hijo de Enmebaragesi, gobernó durante 625 años.\n\n• El poema *Gilgamesh y Aga* narra un encuentro entre Aga y Gilgamesh, rey de Uruk.\n\n• A diferencia de su padre, Aga no tiene ninguna inscripción de su época que lo confirme.",
+               "text": "#### Aga, hijo de Enmebaragesi\n\n**Lo que dicen las pistas:**\n\n• La Lista de los Reyes Sumerios dice que el rey Aga era hijo de Enmebaragesi y gobernó 625 años.\n\n• Un poema antiguo cuenta cómo Aga se encontró con otro rey, Gilgamesh.\n\n• Tenemos un vaso con el nombre de su padre. Pero nadie ha encontrado un objeto de la época de Aga con su nombre.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -501,7 +501,7 @@
          ],
          "text": [
             {
-               "text": "#### Enmerkar: ¿hijo o nieto de Utu?\n\n**Lo que dicen las fuentes:**\n\n• La *Lista de los Reyes Sumerios* nombra a Mec-ki-aj-gacer, hijo de Utu, como el primer rey de Eanna (Uruk), y a Enmerkar como su hijo.\n\n• Las epopeyas *Enmerkar y el señor de Aratta* y *Lugalbanda* describen a Enmerkar como hijo, no nieto, de Utu.\n\n• Según la lista, Enmerkar gobernó durante 420 años.",
+               "text": "#### Enmerkar: ¿hijo o nieto?\n\n**Lo que dicen las pistas:**\n\n• Enmerkar era un rey de la ciudad de Uruk en las historias antiguas.\n\n• La Lista de los Reyes Sumerios dice que era nieto de Utu, el dios del Sol.\n\n• Dos poemas antiguos dicen que era hijo de Utu.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -574,7 +574,7 @@
          ],
          "text": [
             {
-               "text": "#### Gilgamesh: el rey y la epopeya\n\n**Lo que dicen las fuentes:**\n\n• La *Epopeya de Gilgamesh* lo presenta como mitad humano y mitad divino, y como descendiente de Lugalbanda.\n\n• La epopeya tal como la conocemos hoy es una compilación de textos más antiguos, como *Gilgamesh y Aga*.\n\n• Inscripciones en las murallas de Uruk atribuidas a Gilgamesh sugieren que pudo haber existido.",
+               "text": "#### Gilgamesh: el rey y la historia\n\n**Lo que dicen las pistas:**\n\n• La Epopeya de Gilgamesh es una historia muy antigua. En ella, Gilgamesh es mitad humano y mitad dios.\n\n• Esta historia se hizo juntando textos más antiguos.\n\n• Hay una escritura en las murallas de la ciudad de Uruk que puede hablar de él. Así que pudo ser un rey de verdad.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -659,22 +659,9 @@
          ],
          "text": [
             {
-               "text": "#### Meskalamdug: un rey ausente de la lista\n\n**Lo que dicen las fuentes:**\n\n• Meskalamdug no se menciona en la *Lista de los Reyes Sumerios*, que Julian Reade describe como una lista de reyes en la que “no podemos confiar”.\n\n• Objetos de su tumba y un sello cilíndrico lo identifican como *lugal* (rey); Reade sitúa los entierros de estos reyes entre <htdate0> y <htdate1>.\n\n• Reade sugiere que Meskalamdug pudo haber sido el abuelo, y no el padre, de Mesannepada.",
+               "text": "#### Meskalamdug: un rey que falta en la lista\n\n**Lo que dicen las pistas:**\n\n• La Lista de los Reyes Sumerios no habla de Meskalamdug.\n\n• Pero los arqueólogos encontraron su tumba. Algunos objetos y un sello tienen su nombre y dicen que era rey.\n\n• Un investigador cree que pudo ser el abuelo de otro rey, Mesannepada.",
                "source": [],
-               "date_time": [
-                  {
-                     "type": "gregory",
-                     "year": "-2390",
-                     "month": "-1",
-                     "day": "-1"
-                  },
-                  {
-                     "type": "gregory",
-                     "year": "-2280",
-                     "month": "-1",
-                     "day": "-1"
-                  }
-               ],
+               "date_time": null,
                "isTable": false,
                "imgdesc": "",
                "format": "markdown",
@@ -745,16 +732,9 @@
          ],
          "text": [
             {
-               "text": "#### Aannepada y Meskiagunna\n\n**Lo que dicen las fuentes:**\n\n• Una tablilla hallada en Tell Al-'Ubaid, fechada hacia <htdate0>, dice: “A'annepada, rey de Ur, hijo de Mesannepada, rey de Ur, construyó el templo de Ninhursag”.\n\n• La *Lista de los Reyes Sumerios* no menciona a Aannepada; nombra a Meskiagunna como rey de la Primera Dinastía de Ur.\n\n• No se ha encontrado ningún registro contemporáneo de Meskiagunna, y la lista probablemente fue compilada a partir de tradiciones orales.",
+               "text": "#### Dos hermanos: Aannepada y Meskiagunna\n\n**Lo que dicen las pistas:**\n\n• Una pequeña tablilla de arcilla, de unos 4.500 años, dice que el rey Aannepada era hijo del rey Mesannepada.\n\n• La Lista de los Reyes Sumerios no habla de Aannepada. Nombra a otro hijo: Meskiagunna.\n\n• Nadie ha encontrado nada sobre Meskiagunna que sea de su época.",
                "source": [],
-               "date_time": [
-                  {
-                     "type": "gregory",
-                     "year": "-2500",
-                     "month": "-1",
-                     "day": "-1"
-                  }
-               ],
+               "date_time": null,
                "isTable": false,
                "imgdesc": "",
                "format": "markdown",
@@ -825,7 +805,7 @@
          ],
          "text": [
             {
-               "text": "#### Mesannepada, “rey de Kish”\n\n**Lo que dicen las fuentes:**\n\n• Artefactos del cementerio real y la tablilla de Tell Al-'Ubaid confirman que Mesannepada existió.\n\n• Aunque era rey de Ur, Mesannepada usó el título “Rey de Kish”, probablemente la ciudad dominante de su época.\n\n• Un cilindro nombra a su esposa *Ninbanda*; Glenn Magid señala que *Nin*+*Banda* puede significar “joven señora/reina”, y otro texto nombra a *NU.GIG* como su esposa.",
+               "text": "#### Mesannepada, “rey de Kish”\n\n**Lo que dicen las pistas:**\n\n• Mesannepada era rey de la ciudad de Ur. Objetos de su época muestran que existió.\n\n• Se llamaba a sí mismo \"Rey de Kish\". Kish era otra ciudad, y era muy importante.\n\n• Un objeto llama Ninbanda a su esposa. Esta palabra puede ser un nombre, pero también puede significar \"joven reina\".",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -898,7 +878,7 @@
          ],
          "text": [
             {
-               "text": "#### Tres reyes de Awan sin nombre\n\n**Lo que dicen las fuentes:**\n\n• La *Lista de los Reyes Sumerios* dice que tres reyes gobernaron en Awan, durante un total de 356 años.\n\n• Solo el nombre del tercer rey se conserva parcialmente: Ku-ul-..., que gobernó durante 36 años.\n\n• Una segunda lista, hallada en Susa, nombra doce reyes de Awan, y no se conoce ninguna conexión entre las dos listas.",
+               "text": "#### Tres reyes sin nombre\n\n**Lo que dicen las pistas:**\n\n• La Lista de los Reyes Sumerios dice que tres reyes gobernaron en un lugar llamado Awan.\n\n• Solo podemos leer un pedazo del nombre del tercer rey: \"Ku-ul...\". Los otros dos nombres se perdieron.\n\n• Hay otra lista, con doce reyes de Awan. Nadie sabe si las dos listas hablan de los mismos reyes.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -971,28 +951,9 @@
          ],
          "text": [
             {
-               "text": "#### Los doce reyes de Awan\n\n**Lo que dicen las fuentes:**\n\n• La lista de doce reyes de Awan hallada en Susa probablemente se escribió entre <htdate0> y <htdate1>.\n\n• Los siete primeros reyes, de Peli a Kikku-siwe-tempt, no se mencionan en ninguna otra fuente conocida.\n\n• Una inscripción fechada en <htdate2> menciona a “Luh-ishshan”, el octavo rey, como vasallo de Sargón de Akkad.",
+               "text": "#### Los doce reyes de Awan\n\n**Lo que dicen las pistas:**\n\n• Una lista encontrada en la ciudad de Susa tiene los nombres de doce reyes de Awan.\n\n• Los siete primeros reyes están solo en esta lista.\n\n• El octavo rey, Luhishshan, también está en un texto de su época, escrito más de 500 años antes que la lista.",
                "source": [],
-               "date_time": [
-                  {
-                     "type": "gregory",
-                     "year": "-1800",
-                     "month": "-1",
-                     "day": "-1"
-                  },
-                  {
-                     "type": "gregory",
-                     "year": "-1600",
-                     "month": "-1",
-                     "day": "-1"
-                  },
-                  {
-                     "type": "gregory",
-                     "year": "-2325",
-                     "month": "-1",
-                     "day": "-1"
-                  }
-               ],
+               "date_time": null,
                "isTable": false,
                "imgdesc": "",
                "format": "markdown",
@@ -1075,22 +1036,9 @@
          ],
          "text": [
             {
-               "text": "#### ¿Kutik-Inshushinak o Puzur-Inshushinak?\n\n**Lo que dicen las fuentes:**\n\n• El último rey de la lista de doce reyes de Awan, Kutik-Inshushinak, se identifica en algunas fuentes con Puzur-Inshushinak.\n\n• Puzur-Inshushinak está documentado en al menos doce inscripciones, primero como gobernador y después como rey (*lugal*).\n\n• El rey anterior, Hita, puede ser mencionado en un tratado de <htdate0>, mientras que Puzur-Inshushinak vivió hacia <htdate1>.",
+               "text": "#### Un rey que escribió sobre sí mismo\n\n**Lo que dicen las pistas:**\n\n• Puzur-Inshushinak fue un rey. Al menos doce textos de su época hablan de él.\n\n• Muchos investigadores creen que es el último rey de la lista de los doce reyes de Awan.\n\n• El rey que está antes que él en la lista, Hita, pudo vivir unos 180 años antes.",
                "source": [],
-               "date_time": [
-                  {
-                     "type": "gregory",
-                     "year": "-2280",
-                     "month": "-1",
-                     "day": "-1"
-                  },
-                  {
-                     "type": "gregory",
-                     "year": "-2100",
-                     "month": "-1",
-                     "day": "-1"
-                  }
-               ],
+               "date_time": null,
                "isTable": false,
                "imgdesc": "",
                "format": "markdown",
@@ -1161,7 +1109,7 @@
          ],
          "text": [
             {
-               "text": "#### Un rey cuyo nombre no se entiende\n\n**Lo que dicen las fuentes:**\n\n• En el segundo grupo de reyes de Kish, el nombre del último rey no se ha entendido por completo; los investigadores proponen “Ibbi-Ea” o “Enbi-Ištar”.\n\n• La *Lista de los Reyes Sumerios* dice que gobernó durante 290 años.\n\n• Según la lista, los 8 reyes de este grupo gobernaron durante 3.195 años, unos 399 años por rey.",
+               "text": "#### Un nombre que nadie puede leer\n\n**Lo que dicen las pistas:**\n\n• La Lista de los Reyes Sumerios tiene un rey de Kish cuyo nombre nadie entiende bien.\n\n• Los investigadores tienen dos ideas para su nombre: \"Ibbi-Ea\" o \"Enbi-Ištar\".\n\n• La lista dice que gobernó 290 años. Otros reyes de su grupo también habrían gobernado cientos de años.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -1198,7 +1146,7 @@
          ],
          "text": [
             {
-               "text": "#### ¡Felicidades!\n\nTerminaste todos los niveles de esta familia.\n\nRecuerda: prefiere los documentos escritos durante la vida de las personas (fuentes primarias) a los libros escritos siglos después. Cuando dos fuentes primarias no concuerdan, afirma que el hecho ocurrió, sin precisar los detalles en los que discrepan. Pregunta también qué quería mostrar el autor, y busca a las personas que pudieron quedar fuera de la historia.",
+               "text": "#### ¡Felicidades!\n\nTerminaste todos los niveles de esta partida. Ahora sabes lo que hace un buen detective de la historia:\n\n🔎 Busca pistas hechas cerca del tiempo de la persona.\n\n🧩 Compara muchas pistas.\n\n👑 Pregunta qué quería mostrar el autor.\n\n💬 Dice \"no lo sé\" cuando no hay pistas.",
                "source": [],
                "date_time": null,
                "isTable": false,

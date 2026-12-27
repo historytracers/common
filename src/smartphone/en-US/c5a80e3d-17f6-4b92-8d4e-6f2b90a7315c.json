@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1798405000"
+      "1798425000"
    ],
    "authors": "",
    "reviewers": "",
@@ -99,7 +99,7 @@
                "PostMention": ""
             },
             {
-               "text": "This clay object has a list of kings and says how long each one ruled. It was written long after the first of them.\n\nSome of these kings were real. Others were never confirmed, and one of them would have ruled for 43,200 years.\n\nIn the game, you will compare this list with other sources and decide what we can accept.",
+               "text": "This clay object has a list of kings and says how long each one ruled. It was written long after the first of them.\n\nSome of these kings were real. Others were never confirmed: the list says that one of them ruled for 43,200 years!\n\nIn the game, you will be a detective. You will compare this list with other clues and find out what we can accept.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -136,7 +136,7 @@
          ],
          "text": [
             {
-               "text": "#### Rules\n\n**Goal:** Read what different sources say about the Sumerians and decide which information is the most reliable.\n\n**Rules:** There are 13 levels, and every game draws five of them at random, so you can play again and find new levels. Each level has two questions.\n\nTap the answer that you consider correct. A message explains every answer. When you answer correctly, tap **Next** to continue.",
+               "text": "#### Rules\n\nYou are a detective, and your mission is to learn about the Sumerian kings.\n\n1️⃣ Read the clues.\n\n2️⃣ Read the question and tap the best answer.\n\n3️⃣ A message explains every answer. If you make a mistake, you can try again.\n\n4️⃣ When you find the right answer, tap **Next**.\n\nEach game has 5 levels, and each level has 2 questions. There are 13 levels in total, so you can play again and find new ones.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -209,7 +209,7 @@
          ],
          "text": [
             {
-               "text": "#### Kings Before the Flood\n\n**What the sources say:**\n\n• The Weld-Blundell prism lists eight kings who held the kingship before the flood, in Eridu, Bad-tibira, Larag, Zimbir (Sippar) and Curuppag.\n\n• According to the list, Alulim ruled for 28,800 years and Alaljar for 36,000 years.\n\n• No evidence other than the prism has been found for these kings.",
+               "text": "#### Kings Before the Flood\n\n**What the clues say:**\n\n• The Sumerian King List names eight kings who ruled before a great flood.\n\n• The list says that King Alulim ruled for 28,800 years, and King Alaljar for 36,000 years.\n\n• Nobody has found any other clue about these kings.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -282,7 +282,7 @@
          ],
          "text": [
             {
-               "text": "#### Two Readings of the Same Reign\n\n**What the sources say:**\n\n• The *Sumerian King List* survives in more than one manuscript.\n\n• For Kullassina-bel, king of Kish, one reading gives 960 years and another gives 900 years, written as 960/900.\n\n• A question mark (?) marks readings that are damaged or uncertain.",
+               "text": "#### Two Numbers for the Same King\n\n**What the clues say:**\n\n• There is more than one old copy of the Sumerian King List.\n\n• One copy says that King Kullassina-bel ruled for 960 years. Another copy says 900 years.\n\n• Some parts of the copies are broken or hard to read.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -355,7 +355,7 @@
          ],
          "text": [
             {
-               "text": "#### Enmebaragesi: The Vase and the List\n\n**What the sources say:**\n\n• A vase inscription reads “me-bara2-si lugal kisz”: (En)mebaragesi, king of Kish.\n\n• The *Sumerian King List*, written much later, says that Enmebaragesi ruled for 900 years and conquered Elam.\n\n• He is the first king of Kish whose existence has been confirmed by archaeological evidence.",
+               "text": "#### Enmebaragesi: The Vase and the List\n\n**What the clues say:**\n\n• Someone found an old vase with writing on it. It says: \"Mebaragesi, king of Kish\". Kish was a Sumerian city.\n\n• The Sumerian King List was written much later. It says that this king, Enmebaragesi, ruled for 900 years.\n\n• He is the first king of Kish that we know from an object found by archaeologists.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -428,7 +428,7 @@
          ],
          "text": [
             {
-               "text": "#### Aga, Son of Enmebaragesi\n\n**What the sources say:**\n\n• The *Sumerian King List* says that Aga, son of Enmebaragesi, ruled for 625 years.\n\n• The poem *Gilgamesh and Aga* tells of a meeting between Aga and Gilgamesh, king of Uruk.\n\n• Unlike his father, Aga has no inscription from his time confirming him.",
+               "text": "#### Aga, Son of Enmebaragesi\n\n**What the clues say:**\n\n• The Sumerian King List says that King Aga was the son of Enmebaragesi and ruled for 625 years.\n\n• An old poem tells how Aga met another king, Gilgamesh.\n\n• We have a vase with the name of his father. But nobody has found an object with the name of Aga from his own time.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -501,7 +501,7 @@
          ],
          "text": [
             {
-               "text": "#### Enmerkar: Son or Grandson of Utu?\n\n**What the sources say:**\n\n• The *Sumerian King List* names Mec-ki-aj-gacer, son of Utu, as the first king of Eanna (Uruk), and Enmerkar as his son.\n\n• The epics *Enmerkar and the Lord of Aratta* and *Lugalbanda* describe Enmerkar as the son, not the grandson, of Utu.\n\n• According to the list, Enmerkar ruled for 420 years.",
+               "text": "#### Enmerkar: Son or Grandson?\n\n**What the clues say:**\n\n• Enmerkar was a king of the city of Uruk in the old stories.\n\n• The Sumerian King List says that he was a grandson of Utu, the god of the Sun.\n\n• Two old poems say that he was a son of Utu.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -574,7 +574,7 @@
          ],
          "text": [
             {
-               "text": "#### Gilgamesh: The King and the Epic\n\n**What the sources say:**\n\n• The *Epic of Gilgamesh* presents him as half human and half divine, and as a descendant of Lugalbanda.\n\n• The epic as we know it today is a compilation of older texts, such as *Gilgamesh and Aga*.\n\n• Inscriptions on the walls of Uruk attributed to Gilgamesh suggest that he may have existed.",
+               "text": "#### Gilgamesh: The King and the Story\n\n**What the clues say:**\n\n• The Epic of Gilgamesh is a very old story. In it, Gilgamesh is half human and half god.\n\n• This story was made by joining older texts.\n\n• There is writing on the walls of the city of Uruk that may talk about him. So he may have been a real king.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -659,22 +659,9 @@
          ],
          "text": [
             {
-               "text": "#### Meskalamdug: A King Missing from the List\n\n**What the sources say:**\n\n• Meskalamdug is not mentioned in the *Sumerian King List*, which Julian Reade describes as a list of kings “we cannot trust”.\n\n• Objects from his tomb and a cylinder seal identify him as *lugal* (king); Reade places the burials of these kings between <htdate0> and <htdate1>.\n\n• Reade suggests that Meskalamdug may have been the grandfather, rather than the father, of Mesannepada.",
+               "text": "#### Meskalamdug: A King Missing from the List\n\n**What the clues say:**\n\n• The Sumerian King List does not mention Meskalamdug.\n\n• But archaeologists found his tomb. Some objects and a seal have his name and say that he was a king.\n\n• A researcher thinks that he may have been the grandfather of another king, Mesannepada.",
                "source": [],
-               "date_time": [
-                  {
-                     "type": "gregory",
-                     "year": "-2390",
-                     "month": "-1",
-                     "day": "-1"
-                  },
-                  {
-                     "type": "gregory",
-                     "year": "-2280",
-                     "month": "-1",
-                     "day": "-1"
-                  }
-               ],
+               "date_time": null,
                "isTable": false,
                "imgdesc": "",
                "format": "markdown",
@@ -745,16 +732,9 @@
          ],
          "text": [
             {
-               "text": "#### Aannepada and Meskiagunna\n\n**What the sources say:**\n\n• A tablet found at Tell Al-'Ubaid, dated around <htdate0>, says: “A'annepada, king of Ur, son of Mesannepada, king of Ur, built the Ninhursag temple”.\n\n• The *Sumerian King List* does not mention Aannepada; it names Meskiagunna as a king of the First Dynasty of Ur.\n\n• No contemporary record of Meskiagunna has been found, and the list was probably compiled from oral traditions.",
+               "text": "#### Two Brothers: Aannepada and Meskiagunna\n\n**What the clues say:**\n\n• A small clay tablet, about 4,500 years old, says that King Aannepada was a son of King Mesannepada.\n\n• The Sumerian King List does not mention Aannepada. It names another son: Meskiagunna.\n\n• Nobody has found anything about Meskiagunna from his own time.",
                "source": [],
-               "date_time": [
-                  {
-                     "type": "gregory",
-                     "year": "-2500",
-                     "month": "-1",
-                     "day": "-1"
-                  }
-               ],
+               "date_time": null,
                "isTable": false,
                "imgdesc": "",
                "format": "markdown",
@@ -825,7 +805,7 @@
          ],
          "text": [
             {
-               "text": "#### Mesannepada, “King of Kish”\n\n**What the sources say:**\n\n• Artifacts from the royal cemetery and the tablet of Tell Al-'Ubaid confirm that Mesannepada existed.\n\n• Although he was king of Ur, Mesannepada used the title “King of Kish”, probably the dominant city of his time.\n\n• A cylinder names his wife *Ninbanda*; Glenn Magid notes that *Nin*+*Banda* may mean “young lady/queen”, and another text names *NU.GIG* as his wife.",
+               "text": "#### Mesannepada, “King of Kish”\n\n**What the clues say:**\n\n• Mesannepada was king of the city of Ur. Objects from his time show that he existed.\n\n• He called himself \"King of Kish\". Kish was another city, and it was very important.\n\n• One object calls his wife Ninbanda. This word can be a name, but it can also mean \"young queen\".",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -898,7 +878,7 @@
          ],
          "text": [
             {
-               "text": "#### Three Kings of Awan without Names\n\n**What the sources say:**\n\n• The *Sumerian King List* says that three kings ruled in Awan, for a total of 356 years.\n\n• Only the name of the third king is partially preserved: Ku-ul-..., who ruled for 36 years.\n\n• A second list, found in Susa, names twelve kings of Awan, and there is no known connection between the two lists.",
+               "text": "#### Three Kings without Names\n\n**What the clues say:**\n\n• The Sumerian King List says that three kings ruled in a place called Awan.\n\n• We can read only a piece of the name of the third king: \"Ku-ul...\". The other two names are lost.\n\n• There is another list, with twelve kings of Awan. Nobody knows if the two lists talk about the same kings.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -971,28 +951,9 @@
          ],
          "text": [
             {
-               "text": "#### The Twelve Kings of Awan\n\n**What the sources say:**\n\n• The list of twelve kings of Awan found in Susa was probably written between <htdate0> and <htdate1>.\n\n• The first seven kings, from Peli to Kikku-siwe-tempt, are not mentioned in any other known source.\n\n• An inscription dated to <htdate2> mentions “Luh-ishshan”, the eighth king, as a vassal of Sargon of Akkad.",
+               "text": "#### The Twelve Kings of Awan\n\n**What the clues say:**\n\n• A list found in the city of Susa has the names of twelve kings of Awan.\n\n• The first seven kings are only on this list.\n\n• The eighth king, Luhishshan, is also in a text from his own time, written more than 500 years before the list.",
                "source": [],
-               "date_time": [
-                  {
-                     "type": "gregory",
-                     "year": "-1800",
-                     "month": "-1",
-                     "day": "-1"
-                  },
-                  {
-                     "type": "gregory",
-                     "year": "-1600",
-                     "month": "-1",
-                     "day": "-1"
-                  },
-                  {
-                     "type": "gregory",
-                     "year": "-2325",
-                     "month": "-1",
-                     "day": "-1"
-                  }
-               ],
+               "date_time": null,
                "isTable": false,
                "imgdesc": "",
                "format": "markdown",
@@ -1075,22 +1036,9 @@
          ],
          "text": [
             {
-               "text": "#### Kutik-Inshushinak or Puzur-Inshushinak?\n\n**What the sources say:**\n\n• The last king of the list of twelve kings of Awan, Kutik-Inshushinak, is identified in some sources with Puzur-Inshushinak.\n\n• Puzur-Inshushinak is documented in at least twelve inscriptions, first as governor and later as king (*lugal*).\n\n• The previous king, Hita, may be mentioned in a treaty of <htdate0>, while Puzur-Inshushinak lived around <htdate1>.",
+               "text": "#### A King Who Wrote About Himself\n\n**What the clues say:**\n\n• Puzur-Inshushinak was a king. At least twelve texts from his own time talk about him.\n\n• Many researchers think that he is the last king on the list of the twelve kings of Awan.\n\n• The king before him on the list, Hita, may have lived about 180 years earlier.",
                "source": [],
-               "date_time": [
-                  {
-                     "type": "gregory",
-                     "year": "-2280",
-                     "month": "-1",
-                     "day": "-1"
-                  },
-                  {
-                     "type": "gregory",
-                     "year": "-2100",
-                     "month": "-1",
-                     "day": "-1"
-                  }
-               ],
+               "date_time": null,
                "isTable": false,
                "imgdesc": "",
                "format": "markdown",
@@ -1161,7 +1109,7 @@
          ],
          "text": [
             {
-               "text": "#### A King Whose Name Is Not Understood\n\n**What the sources say:**\n\n• In the second group of kings of Kish, the name of the last king has not been fully understood; researchers propose “Ibbi-Ea” or “Enbi-Ištar”.\n\n• The *Sumerian King List* says that he ruled for 290 years.\n\n• According to the list, the 8 kings of this group ruled for 3,195 years, about 399 years per king.",
+               "text": "#### A Name That Nobody Can Read\n\n**What the clues say:**\n\n• The Sumerian King List has a king of Kish whose name nobody understands well.\n\n• Researchers have two ideas for his name: \"Ibbi-Ea\" or \"Enbi-Ištar\".\n\n• The list says that he ruled for 290 years. Other kings of his group would have ruled for hundreds of years too.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -1198,7 +1146,7 @@
          ],
          "text": [
             {
-               "text": "#### Congratulations!\n\nYou finished all levels for this family.\n\nRemember: prefer documents written during the life of the people (primary sources) to books written centuries later. When two primary sources disagree, affirm that the event happened, without fixing the details on which they disagree. Also ask what the author wanted to show, and look for the people who may have been left out of the story.",
+               "text": "#### Congratulations!\n\nYou finished all the levels of this game. Now you know what a good history detective does:\n\n🔎 Looks for clues made close to the time of the person.\n\n🧩 Compares many clues.\n\n👑 Asks what the author wanted to show.\n\n💬 Says \"I do not know\" when there are no clues.",
                "source": [],
                "date_time": null,
                "isTable": false,
