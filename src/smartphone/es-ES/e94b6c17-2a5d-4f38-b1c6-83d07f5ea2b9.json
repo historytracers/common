@@ -1,0 +1,830 @@
+{
+   "title": "Arqueología mesoamericana",
+   "index": "literature_and_facts",
+   "sources": [
+      "d13c692c-e678-4c06-bf8b-00e23a51ade9"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798420000"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "d634a323-c9e2-49e3-ad90-34f0c8ba54d2",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "1e007481-9bd3-4a09-ad4d-6e812fe79641",
+               "text": "Parque Arqueológico de Copán",
+               "page": "https://ihah.hn/parque-arqueologico-copan/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "217bfbe4-4194-4fa1-bd0f-d44a9b783488",
+               "text": "Hutnick, Anastasia (2020)",
+               "page": "https://ahutnick.github.io/copanaltarqkings/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Altar Q\n\nHace mucho tiempo, el pueblo **maya** vivía en la ciudad de Copán, en la tierra que hoy llamamos Honduras. En <htdate0>, uno de sus reyes mandó hacer esta gran piedra, llamada **Altar Q**:",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "776",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<img src=\"https://www.historytracers.org/images/Copan/CopanAltarGenealogy2.jpg\" />",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Un gran altar cuadrado de piedra con reyes esculpidos en los lados, sentados uno al lado del otro.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Imagen del Altar Q en Copán, Honduras. Foto tomada durante una visita al sitio.*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Mira sus lados: hay reyes sentados uno al lado del otro. El altar muestra a 16 reyes, y el último es el rey que mandó hacerlo.\n\nEsta piedra es una gran pista, pero no nos cuenta todo. En el juego vas a ser un detective y a usar otras pistas para aprender más sobre estos reyes.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "bb3c7d18-825e-4a9b-a961-ca7bc9eb9228",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "bb3c7d18-825e-4a9b-a961-ca7bc9eb9228",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Reglas\n\nEres un detective, y tu misión es conocer a los reyes de Copán.\n\n1️⃣ Lee las pistas.\n\n2️⃣ Lee la pregunta y toca la mejor respuesta.\n\n3️⃣ Un mensaje explica cada respuesta. Si te equivocas, puedes intentarlo de nuevo.\n\n4️⃣ Cuando encuentres la respuesta correcta, toca **Siguiente**.\n\nCada partida tiene 5 niveles, y cada nivel tiene 2 preguntas. Hay 9 niveles en total, así que puedes jugar de nuevo y encontrar otros.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "bf3d82ee-97cd-4663-966c-1cf80c2ae478",
+         "prev": "d634a323-c9e2-49e3-ad90-34f0c8ba54d2",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "bf3d82ee-97cd-4663-966c-1cf80c2ae478",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "40720958-0917-420e-8504-8c73be6da1bd",
+               "text": "History Tracers Team. Indígenas (Copán)",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=df59310b-f67f-4c62-a41f-8e532dc90d1c",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "217bfbe4-4194-4fa1-bd0f-d44a9b783488",
+               "text": "Hutnick, Anastasia (2020)",
+               "page": "https://ahutnick.github.io/copanaltarqkings/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Reyes en fila\n\n**Lo que dicen las pistas:**\n\n• El Altar Q se hizo en <htdate0>. Muestra a 16 reyes, uno después del otro.\n\n• Otra piedra esculpida, llamada Estela 9, dice que el décimo rey, Luna Jaguar, era hijo del séptimo rey.\n\n• Los investigadores creen que el octavo y el noveno rey también pueden ser hijos del séptimo rey. Entonces los tres pueden ser hermanos.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "776",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "7da70972-ff69-4706-af6c-a4bc155d6aa3",
+         "prev": "bb3c7d18-825e-4a9b-a961-ca7bc9eb9228",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "7da70972-ff69-4706-af6c-a4bc155d6aa3",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "40720958-0917-420e-8504-8c73be6da1bd",
+               "text": "History Tracers Team. Indígenas (Copán)",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=df59310b-f67f-4c62-a41f-8e532dc90d1c",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "217bfbe4-4194-4fa1-bd0f-d44a9b783488",
+               "text": "Hutnick, Anastasia (2020)",
+               "page": "https://ahutnick.github.io/copanaltarqkings/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### El primer rey del altar\n\n**Lo que dicen las pistas:**\n\n• El primer rey del Altar Q es K’inich Yax K’uk’ Mo’. El altar se hizo en <htdate0>, cientos de años después de su muerte.\n\n• Las pistas sugieren que nació en otro lugar y que la ciudad ya existía cuando él llegó.\n\n• Se casó con una mujer de una familia importante de Copán. Los reyes que vinieron después lo respetaban mucho.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "776",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "19bf98be-2d75-4451-82ad-47f98a303b72",
+         "prev": "bf3d82ee-97cd-4663-966c-1cf80c2ae478",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "19bf98be-2d75-4451-82ad-47f98a303b72",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "40720958-0917-420e-8504-8c73be6da1bd",
+               "text": "History Tracers Team. Indígenas (Copán)",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=df59310b-f67f-4c62-a41f-8e532dc90d1c",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "217bfbe4-4194-4fa1-bd0f-d44a9b783488",
+               "text": "Hutnick, Anastasia (2020)",
+               "page": "https://ahutnick.github.io/copanaltarqkings/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¿Por qué se hizo el Altar Q?\n\n**Lo que dicen las pistas:**\n\n• El rey Yax Pasaj mandó hacer el Altar Q en <htdate0>. Es el último de los 16 reyes del altar.\n\n• No sabemos con seguridad quién era su padre. Sabemos que su madre venía de otra ciudad, Palenque.\n\n• El altar tenía una ofrenda de 15 jaguares, para pedir la protección de los reyes anteriores.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "776",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "87e9a630-d5f0-4744-b55a-4fb838fe4991",
+         "prev": "7da70972-ff69-4706-af6c-a4bc155d6aa3",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "87e9a630-d5f0-4744-b55a-4fb838fe4991",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "40720958-0917-420e-8504-8c73be6da1bd",
+               "text": "History Tracers Team. Indígenas (Copán)",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=df59310b-f67f-4c62-a41f-8e532dc90d1c",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "217bfbe4-4194-4fa1-bd0f-d44a9b783488",
+               "text": "Hutnick, Anastasia (2020)",
+               "page": "https://ahutnick.github.io/copanaltarqkings/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Contar una derrota de otra manera\n\n**Lo que dicen las pistas:**\n\n• En <htdate0>, un rey de Copán, Waxaklajuun Ubaah K’awiil, ayudó a un nuevo rey a empezar a gobernar la ciudad de Quiriguá.\n\n• Después, las dos ciudades lucharon. El rey de Copán perdió y lo mataron en <htdate1>.\n\n• En <htdate2>, otro rey de Copán terminó una escalera llena de escritura. El nuevo texto contaba esta historia de otra manera.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "724",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "738",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "755",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "7998d942-f6a3-40c0-892d-25c0e9471da6",
+         "prev": "19bf98be-2d75-4451-82ad-47f98a303b72",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "7998d942-f6a3-40c0-892d-25c0e9471da6",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "40720958-0917-420e-8504-8c73be6da1bd",
+               "text": "History Tracers Team. Indígenas (Copán)",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=df59310b-f67f-4c62-a41f-8e532dc90d1c",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "217bfbe4-4194-4fa1-bd0f-d44a9b783488",
+               "text": "Hutnick, Anastasia (2020)",
+               "page": "https://ahutnick.github.io/copanaltarqkings/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Un rey sin nombre\n\n**Lo que dicen las pistas:**\n\n• Una escalera llena de escritura dice que el noveno rey de Copán empezó a gobernar en <htdate0>.\n\n• Gobernó hasta <htdate1>, cuando Luna Jaguar se convirtió en rey.\n\n• Hoy nadie puede leer su nombre con seguridad.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "551",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "553",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "276b5cec-ece4-4ce1-a71e-6e361ebf997d",
+         "prev": "87e9a630-d5f0-4744-b55a-4fb838fe4991",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "276b5cec-ece4-4ce1-a71e-6e361ebf997d",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "40720958-0917-420e-8504-8c73be6da1bd",
+               "text": "History Tracers Team. Indígenas (Copán)",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=df59310b-f67f-4c62-a41f-8e532dc90d1c",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "217bfbe4-4194-4fa1-bd0f-d44a9b783488",
+               "text": "Hutnick, Anastasia (2020)",
+               "page": "https://ahutnick.github.io/copanaltarqkings/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Reyes con pocas pistas\n\n**Lo que dicen las pistas:**\n\n• Entre <htdate0> y <htdate1> tenemos muy pocas pistas sobre los reyes de Copán.\n\n• El cuarto rey, K’altuun Hix, está en el Altar Q y también en otros monumentos. El quinto rey quizás está en una piedra de otra ciudad, pero nadie está seguro.\n\n• El sexto rey está solo en el Altar Q, que se hizo mucho después.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "437",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "524",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "073bae4c-6772-4a9d-b066-9eaf8194d847",
+         "prev": "7998d942-f6a3-40c0-892d-25c0e9471da6",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "073bae4c-6772-4a9d-b066-9eaf8194d847",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "40720958-0917-420e-8504-8c73be6da1bd",
+               "text": "History Tracers Team. Indígenas (Copán)",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=df59310b-f67f-4c62-a41f-8e532dc90d1c",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "217bfbe4-4194-4fa1-bd0f-d44a9b783488",
+               "text": "Hutnick, Anastasia (2020)",
+               "page": "https://ahutnick.github.io/copanaltarqkings/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Signos de interrogación en el altar\n\n**Lo que dicen las pistas:**\n\n• En las imágenes del Altar Q en el sitio de History Tracers, cuatro reyes tienen un \"?\" en lugar de un nombre.\n\n• Estos cuatro reyes están esculpidos en el altar, como todos los demás.\n\n• A otro rey del altar, Waxaklajuun Ubaah K’awiil, lo llaman \"18 Conejo\" en muchos libros.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "a814fa7c-b949-4750-88db-148af58ee3b6",
+         "prev": "276b5cec-ece4-4ce1-a71e-6e361ebf997d",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "a814fa7c-b949-4750-88db-148af58ee3b6",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "40720958-0917-420e-8504-8c73be6da1bd",
+               "text": "History Tracers Team. Indígenas (Copán)",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=df59310b-f67f-4c62-a41f-8e532dc90d1c",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "217bfbe4-4194-4fa1-bd0f-d44a9b783488",
+               "text": "Hutnick, Anastasia (2020)",
+               "page": "https://ahutnick.github.io/copanaltarqkings/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Un rey sin estela\n\n**Lo que dicen las pistas:**\n\n• El rey K’ahk’ Joplaj Chan K’awiil gobernó poco tiempo, de <htdate0> a <htdate1>.\n\n• Muchos reyes mayas hicieron estelas, que son piedras altas con imágenes y escritura. Nadie ha encontrado una estela del tiempo de este rey.\n\n• Una escalera llena de escritura muestra su nombre cerca del nombre del rey siguiente. Los investigadores creen que eran padre e hijo.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "738",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "749",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "cf9426b7-5a55-4971-96f3-56a94e83f5f0",
+         "prev": "073bae4c-6772-4a9d-b066-9eaf8194d847",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "cf9426b7-5a55-4971-96f3-56a94e83f5f0",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "40720958-0917-420e-8504-8c73be6da1bd",
+               "text": "History Tracers Team. Indígenas (Copán)",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=df59310b-f67f-4c62-a41f-8e532dc90d1c",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "217bfbe4-4194-4fa1-bd0f-d44a9b783488",
+               "text": "Hutnick, Anastasia (2020)",
+               "page": "https://ahutnick.github.io/copanaltarqkings/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¿Quiénes eran los padres de Butz’ Chan?\n\n**Lo que dicen las pistas:**\n\n• Unas piedras altas con escritura, llamadas estelas, muestran que Butz’ Chan fue rey de Copán de <htdate0> a <htdate1>.\n\n• En el Altar Q, viene justo después del rey Luna Jaguar.\n\n• Ninguna pista nos dice quiénes eran sus padres o sus hijos.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "578",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "628",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "ce499663-65c1-4816-980a-667bac7ab123",
+         "prev": "a814fa7c-b949-4750-88db-148af58ee3b6",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "ce499663-65c1-4816-980a-667bac7ab123",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¡Felicidades!\n\nTerminaste todos los niveles de esta partida. Ahora sabes lo que hace un buen detective de la historia:\n\n🔎 Busca pistas hechas cerca del tiempo de la persona.\n\n🧩 Compara muchas pistas.\n\n👑 Pregunta qué quería mostrar el autor.\n\n💬 Dice \"no lo sé\" cuando no hay pistas.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "cf9426b7-5a55-4971-96f3-56a94e83f5f0",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
