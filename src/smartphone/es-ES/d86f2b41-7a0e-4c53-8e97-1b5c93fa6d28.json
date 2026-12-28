@@ -1,0 +1,1730 @@
+{
+   "title": "Nuestro apellido",
+   "index": "literature_and_facts",
+   "sources": [
+      "d13c692c-e678-4c06-bf8b-00e23a51ade9"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798440000"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "2edc269d-5776-42fe-a520-78403ecf92ca",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### ¿Los parientes tienen el mismo apellido?\n\nEl **apellido** es un nombre que viene de nuestra familia.\n\nPiensa en tus padres, en tus abuelos, en tus tíos, en tus tías y en tus primos.\n\n¿Los parientes siempre llevan el mismo apellido?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "013e5e7d-3814-45a6-bf8b-303d20315ed9",
+         "prev": "",
+         "jumpTo": "",
+         "answer": "no",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "013e5e7d-3814-45a6-bf8b-303d20315ed9",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Apellidos diferentes, misma familia\n\n¡No, no siempre! Los parientes pueden tener apellidos diferentes:\n\n👧 Hace mucho tiempo, un hermano podía usar el apellido del padre, y su hermana, el apellido de la madre.\n\n💍 En algunos lugares, las personas cambian de apellido cuando se casan.\n\n👦 Los primos pueden tener apellidos de otros lados de la familia.\n\nEn el pasado, un apellido también podía ser **abandonado**: los hijos dejaban de usarlo. Y, cientos de años después, ¡alguien de la familia podía usarlo **de nuevo**!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "a65918ef-ebae-496b-af34-2863c37ae862",
+         "prev": "2edc269d-5776-42fe-a520-78403ecf92ca",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "a65918ef-ebae-496b-af34-2863c37ae862",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### ¿Debemos cambiar un apellido de lugar?\n\nImagina que un apellido vino de una bisabuela.\n\nDespués, alguien escribe que vino del bisabuelo. Ahora nadie puede ver que vino de una mujer.\n\n¿Debemos pasar un apellido a otra persona para esconder a las mujeres de una familia?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "3dd2f784-8653-447c-976a-a475f8c906aa",
+         "prev": "013e5e7d-3814-45a6-bf8b-303d20315ed9",
+         "jumpTo": "",
+         "answer": "no",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "3dd2f784-8653-447c-976a-a475f8c906aa",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¿Por qué se escondió a las mujeres?\n\n¡No, no debemos! Esto cuenta una historia falsa. Pero ocurrió.\n\nEn algunos lugares, las mujeres no eran tratadas como iguales a los hombres. Muchas personas pensaban que solo la familia del padre era importante.\n\nPor eso, algunos libros olvidaron los nombres de las madres y de las abuelas, o dieron sus apellidos a hombres.\n\nEso no era justo. **Las mujeres y los hombres tienen el mismo valor**, y nuestros antepasados están en los dos lados: el de la madre y el del padre.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "b5eec42b-0091-4f28-b01e-26e50b8baf1a",
+         "prev": "a65918ef-ebae-496b-af34-2863c37ae862",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "b5eec42b-0091-4f28-b01e-26e50b8baf1a",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Palabras para conocer\n\nEn el juego vas a conocer a la familia **Leme**. Vino de la ciudad de Brujas, vivió en Portugal y después fue a Brasil.\n\nEstas palabras te van a ayudar:\n\n📜 **Documento**: un papel escrito en la época en que vivieron las personas.\n\n✍️ **Testamento**: un papel que dice quién recibe las cosas de una persona después de su muerte.\n\n📋 **Inventario**: una lista de las cosas que dejó una persona. Muchas veces nombra a los hijos.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "334638bd-cb87-4583-b327-dd25d2799ff9",
+         "prev": "3dd2f784-8653-447c-976a-a475f8c906aa",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "334638bd-cb87-4583-b327-dd25d2799ff9",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Reglas\n\nEres un detective, y tu misión es conocer a la familia Leme.\n\n1️⃣ Lee las pistas.\n\n2️⃣ Lee la pregunta y toca la mejor respuesta.\n\n3️⃣ Un mensaje explica cada respuesta. Si te equivocas, puedes intentarlo de nuevo.\n\n4️⃣ Cuando encuentres la respuesta correcta, toca **Siguiente**.\n\nCada partida tiene 5 niveles, y cada nivel tiene 2 preguntas. Hay 18 niveles en total, así que puedes jugar de nuevo y encontrar otros.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "0ce30394-7f04-478d-9366-3e8dfbea374b",
+         "prev": "b5eec42b-0091-4f28-b01e-26e50b8baf1a",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "0ce30394-7f04-478d-9366-3e8dfbea374b",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "527fe61b-b4c6-4ebe-9e4d-117211cbcefa",
+               "text": "Inventários e Testamentos",
+               "page": "https://archive.org/details/inventarios-e-testamentos-vol-01-a-31",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "ec81d3ea-1e5c-4f4a-985c-df0c1265fdda",
+               "text": "Viotti, Hélio A. (1996)",
+               "page": "https://www.asbrap.org.br/revista/artigos/rev3_art1.pdf",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1996",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "6ef48d0f-e4b1-484c-9fac-8a286ff00917",
+               "text": "de Castro, Luiz P. M. (1938)",
+               "page": "https://books.google.com.br/books?id=SVFlAAAAMAAJ&hl=pt-BR",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1938",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### El apellido que cambió de lugar\n\n**Lo que dicen las pistas:**\n\n• Leonor Leme estaba casada con Braz Esteves.\n\n• Los documentos de su época lo llaman Braz Esteves. Su hijo, Pedro Leme, también dijo este nombre.\n\n• En <htdate0>, Pedro y su hermana pidieron un título para familias importantes. En ese papel, su padre tiene un nombre nuevo: ¡Braz Esteves Leme!",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "1640",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "159e5d35-9d05-4852-bba4-3f8056f9beed",
+         "prev": "334638bd-cb87-4583-b327-dd25d2799ff9",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "159e5d35-9d05-4852-bba4-3f8056f9beed",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "527fe61b-b4c6-4ebe-9e4d-117211cbcefa",
+               "text": "Inventários e Testamentos",
+               "page": "https://archive.org/details/inventarios-e-testamentos-vol-01-a-31",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Un hermano y una hermana\n\n**Lo que dicen las pistas:**\n\n• Lucrécia Leme era hija de Leonor Leme. Se casó con Fernão Dias.\n\n• Los documentos antiguos llaman a uno de sus hijos Pero Dias.\n\n• Los documentos antiguos llaman a una de sus hijas Luzia Leme. Ella se casó con Pedro Vaz de Barros.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "1bb180cb-18b9-4700-9b90-f363914bbff4",
+         "prev": "0ce30394-7f04-478d-9366-3e8dfbea374b",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "1bb180cb-18b9-4700-9b90-f363914bbff4",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "527fe61b-b4c6-4ebe-9e4d-117211cbcefa",
+               "text": "Inventários e Testamentos",
+               "page": "https://archive.org/details/inventarios-e-testamentos-vol-01-a-31",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "baab6f07-714e-40ca-abea-775fb55e1968",
+               "text": "Torre do Tombo, Habilitações (Pedro Dias Paes)",
+               "page": "https://digitarq.arquivos.pt/documentDetails/6d925ed57038458889e5b2f9114f14d9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### El apellido que volvió\n\n**Lo que dicen las pistas:**\n\n• Lucrécia Leme tuvo un hijo llamado Pero Dias. Su nieto era Fernão Dias Paes, y su bisnieto era Garcia Rodrigues Paes.\n\n• Muchos años después, la hija de Garcia se llamaba Lucrécia Leme Borges.\n\n• Un hijo de Garcia dijo que sus antepasados siempre habían usado el apellido Leme, de padre a hijo.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "6ac167fc-2826-487d-9d92-14a6a7919da9",
+         "prev": "159e5d35-9d05-4852-bba4-3f8056f9beed",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "6ac167fc-2826-487d-9d92-14a6a7919da9",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "a0fb89b0-34b3-485c-bd96-ec5c9b20d922",
+               "text": "Chancelaria Régia, Afonso V",
+               "page": "https://digitarq.arquivos.pt/documentDetails/7336fa1bb997458ea1408e142f93605f",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "94c71cd7-d6c1-4f05-aa78-73b7b2fce000",
+               "text": "Silva Leme, Luiz G. (1904)",
+               "page": "https://archive.org/details/GenealogiaPaulistana",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1904",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Los hijos de Maertin\n\n**Lo que dicen las pistas:**\n\n• Maertin Lem era un comerciante de la ciudad de Brujas. Se fue a vivir a Lisboa y tuvo hijos con Leonor Rodrigues.\n\n• Una carta del rey, escrita cuando ellos estaban vivos, nombra a tres hijos: Martim, Antonio y Rui.\n\n• Un libro escrito más de 400 años después nombra a seis hijos. Catharina es uno de ellos.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "42f71710-8518-443f-a19b-e5828ffd4b87",
+         "prev": "1bb180cb-18b9-4700-9b90-f363914bbff4",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "42f71710-8518-443f-a19b-e5828ffd4b87",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "527fe61b-b4c6-4ebe-9e4d-117211cbcefa",
+               "text": "Inventários e Testamentos",
+               "page": "https://archive.org/details/inventarios-e-testamentos-vol-01-a-31",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "e3d46827-def1-498a-aa72-ff5f3fe8b141",
+               "text": "Paes Leme, Pedro T. de A. (1976)",
+               "page": "https://archive.org/search?query=creator%3A%22LEME%2C+Pedro+Taques+de+Almeida+Paes%22",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1976",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "94c71cd7-d6c1-4f05-aa78-73b7b2fce000",
+               "text": "Silva Leme, Luiz G. (1904)",
+               "page": "https://archive.org/details/GenealogiaPaulistana",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1904",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### El hermano que nunca existió\n\n**Lo que dicen las pistas:**\n\n• En su testamento, Pero Leme nombra solo a dos hijas: Leonor Leme y Antonia. No nombra a ningún hijo varón.\n\n• Fernão Dias era el marido de Lucrécia Leme, una hija de Leonor.\n\n• Cientos de años después, un escritor se equivocó: dijo que Fernão era hijo de Pero. Otro escritor repitió el error.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "e43aafe0-94c5-46e7-afbf-ef23843cf858",
+         "prev": "6ac167fc-2826-487d-9d92-14a6a7919da9",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "e43aafe0-94c5-46e7-afbf-ef23843cf858",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "c869756f-1ef3-46f8-807f-a291bfa4a152",
+               "text": "Paes Leme, Margarida O. R. (2016)",
+               "page": "https://www.asbrap.org.br/revista/artigos/rev22_art1.pdf",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2016",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "e3d46827-def1-498a-aa72-ff5f3fe8b141",
+               "text": "Paes Leme, Pedro T. de A. (1976)",
+               "page": "https://archive.org/search?query=creator%3A%22LEME%2C+Pedro+Taques+de+Almeida+Paes%22",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1976",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Demasiado joven para casarse\n\n**Lo que dicen las pistas:**\n\n• Un libro dice que Leonor Leme ya estaba casada en <htdate0>.\n\n• Un documento de <htdate1> muestra a sus padres preparándose para ir a Brasil. Una investigadora piensa que Leonor tenía 2 años en esa época.\n\n• Su primer hijo nació en <htdate2>.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "1550",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "1542",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "1560",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "f6a172e0-2783-4d5a-b848-22e8d1d2bf9a",
+         "prev": "42f71710-8518-443f-a19b-e5828ffd4b87",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "f6a172e0-2783-4d5a-b848-22e8d1d2bf9a",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "527fe61b-b4c6-4ebe-9e4d-117211cbcefa",
+               "text": "Inventários e Testamentos",
+               "page": "https://archive.org/details/inventarios-e-testamentos-vol-01-a-31",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "e3d46827-def1-498a-aa72-ff5f3fe8b141",
+               "text": "Paes Leme, Pedro T. de A. (1976)",
+               "page": "https://archive.org/search?query=creator%3A%22LEME%2C+Pedro+Taques+de+Almeida+Paes%22",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1976",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¿Cuántos hijos?\n\n**Lo que dicen las pistas:**\n\n• En su testamento, Matheus Leme dijo que tuvo nueve hijos, y que seis de ellos estaban vivos.\n\n• Libros escritos mucho después dicen que tuvo siete hijos.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "f97da48b-c3a4-49b4-8c63-6f41ee327751",
+         "prev": "e43aafe0-94c5-46e7-afbf-ef23843cf858",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "f97da48b-c3a4-49b4-8c63-6f41ee327751",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "527fe61b-b4c6-4ebe-9e4d-117211cbcefa",
+               "text": "Inventários e Testamentos",
+               "page": "https://archive.org/details/inventarios-e-testamentos-vol-01-a-31",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "32903d58-ff1b-40b0-bf64-31c8604f47ce",
+               "text": "Atas de São Paulo",
+               "page": "https://www.saopaulo.sp.leg.br/static/atas_anais_cmsp/anadig/Volumes/at1596-1622v02.pdf",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "94c71cd7-d6c1-4f05-aa78-73b7b2fce000",
+               "text": "Silva Leme, Luiz G. (1904)",
+               "page": "https://archive.org/details/GenealogiaPaulistana",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1904",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Dos fechas, una muerte\n\n**Lo que dicen las pistas:**\n\n• El mismo escritor da dos años para la muerte de Simão Borges: <htdate0> y <htdate1>.\n\n• Papeles de la villa muestran que Simão estaba trabajando en <htdate2>.\n\n• El inventario con sus cosas se hizo en <htdate3>, después de su muerte.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "1632",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "1623",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "1630",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "1633",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "7d2937c1-aa8b-4b53-b2b6-13c8a9022796",
+         "prev": "f6a172e0-2783-4d5a-b848-22e8d1d2bf9a",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "7d2937c1-aa8b-4b53-b2b6-13c8a9022796",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "527fe61b-b4c6-4ebe-9e4d-117211cbcefa",
+               "text": "Inventários e Testamentos",
+               "page": "https://archive.org/details/inventarios-e-testamentos-vol-01-a-31",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "e3d46827-def1-498a-aa72-ff5f3fe8b141",
+               "text": "Paes Leme, Pedro T. de A. (1976)",
+               "page": "https://archive.org/search?query=creator%3A%22LEME%2C+Pedro+Taques+de+Almeida+Paes%22",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1976",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Lo correcto y lo falso en un libro\n\n**Lo que dicen las pistas:**\n\n• Dos libros posteriores dicen que Manuel João Branco murió en São Paulo.\n\n• Su inventario dice que murió en Lisboa.\n\n• Uno de los libros tiene los nombres correctos de sus padres: son los mismos nombres del testamento.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "6cb13eeb-a198-4eef-90de-5751ff180f84",
+         "prev": "f97da48b-c3a4-49b4-8c63-6f41ee327751",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "6cb13eeb-a198-4eef-90de-5751ff180f84",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "527fe61b-b4c6-4ebe-9e4d-117211cbcefa",
+               "text": "Inventários e Testamentos",
+               "page": "https://archive.org/details/inventarios-e-testamentos-vol-01-a-31",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Dos nombres para un padre\n\n**Lo que dicen las pistas:**\n\n• Un documento de <htdate0> nombra a dos niños, Jeronymo y Matheus. Eran nietos de Braz Esteves Leme.\n\n• Una página dice que su padre, que había muerto, se llamaba Jorge.\n\n• Otra página del mismo documento lo llama Belchior.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "1636",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "15e01ef1-031b-4f75-8adc-560ef3e2d859",
+         "prev": "7d2937c1-aa8b-4b53-b2b6-13c8a9022796",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "15e01ef1-031b-4f75-8adc-560ef3e2d859",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "527fe61b-b4c6-4ebe-9e4d-117211cbcefa",
+               "text": "Inventários e Testamentos",
+               "page": "https://archive.org/details/inventarios-e-testamentos-vol-01-a-31",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "e3d46827-def1-498a-aa72-ff5f3fe8b141",
+               "text": "Paes Leme, Pedro T. de A. (1976)",
+               "page": "https://archive.org/search?query=creator%3A%22LEME%2C+Pedro+Taques+de+Almeida+Paes%22",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1976",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¿Salvador o Antonio?\n\n**Lo que dicen las pistas:**\n\n• El inventario de un padre nombra a cuatro hijos: Pedro, Salvador, Ignez y Luzia.\n\n• El inventario de la abuela nombra a cuatro nietos: Pedro, Antonio, Ignez y Luzia.\n\n• Un libro posterior dice que Antonio recibió el nombre Salvador cuando lo bautizaron.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "5e8bcb02-1681-449e-9588-7803eac5d9e2",
+         "prev": "6cb13eeb-a198-4eef-90de-5751ff180f84",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "5e8bcb02-1681-449e-9588-7803eac5d9e2",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "527fe61b-b4c6-4ebe-9e4d-117211cbcefa",
+               "text": "Inventários e Testamentos",
+               "page": "https://archive.org/details/inventarios-e-testamentos-vol-01-a-31",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "e3d46827-def1-498a-aa72-ff5f3fe8b141",
+               "text": "Paes Leme, Pedro T. de A. (1976)",
+               "page": "https://archive.org/search?query=creator%3A%22LEME%2C+Pedro+Taques+de+Almeida+Paes%22",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1976",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Las hijas de Antonia\n\n**Lo que dicen las pistas:**\n\n• En su testamento, Antonia Leme nombra a sus hijas Maria do Prado y Maria Lemes.\n\n• Una lista hecha después de su muerte nombra a Maria do Prado y a otra hija: Antonia de Castro.\n\n• El marido de Maria do Prado es André Corrêa en el testamento, y André Rodrigues Saraiva en la lista.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "e23e7d9a-61fe-4f5d-8e77-d4b86fff55f5",
+         "prev": "15e01ef1-031b-4f75-8adc-560ef3e2d859",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "e23e7d9a-61fe-4f5d-8e77-d4b86fff55f5",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "ec81d3ea-1e5c-4f4a-985c-df0c1265fdda",
+               "text": "Viotti, Hélio A. (1996)",
+               "page": "https://www.asbrap.org.br/revista/artigos/rev3_art1.pdf",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1996",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "fb5e9487-ba37-4723-88e0-19c9c13a7feb",
+               "text": "Castro Coelho, H. V. (2001)",
+               "page": "https://www.asbrap.org.br/revista/artigos/rev8_art8.pdf",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2001",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¡Yo estaba allí!\n\n**Lo que dicen las pistas:**\n\n• Aleixo Leme dijo que participó en una obra de teatro en la villa de São Vicente.\n\n• Un escritor que vivió cientos de años después dice que la obra fue en la villa de São Paulo.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "4fa0c2aa-82a3-41d6-8f05-78831eecee37",
+         "prev": "5e8bcb02-1681-449e-9588-7803eac5d9e2",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "4fa0c2aa-82a3-41d6-8f05-78831eecee37",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "527fe61b-b4c6-4ebe-9e4d-117211cbcefa",
+               "text": "Inventários e Testamentos",
+               "page": "https://archive.org/details/inventarios-e-testamentos-vol-01-a-31",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "94c71cd7-d6c1-4f05-aa78-73b7b2fce000",
+               "text": "Silva Leme, Luiz G. (1904)",
+               "page": "https://archive.org/details/GenealogiaPaulistana",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1904",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Un papel antiguo en un libro nuevo\n\n**Lo que dicen las pistas:**\n\n• Fernão Dias murió en <htdate0>. En su testamento dice que su hijo Francisco se casó en Bahía.\n\n• Cientos de años después, su testamento se copió, palabra por palabra, y se imprimió en un libro.\n\n• Otro libro posterior cuenta una historia diferente: dice que su hijo Antonio se casó en Bahía.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "1605",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "0d7b4b81-0432-427c-9ab5-d49dd3d3020b",
+         "prev": "e23e7d9a-61fe-4f5d-8e77-d4b86fff55f5",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "0d7b4b81-0432-427c-9ab5-d49dd3d3020b",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "c869756f-1ef3-46f8-807f-a291bfa4a152",
+               "text": "Paes Leme, Margarida O. R. (2016)",
+               "page": "https://www.asbrap.org.br/revista/artigos/rev22_art1.pdf",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2016",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "ec81d3ea-1e5c-4f4a-985c-df0c1265fdda",
+               "text": "Viotti, Hélio A. (1996)",
+               "page": "https://www.asbrap.org.br/revista/artigos/rev3_art1.pdf",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1996",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "94c71cd7-d6c1-4f05-aa78-73b7b2fce000",
+               "text": "Silva Leme, Luiz G. (1904)",
+               "page": "https://archive.org/details/GenealogiaPaulistana",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1904",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¿Dónde vivían?\n\n**Lo que dicen las pistas:**\n\n• Un documento de <htdate0> muestra a Pero Leme y a su esposa vendiendo sus tierras en Óbidos, en Portugal, antes de ir a Brasil.\n\n• Otra persona dijo que una hija de Pero nació en Óbidos.\n\n• Un libro escrito cientos de años después dice que la familia vino de la isla de Madeira.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "1542",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "1983cad5-be94-4028-b694-2246559e1ae3",
+         "prev": "4fa0c2aa-82a3-41d6-8f05-78831eecee37",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "1983cad5-be94-4028-b694-2246559e1ae3",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "527fe61b-b4c6-4ebe-9e4d-117211cbcefa",
+               "text": "Inventários e Testamentos",
+               "page": "https://archive.org/details/inventarios-e-testamentos-vol-01-a-31",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "e3d46827-def1-498a-aa72-ff5f3fe8b141",
+               "text": "Paes Leme, Pedro T. de A. (1976)",
+               "page": "https://archive.org/search?query=creator%3A%22LEME%2C+Pedro+Taques+de+Almeida+Paes%22",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1976",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Una idea injusta\n\n**Lo que dicen las pistas:**\n\n• Leonor Leme y Braz Esteves tenían un hijo llamado Braz Esteves Leme. Él tuvo hijos con mujeres indígenas.\n\n• En <htdate0>, un juez dijo que los hijos debían recibir lo que su padre había dejado. Después, quienes lo recibieron fueron el hermano y la hermana de Braz.\n\n• En esa época, algunas personas tenían una idea: pensaban que las familias nobles eran mejores que las familias indígenas. Era solo una idea, y estaba equivocada. Todas las personas tienen el mismo valor.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "1636",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "06c06a50-421a-4470-aff4-1d17fad4bf92",
+         "prev": "0d7b4b81-0432-427c-9ab5-d49dd3d3020b",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "06c06a50-421a-4470-aff4-1d17fad4bf92",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "527fe61b-b4c6-4ebe-9e4d-117211cbcefa",
+               "text": "Inventários e Testamentos",
+               "page": "https://archive.org/details/inventarios-e-testamentos-vol-01-a-31",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "ec81d3ea-1e5c-4f4a-985c-df0c1265fdda",
+               "text": "Viotti, Hélio A. (1996)",
+               "page": "https://www.asbrap.org.br/revista/artigos/rev3_art1.pdf",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1996",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "e3d46827-def1-498a-aa72-ff5f3fe8b141",
+               "text": "Paes Leme, Pedro T. de A. (1976)",
+               "page": "https://archive.org/search?query=creator%3A%22LEME%2C+Pedro+Taques+de+Almeida+Paes%22",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1976",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¿Un abuelo noble?\n\n**Lo que dicen las pistas:**\n\n• Un libro posterior dice que Paschoal Leite era un noble de las islas Azores.\n\n• Personas que vivieron mucho más cerca de su época dijeron que tenía antepasados indígenas.\n\n• Un documento sobre la familia de su hija lo llama solo Paschoal Leite, y no dice que fuera noble.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "3a3fe51a-3423-472e-9782-2b13a8f67aa4",
+         "prev": "1983cad5-be94-4028-b694-2246559e1ae3",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "3a3fe51a-3423-472e-9782-2b13a8f67aa4",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "527fe61b-b4c6-4ebe-9e4d-117211cbcefa",
+               "text": "Inventários e Testamentos",
+               "page": "https://archive.org/details/inventarios-e-testamentos-vol-01-a-31",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "e3d46827-def1-498a-aa72-ff5f3fe8b141",
+               "text": "Paes Leme, Pedro T. de A. (1976)",
+               "page": "https://archive.org/search?query=creator%3A%22LEME%2C+Pedro+Taques+de+Almeida+Paes%22",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1976",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "94c71cd7-d6c1-4f05-aa78-73b7b2fce000",
+               "text": "Silva Leme, Luiz G. (1904)",
+               "page": "https://archive.org/details/GenealogiaPaulistana",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1904",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Un apellido más largo\n\n**Lo que dicen las pistas:**\n\n• Fernão Dias y Lucrécia Leme tuvieron varios hijos. Libros posteriores llaman a dos de ellos Fernão Dias Paes Leme y Pedro Dias Paes Leme.\n\n• Los documentos de su época los llaman Fernão Dias Leme y Pero Dias.\n\n• Uno de los escritores se llamaba Pedro Taques de Almeida Paes Leme.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "76c566cd-2ab3-463e-a717-25c6302abadc",
+         "prev": "06c06a50-421a-4470-aff4-1d17fad4bf92",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "76c566cd-2ab3-463e-a717-25c6302abadc",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¡Felicidades!\n\nTerminaste todos los niveles de esta partida. Ahora sabes lo que hace un buen detective de la historia:\n\n🔎 Busca pistas hechas cerca del tiempo de la persona.\n\n🧩 Compara muchas pistas.\n\n👩 Busca a las mujeres y a todas las personas que fueron escondidas.\n\n💬 Dice \"no lo sé\" cuando no hay pistas.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "3a3fe51a-3423-472e-9782-2b13a8f67aa4",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}

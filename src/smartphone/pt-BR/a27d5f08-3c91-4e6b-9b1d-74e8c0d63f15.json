@@ -1,0 +1,861 @@
+{
+   "title": "Você é meu pai?",
+   "index": "literature_and_facts",
+   "sources": [
+      "d13c692c-e678-4c06-bf8b-00e23a51ade9"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798430000"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "d3913e97-00c6-4521-a0af-46460799985e",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### Quem são os pais?\n\nToda pessoa nasceu de uma mãe e de um pai. Eles também tiveram pais, e os pais dos pais deles também!\n\nPense na sua família, nos seus amigos e nas pessoas que viveram há muito tempo.\n\nÉ sempre fácil encontrar os pais de uma pessoa?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "43be4579-d753-4fc2-9e87-ee60dac9741c",
+         "prev": "",
+         "jumpTo": "",
+         "answer": "no",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "43be4579-d753-4fc2-9e87-ee60dac9741c",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### Inventando antepassados\n\nEncontrar os pais nem sempre é fácil. Algumas pessoas nunca conheceram os seus pais, e cresceram com outras pessoas que as amam. E, há muito tempo, muitos nomes nunca foram escritos.\n\nAs pessoas que vieram antes de nós, como os nossos bisavós, são os nossos **antepassados**.\n\nAlgumas pessoas queriam parecer importantes, como os reis. Você acredita que alguém pode inventar antepassados para se ligar a pessoas famosas?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "06c9286b-7669-4372-b9b2-6a6bb40ae035",
+         "prev": "d3913e97-00c6-4521-a0af-46460799985e",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "06c9286b-7669-4372-b9b2-6a6bb40ae035",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "58392272-a65f-4767-85ac-9da42748d4c2",
+               "text": "History Tracers Team. Maia",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=58392272-a65f-4767-85ac-9da42748d4c2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Uma pista no nome\n\nSim, algumas pessoas fizeram isso! Há muito tempo, a família **Maia** vivia na terra que hoje chamamos de Portugal. Centenas de anos depois, alguns livros ligaram esta família a um rei, mas não há provas.\n\nComo podemos verificar? Naquele tempo, o sobrenome era uma pista sobre o pai:\n\n👉 **Ramires**: filho ou filha de Ramiro.\n\n👉 **Soares**: filho ou filha de Soeiro.\n\n👉 **Mendes**: filho ou filha de Mendo, também chamado de Mem.\n\nHoje, os sobrenomes não funcionam assim. Mas, no jogo, eles vão ajudar você!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "561930d8-d75e-4285-af13-e208bcd7eaa4",
+         "prev": "43be4579-d753-4fc2-9e87-ee60dac9741c",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "561930d8-d75e-4285-af13-e208bcd7eaa4",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Regras\n\nVocê é um detetive, e a sua missão é conhecer a família Maia.\n\n1️⃣ Leia as pistas.\n\n2️⃣ Leia a pergunta e toque na melhor resposta.\n\n3️⃣ Uma mensagem explica cada resposta. Se você errar, pode tentar de novo.\n\n4️⃣ Quando encontrar a resposta certa, toque em **Próximo**.\n\nCada partida tem 5 níveis, e cada nível tem 2 perguntas. São 9 níveis no total, então você pode jogar de novo e encontrar outros.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "60ad99fd-57db-4c3d-af6e-d9d88af2a677",
+         "prev": "06c9286b-7669-4372-b9b2-6a6bb40ae035",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "60ad99fd-57db-4c3d-af6e-d9d88af2a677",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "58392272-a65f-4767-85ac-9da42748d4c2",
+               "text": "History Tracers Team. Maia",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=58392272-a65f-4767-85ac-9da42748d4c2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "f7a65165-8bec-41d5-8200-dc9e38f3786c",
+               "text": "Mattoso, José (1969)",
+               "page": "http://hdl.handle.net/10400.26/1830",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1969",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "533919ff-5981-4e0c-8d92-46be8057cdab",
+               "text": "Herculano, Alexandre (1860)",
+               "page": "https://purl.pt/12270",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1860",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### O filho de um rei?\n\n**O que as pistas dizem:**\n\n• Livros sobre famílias chamam este homem de Alboazar Ramires, filho do rei Ramiro. Eles foram escritos centenas de anos depois da vida dele.\n\n• Documentos mais antigos o chamam de Aboazar Lovesendes. As pessoas ainda se lembravam dele em uma lista de <htdate0>.\n\n• Ramires quer dizer filho de Ramiro. Lovesendes quer dizer filho de Lovesendo.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "1092",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "838cf399-c3d9-4a59-9214-f533a6cd7264",
+         "prev": "561930d8-d75e-4285-af13-e208bcd7eaa4",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "838cf399-c3d9-4a59-9214-f533a6cd7264",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "58392272-a65f-4767-85ac-9da42748d4c2",
+               "text": "History Tracers Team. Maia",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=58392272-a65f-4767-85ac-9da42748d4c2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "94cddc67-cec8-414a-9885-6d3e7ee952ba",
+               "text": "Sousa, Manuel. et al. (1646)",
+               "page": "https://archive.org/details/nobiliariodelcon00pedr",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1646",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "f7a65165-8bec-41d5-8200-dc9e38f3786c",
+               "text": "Mattoso, José (1969)",
+               "page": "http://hdl.handle.net/10400.26/1830",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1969",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### O último dia de um herói\n\n**O que as pistas dizem:**\n\n• Um livro diz que Gonçalo Mendes tinha 95 anos quando venceu duas batalhas em um só dia, e depois morreu.\n\n• Outro livro diz que ele tinha 80 anos.\n\n• Os livros não dizem onde encontraram esta história.\n\n• Um documento de <htdate0> diz que Gonçalo era filho de Mendo.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "1075",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "ce55003f-b3bd-4871-9142-d89d70a3c013",
+         "prev": "60ad99fd-57db-4c3d-af6e-d9d88af2a677",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "ce55003f-b3bd-4871-9142-d89d70a3c013",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "58392272-a65f-4767-85ac-9da42748d4c2",
+               "text": "History Tracers Team. Maia",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=58392272-a65f-4767-85ac-9da42748d4c2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "f5b801c9-ffbe-47f0-ab89-10e5ede4816d",
+               "text": "Herculano, Alexandre (1860)",
+               "page": "https://purl.pt/12270",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1860",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### O nome da avó\n\n**O que as pistas dizem:**\n\n• Um documento de <htdate0> tem o nome de Unisco, filha de Sisnando.\n\n• Em <htdate1>, um homem chamado Soeiro escreveu sobre \"minha avó, Dona Unisco\".\n\n• Livros escritos muito tempo depois dizem que o avô dele se casou com outras mulheres, como Mecia Rodrigues.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "1045",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "1098",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "99346376-cd11-4348-927f-568859d340c3",
+         "prev": "838cf399-c3d9-4a59-9214-f533a6cd7264",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "99346376-cd11-4348-927f-568859d340c3",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "58392272-a65f-4767-85ac-9da42748d4c2",
+               "text": "History Tracers Team. Maia",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=58392272-a65f-4767-85ac-9da42748d4c2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "f5b801c9-ffbe-47f0-ab89-10e5ede4816d",
+               "text": "Herculano, Alexandre (1860)",
+               "page": "https://purl.pt/12270",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1860",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d5863482-48a0-4ee6-ba5c-062d0ce1eaa4",
+               "text": "Felgueiras Gaio, Manuel J. da C. (1939)",
+               "page": "https://purl.pt/12151",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1939",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Quando a doação foi feita?\n\n**O que as pistas dizem:**\n\n• Soeiro Mendes deu terras a um mosteiro, uma casa onde vivem monges.\n\n• Dois livros, escritos centenas de anos depois, dizem que isso aconteceu em <htdate0>.\n\n• O documento da doação diz <htdate1>. O primeiro papel se perdeu, mas temos uma cópia dele.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "1094",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "1098",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "c1b77e39-7810-44b5-9798-49c95b3ac67e",
+         "prev": "ce55003f-b3bd-4871-9142-d89d70a3c013",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "c1b77e39-7810-44b5-9798-49c95b3ac67e",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "58392272-a65f-4767-85ac-9da42748d4c2",
+               "text": "History Tracers Team. Maia",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=58392272-a65f-4767-85ac-9da42748d4c2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "f5b801c9-ffbe-47f0-ab89-10e5ede4816d",
+               "text": "Herculano, Alexandre (1860)",
+               "page": "https://purl.pt/12270",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1860",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Um documento, duas cópias\n\n**O que as pistas dizem:**\n\n• Em <htdate0>, um conde deu terras a Soeiro Mendes. O primeiro papel se perdeu.\n\n• Existem duas cópias, e elas são diferentes. Especialistas acham que uma delas é falsa.\n\n• A cópia boa tem o nome de Paio Soares, mas não diz quem era o pai dele.\n\n• Soares quer dizer filho de Soeiro.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "1097",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "28f88858-14cf-444d-aed0-9ae709ff7019",
+         "prev": "99346376-cd11-4348-927f-568859d340c3",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "28f88858-14cf-444d-aed0-9ae709ff7019",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "58392272-a65f-4767-85ac-9da42748d4c2",
+               "text": "History Tracers Team. Maia",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=58392272-a65f-4767-85ac-9da42748d4c2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "94cddc67-cec8-414a-9885-6d3e7ee952ba",
+               "text": "Sousa, Manuel. et al. (1646)",
+               "page": "https://archive.org/details/nobiliariodelcon00pedr",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1646",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "48146763-dc50-48ea-8fa1-855061cb5bd2",
+               "text": "Brandão, António (1632)",
+               "page": "https://books.google.com.uy/books?id=xDsUNklTpPoC",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1632",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Leonor e sua irmã\n\n**O que as pistas dizem:**\n\n• Um livro sobre famílias diz que Gonçalo Mendes se casou com Leonor.\n\n• Leonor tinha uma irmã chamada Dórdia.\n\n• Se o livro estiver certo, um bisneto de Leonor se casou com Dórdia.\n\n• Um historiador acha que o pai de Dórdia não teve nenhuma filha chamada Leonor.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "69f4c45d-8d02-41e3-bbdf-7760f1e1b3f9",
+         "prev": "c1b77e39-7810-44b5-9798-49c95b3ac67e",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "69f4c45d-8d02-41e3-bbdf-7760f1e1b3f9",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "58392272-a65f-4767-85ac-9da42748d4c2",
+               "text": "History Tracers Team. Maia",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=58392272-a65f-4767-85ac-9da42748d4c2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "a53e765a-22f2-4b88-b991-ad93a9391882",
+               "text": "Academia das Ciências de Lisboa (1897)",
+               "page": "https://archive.org/details/portugaliae-monumenta-historica-inquisitiones-volumen-1-fasc-1-3",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1897",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Outra esposa?\n\n**O que as pistas dizem:**\n\n• Livros sobre famílias dizem que Pedro Pais era casado com Elvira.\n\n• Em <htdate0>, o rei mandou pessoas fazerem perguntas nas aldeias.\n\n• Alguns moradores disseram que Teresa tinha sido esposa de Pedro Pais. Ele tinha morrido muitos anos antes.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "1258",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "4713b5e1-1130-4432-82b4-31c775888bb1",
+         "prev": "28f88858-14cf-444d-aed0-9ae709ff7019",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "4713b5e1-1130-4432-82b4-31c775888bb1",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "58392272-a65f-4767-85ac-9da42748d4c2",
+               "text": "History Tracers Team. Maia",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=58392272-a65f-4767-85ac-9da42748d4c2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "94cddc67-cec8-414a-9885-6d3e7ee952ba",
+               "text": "Sousa, Manuel. et al. (1646)",
+               "page": "https://archive.org/details/nobiliariodelcon00pedr",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1646",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Uma filha com o nome errado\n\n**O que as pistas dizem:**\n\n• Um livro sobre famílias diz que Maria Soares era filha de Mem.\n\n• Mendes quer dizer filho ou filha de Mem. Soares quer dizer filho ou filha de Soeiro.\n\n• Outro livro antigo diz que Maria era filha de Soeiro Mendes, um filho de Mem.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "d7c195a7-9778-4812-b2ae-a25a1f6c8dd0",
+         "prev": "69f4c45d-8d02-41e3-bbdf-7760f1e1b3f9",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "d7c195a7-9778-4812-b2ae-a25a1f6c8dd0",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "58392272-a65f-4767-85ac-9da42748d4c2",
+               "text": "History Tracers Team. Maia",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=58392272-a65f-4767-85ac-9da42748d4c2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "f5b801c9-ffbe-47f0-ab89-10e5ede4816d",
+               "text": "Herculano, Alexandre (1860)",
+               "page": "https://purl.pt/12270",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1860",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d5863482-48a0-4ee6-ba5c-062d0ce1eaa4",
+               "text": "Felgueiras Gaio, Manuel J. da C. (1939)",
+               "page": "https://purl.pt/12151",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1939",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Três gerações\n\n**O que as pistas dizem:**\n\n• Em <htdate0>, uma mulher chamada Toda deu terras a um mosteiro. O documento dela diz que ela era filha de Ermígio, e que sua mãe era Vivili.\n\n• O documento também tem o nome do filho dela: Gomes Viegas.\n\n• Um livro escrito mais de 600 anos depois diz que os pais dela eram Egas e Gotinha.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "1071",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "22dc3e1d-a839-4eff-bd68-9f945c782bcd",
+         "prev": "4713b5e1-1130-4432-82b4-31c775888bb1",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "22dc3e1d-a839-4eff-bd68-9f945c782bcd",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Parabéns!\n\nVocê terminou todos os níveis desta partida. Agora você sabe o que faz um bom detetive da história:\n\n🔎 Procura pistas feitas perto do tempo da pessoa.\n\n🧩 Compara muitas pistas.\n\n👑 Pergunta se alguém queria parecer importante.\n\n💬 Diz \"não sei\" quando não há pistas.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "d7c195a7-9778-4812-b2ae-a25a1f6c8dd0",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
