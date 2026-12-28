@@ -1,0 +1,471 @@
+{
+   "title": "Repasando",
+   "index": "literature_and_facts",
+   "sources": [
+      "6808a4de-70f4-4ecc-a7aa-5a604822806c"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798465570"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "53ab98c2-a5bb-4ebf-9e14-1613e32221af",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "0eff7270-c6b4-4bab-b685-67d3c2970a93",
+               "text": "Library of Congress",
+               "page": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "6808a4de-70f4-4ecc-a7aa-5a604822806c",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/?page=class_content&arg=6808a4de-70f4-4ecc-a7aa-5a604822806c",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¡Vamos a repasar!\n\nEn las clases anteriores, fuiste un detective de la Historia. Aprendiste a elegir fuentes, conociste a reyes antiguos y buscaste a los padres y los apellidos de familias de hace mucho tiempo.\n\nAhora vamos a repasar la **base** de esas clases: las ideas que nos ayudan en todas las investigaciones.\n\nVamos a pensar en tres preguntas:\n\n✍️ ¿Qué puede escribir un autor?\n\n🔎 ¿Cómo trabaja un detective de la Historia?\n\n👥 ¿Por qué algunas personas fueron inventadas o escondidas?\n\nAl final, será tu turno de crear. ¡Vamos a empezar!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "63cf8504-762e-463a-8864-4c7743de6438",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "63cf8504-762e-463a-8864-4c7743de6438",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "a2464929-5908-4aa6-b016-802d4650c573",
+               "text": "The Epic of Gilgamesh. Translated by M. G. Kovacs",
+               "page": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "217bfbe4-4194-4fa1-bd0f-d44a9b783488",
+               "text": "Hutnick, Anastasia (2020)",
+               "page": "https://ahutnick.github.io/copanaltarqkings/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "6808a4de-70f4-4ecc-a7aa-5a604822806c",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/?page=class_content&arg=6808a4de-70f4-4ecc-a7aa-5a604822806c",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Los autores son libres\n\nUn **autor** es una persona que crea un texto, un dibujo o una piedra esculpida.\n\nLos autores pueden elegir qué poner en sus obras. ¡Pueden contar lo que vieron, mezclar personas reales con sueños o inventarlo todo!\n\n📖 En la *Epopeya de Gilgamesh*, un rey se encuentra con dioses y lucha contra un monstruo.\n\n🗿 Los reyes mayas mandaban hacer piedras altas y esculpidas, llamadas **estelas**, y otros monumentos. Ellos elegían qué iban a mostrar las piedras. ¡En el Altar Q, reyes que vivieron con cientos de años de diferencia están sentados uno al lado del otro!\n\nEsto no es un error. Todo autor tiene libertad para crear.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "aa67edf2-e6c5-4f8f-824f-5e099cd06c4d",
+         "prev": "53ab98c2-a5bb-4ebf-9e14-1613e32221af",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "aa67edf2-e6c5-4f8f-824f-5e099cd06c4d",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "0eff7270-c6b4-4bab-b685-67d3c2970a93",
+               "text": "Library of Congress",
+               "page": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "8d563cb1-9d27-4a11-b3ac-4d35c12a8c35",
+               "text": "Britannica Editors (2024)",
+               "page": "https://www.britannica.com/topic/Gilgamesh",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "6808a4de-70f4-4ecc-a7aa-5a604822806c",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/?page=class_content&arg=6808a4de-70f4-4ecc-a7aa-5a604822806c",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Detectives del pasado\n\nLos **historiadores** estudian lo que las personas escribieron hace mucho tiempo. Los **arqueólogos** estudian los objetos y los edificios que las personas dejaron.\n\nLos dos trabajan como detectives. Cuando encuentran un texto antiguo, preguntan:\n\n📜 ¿Es una **descripción** de algo que ocurrió?\n\n🎵 ¿O es un **poema**, hecho para ser bonito, para enseñar o para hacer soñar a las personas?\n\nUn poema no es una mentira, y puede tener pistas reales dentro. ¡Gilgamesh está en poemas, pero pudo ser un rey de verdad!\n\nPara descubrirlo, los detectives buscan otras pistas.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "a7015bc5-4cfa-48c5-8753-b15958ef6a93",
+         "prev": "63cf8504-762e-463a-8864-4c7743de6438",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "a7015bc5-4cfa-48c5-8753-b15958ef6a93",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "58392272-a65f-4767-85ac-9da42748d4c2",
+               "text": "History Tracers Team. Maia",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=58392272-a65f-4767-85ac-9da42748d4c2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "text": "History Tracers Team. Lem/Leme",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=bef0d876-1105-4eb7-902c-72129d0baeb0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "6808a4de-70f4-4ecc-a7aa-5a604822806c",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/?page=class_content&arg=6808a4de-70f4-4ecc-a7aa-5a604822806c",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Personas inventadas y escondidas\n\nA veces, el trabajo de los detectives es aún más difícil. Lo vimos en otras clases:\n\n👑 Algunas personas **inventaron** antepasados, o unieron a su familia con un rey, porque querían parecer importantes.\n\n👩 Otras personas **escondieron** a alguien. Olvidaron los nombres de mujeres, o dieron sus apellidos a hombres.\n\nLo hicieron por sus propias necesidades. ¡Ahora los detectives tienen un rompecabezas con piezas falsas y piezas que faltan!\n\nPor eso comparan muchas pistas. Un documento de esa época puede ayudarnos a descubrir quién fue inventado y quién fue escondido.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "8813d2cd-e933-4baa-8bd6-8666cf1e9144",
+         "prev": "aa67edf2-e6c5-4f8f-824f-5e099cd06c4d",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "8813d2cd-e933-4baa-8bd6-8666cf1e9144",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### ¡Vamos a pensar!\n\nLos historiadores y los arqueólogos buscan pistas, las comparan y comprueban si una idea es correcta.\n\nPero no pueden viajar al pasado y verlo todo con sus propios ojos.\n\nCuando los historiadores y los arqueólogos investigan así, ¿también están haciendo ciencia?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "24e5296b-0196-4f0b-b826-b5649cbc9cce",
+         "prev": "a7015bc5-4cfa-48c5-8753-b15958ef6a93",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "24e5296b-0196-4f0b-b826-b5649cbc9cce",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3b7f79c2-f6f0-4e8a-b233-8170d34cf4f0",
+               "text": "History Tracers Team. Sumerians - Dynasties of Kish",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=3b7f79c2-f6f0-4e8a-b233-8170d34cf4f0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. Translation (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "051faac0-97a3-4ff3-83f7-346c8a7dd14d",
+               "text": "Lord Bacon. Novum Organum (1902)",
+               "page": "https://oll.libertyfund.org/title/bacon-novum-organum",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1902",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "6808a4de-70f4-4ecc-a7aa-5a604822806c",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/?page=class_content&arg=6808a4de-70f4-4ecc-a7aa-5a604822806c",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¡Sí, la Historia es una ciencia!\n\nLa Historia también puede usar el método científico. Veamos un ejemplo:\n\n💡 **Idea para probar:** Enmebaragesi fue un rey de verdad. Los científicos llaman a esto **hipótesis**.\n\n1️⃣ **Describir:** una lista dice que fue rey y gobernó 900 años. Un vaso antiguo tiene su nombre y la palabra \"rey\".\n\n2️⃣ **Organizar:** ponemos las pistas una al lado de la otra. La lista se escribió mucho después que el vaso.\n\n3️⃣ **Mantener o rechazar:** dos pistas dicen que fue rey, así que mantenemos esta idea. Pero nadie vive 900 años, así que rechazamos este número.\n\nNo podemos repetir el pasado, pero otras personas pueden comprobar las mismas pistas. Y si aparece una nueva pista, podemos cambiar nuestra respuesta. ¡Así funciona la ciencia!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "66d23fcd-8093-4726-a101-54fa76c977d3",
+         "prev": "8813d2cd-e933-4baa-8bd6-8666cf1e9144",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "66d23fcd-8093-4726-a101-54fa76c977d3",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "72b8a10d-1a15-4a10-aff6-1210b7bd94fc",
+               "text": "Ashmolean Museum Oxford",
+               "page": "https://www.ashmolean.org/sumerian-king-list",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. Translation (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "6808a4de-70f4-4ecc-a7aa-5a604822806c",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/?page=class_content&arg=6808a4de-70f4-4ecc-a7aa-5a604822806c",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Tu propia historia\n\n¡Ahora el autor eres **tú**! Escribe o imagina una historia contigo dentro.\n\nPuedes visitar una ciudad por encima de las nubes, o tener la amistad de una reina olvidada. ¡Tienes libertad para crear!\n\nPero hay un desafío: nadie podrá probar tu historia, porque ningún documento, objeto o edificio muestra que esas personas y esos lugares existieron.\n\nYa lo vimos: la Lista de los Reyes Sumerios nombra a reyes que gobernaron antes de un gran diluvio, pero nadie ha encontrado otra pista sobre ellos.\n\nAhora imagina que alguien encuentra tu historia dentro de 1.000 años. ¿Cómo descubrirá un detective de la Historia si es una descripción o un poema?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "1a0bcd9c-7f55-4174-bbe6-0fde1afff9f3",
+         "prev": "24e5296b-0196-4f0b-b826-b5649cbc9cce",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "1a0bcd9c-7f55-4174-bbe6-0fde1afff9f3",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "0eff7270-c6b4-4bab-b685-67d3c2970a93",
+               "text": "Library of Congress",
+               "page": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "051faac0-97a3-4ff3-83f7-346c8a7dd14d",
+               "text": "Lord Bacon. Novum Organum (1902)",
+               "page": "https://oll.libertyfund.org/title/bacon-novum-organum",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1902",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "6808a4de-70f4-4ecc-a7aa-5a604822806c",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/?page=class_content&arg=6808a4de-70f4-4ecc-a7aa-5a604822806c",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¿Qué aprendimos?\n\n¡Felicidades! Repasaste la base de nuestras clases:\n\n✍️ **Los autores son libres.** Pueden describir lo que ocurrió o inventar una historia, y esto no es un error.\n\n🔎 **Los historiadores y los arqueólogos son detectives.** Estudian si un texto es una descripción o un poema.\n\n👥 **Algunas personas fueron inventadas, y otras fueron escondidas.** Esto hace el trabajo más difícil, así que comparamos muchas pistas.\n\n🔬 **La Historia es una ciencia.** Probamos ideas, mantenemos las que coinciden con las pistas y cambiamos nuestra respuesta cuando aparece una nueva pista.\n\n💭 **No todas las historias se pueden probar.** Sin un documento, un objeto o un edificio, decimos: \"No lo sabemos\".\n\n¡Sigue haciendo preguntas, detective!",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "66d23fcd-8093-4726-a101-54fa76c977d3",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
