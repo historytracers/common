@@ -1,0 +1,1167 @@
+{
+   "title": "Arqueologia do Oriente Médio",
+   "index": "literature_and_facts",
+   "sources": [
+      "d13c692c-e678-4c06-bf8b-00e23a51ade9"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798425000"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "0cbccce4-934d-4500-8071-048a51a79033",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "72b8a10d-1a15-4a10-aff6-1210b7bd94fc",
+               "text": "Ashmolean Museum Oxford",
+               "page": "https://www.ashmolean.org/sumerian-king-list",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Tradução",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### A Lista dos Reis Sumérios\n\nHá muito tempo, na terra que hoje chamamos de Iraque, viviam os **sumérios**. Eles escreviam em argila com marcas em forma de cunha, a escrita **cuneiforme**.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<img src=\"https://www.historytracers.org/images/Ashmolean/KingList.jpg\" />",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Um bloco de argila com quatro lados, coberto de pequenos sinais cuneiformes.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Lista dos Reis Sumérios. © Ashmolean Museum, University of Oxford.*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Este objeto de argila tem uma lista de reis e diz quanto tempo cada um governou. Ele foi escrito muito depois dos primeiros deles.\n\nAlguns destes reis foram reais. Outros nunca foram confirmados: a lista diz que um deles governou por 43.200 anos!\n\nNo jogo, você vai ser um detetive. Vai comparar esta lista com outras pistas e descobrir o que podemos aceitar.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "7a6b664e-678f-4d55-bfd1-01e06f435117",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "7a6b664e-678f-4d55-bfd1-01e06f435117",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Regras\n\nVocê é um detetive, e a sua missão é conhecer os reis sumérios.\n\n1️⃣ Leia as pistas.\n\n2️⃣ Leia a pergunta e toque na melhor resposta.\n\n3️⃣ Uma mensagem explica cada resposta. Se você errar, pode tentar de novo.\n\n4️⃣ Quando encontrar a resposta certa, toque em **Próximo**.\n\nCada partida tem 5 níveis, e cada nível tem 2 perguntas. São 13 níveis no total, então você pode jogar de novo e encontrar outros.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "ff1f200a-03ee-4fdb-a586-df3a1697af38",
+         "prev": "0cbccce4-934d-4500-8071-048a51a79033",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "ff1f200a-03ee-4fdb-a586-df3a1697af38",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "55e5065b-f9c7-4a51-a1bd-bf2df0f1fb2a",
+               "text": "History Tracers Team. Sumérios - Reis mitológicos",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=376a5f3c-c598-40ee-95ad-5db9046ab8e2",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Tradução",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Reis antes do dilúvio\n\n**O que as pistas dizem:**\n\n• A Lista dos Reis Sumérios tem o nome de oito reis que governaram antes de um grande dilúvio.\n\n• A lista diz que o rei Alulim governou por 28.800 anos, e o rei Alaljar por 36.000 anos.\n\n• Ninguém encontrou outra pista sobre estes reis.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "8c4bb513-f85c-411d-b7f6-b7301870a9e6",
+         "prev": "7a6b664e-678f-4d55-bfd1-01e06f435117",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "8c4bb513-f85c-411d-b7f6-b7301870a9e6",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "360c94d8-f1aa-4607-94a7-2773a57c08e8",
+               "text": "History Tracers Team. Sumérios - Dinastias de Kish",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=3b7f79c2-f6f0-4e8a-b233-8170d34cf4f0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Tradução",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Dois números para o mesmo rei\n\n**O que as pistas dizem:**\n\n• Existe mais de uma cópia antiga da Lista dos Reis Sumérios.\n\n• Uma cópia diz que o rei Kullassina-bel governou por 960 anos. Outra cópia diz 900 anos.\n\n• Algumas partes das cópias estão quebradas ou são difíceis de ler.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "9bef2a31-e1bf-4303-9f30-671811f3d9e3",
+         "prev": "ff1f200a-03ee-4fdb-a586-df3a1697af38",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "9bef2a31-e1bf-4303-9f30-671811f3d9e3",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "360c94d8-f1aa-4607-94a7-2773a57c08e8",
+               "text": "History Tracers Team. Sumérios - Dinastias de Kish",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=3b7f79c2-f6f0-4e8a-b233-8170d34cf4f0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Tradução",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Enmebaragesi: o vaso e a lista\n\n**O que as pistas dizem:**\n\n• Alguém encontrou um vaso antigo com uma escrita. Ela diz: \"Mebaragesi, rei de Kish\". Kish era uma cidade suméria.\n\n• A Lista dos Reis Sumérios foi escrita muito depois. Ela diz que este rei, Enmebaragesi, governou por 900 anos.\n\n• Ele é o primeiro rei de Kish que conhecemos por um objeto encontrado por arqueólogos.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "06e0985b-c959-49da-b64d-6bbfb219ec0a",
+         "prev": "8c4bb513-f85c-411d-b7f6-b7301870a9e6",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "06e0985b-c959-49da-b64d-6bbfb219ec0a",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "360c94d8-f1aa-4607-94a7-2773a57c08e8",
+               "text": "History Tracers Team. Sumérios - Dinastias de Kish",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=3b7f79c2-f6f0-4e8a-b233-8170d34cf4f0",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Tradução",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Aga, filho de Enmebaragesi\n\n**O que as pistas dizem:**\n\n• A Lista dos Reis Sumérios diz que o rei Aga era filho de Enmebaragesi e governou por 625 anos.\n\n• Um poema antigo conta como Aga encontrou outro rei, Gilgamesh.\n\n• Temos um vaso com o nome do pai dele. Mas ninguém encontrou um objeto da época de Aga com o nome dele.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "49c753bc-9341-4da6-8dc3-53b7336d7735",
+         "prev": "9bef2a31-e1bf-4303-9f30-671811f3d9e3",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "49c753bc-9341-4da6-8dc3-53b7336d7735",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "588efb78-d411-4179-bbb4-3a45b7c5212b",
+               "text": "History Tracers Team. Sumérios - Reis de Uruk",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=d1b4c9ce-202a-428c-9533-b27932aa8663",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Tradução",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Enmerkar: filho ou neto?\n\n**O que as pistas dizem:**\n\n• Enmerkar era um rei da cidade de Uruk nas histórias antigas.\n\n• A Lista dos Reis Sumérios diz que ele era neto de Utu, o deus do Sol.\n\n• Dois poemas antigos dizem que ele era filho de Utu.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "885bced0-aae9-43ad-af36-073d73c3ede8",
+         "prev": "06e0985b-c959-49da-b64d-6bbfb219ec0a",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "885bced0-aae9-43ad-af36-073d73c3ede8",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "588efb78-d411-4179-bbb4-3a45b7c5212b",
+               "text": "History Tracers Team. Sumérios - Reis de Uruk",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=d1b4c9ce-202a-428c-9533-b27932aa8663",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Tradução",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Gilgamesh: o rei e a história\n\n**O que as pistas dizem:**\n\n• A Epopeia de Gilgamesh é uma história muito antiga. Nela, Gilgamesh é metade humano e metade deus.\n\n• Esta história foi feita juntando textos mais antigos.\n\n• Há uma escrita nas muralhas da cidade de Uruk que pode falar dele. Então ele pode ter sido um rei de verdade.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "c64817c5-adfb-48e3-95c2-b0b0e0073047",
+         "prev": "49c753bc-9341-4da6-8dc3-53b7336d7735",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "c64817c5-adfb-48e3-95c2-b0b0e0073047",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "dea51388-86f3-4f89-ace6-b0e2ad59f7c3",
+               "text": "History Tracers Team. Sumérios - Primeira Dinastia de Ur",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=3d79495e-7f3b-45a8-ade2-6da246ee3d76",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Tradução",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "4a9c4317-a2ce-4a71-826b-3e2712fbacf7",
+               "text": "Reade, J. (2001)",
+               "page": "http://www.jstor.org/stable/545577",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2001",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Meskalamdug: um rei que falta na lista\n\n**O que as pistas dizem:**\n\n• A Lista dos Reis Sumérios não fala de Meskalamdug.\n\n• Mas os arqueólogos encontraram o túmulo dele. Alguns objetos e um selo têm o nome dele e dizem que ele era rei.\n\n• Um pesquisador acha que ele pode ter sido o avô de outro rei, Mesannepada.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "55b69c5f-6bfe-48be-ba48-b05c3398fb36",
+         "prev": "885bced0-aae9-43ad-af36-073d73c3ede8",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "55b69c5f-6bfe-48be-ba48-b05c3398fb36",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "dea51388-86f3-4f89-ace6-b0e2ad59f7c3",
+               "text": "History Tracers Team. Sumérios - Primeira Dinastia de Ur",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=3d79495e-7f3b-45a8-ade2-6da246ee3d76",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Tradução",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Dois irmãos: Aannepada e Meskiagunna\n\n**O que as pistas dizem:**\n\n• Uma pequena tábua de argila, com cerca de 4.500 anos, diz que o rei Aannepada era filho do rei Mesannepada.\n\n• A Lista dos Reis Sumérios não fala de Aannepada. Ela dá o nome de outro filho: Meskiagunna.\n\n• Ninguém encontrou nada sobre Meskiagunna que fosse da época dele.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "7bc45bd9-dfc8-42a3-bd60-2cd1e3751358",
+         "prev": "c64817c5-adfb-48e3-95c2-b0b0e0073047",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "7bc45bd9-dfc8-42a3-bd60-2cd1e3751358",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "dea51388-86f3-4f89-ace6-b0e2ad59f7c3",
+               "text": "History Tracers Team. Sumérios - Primeira Dinastia de Ur",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=3d79495e-7f3b-45a8-ade2-6da246ee3d76",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Tradução",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Mesannepada, “rei de Kish”\n\n**O que as pistas dizem:**\n\n• Mesannepada era rei da cidade de Ur. Objetos da época dele mostram que ele existiu.\n\n• Ele se chamava de \"Rei de Kish\". Kish era outra cidade, e era muito importante.\n\n• Um objeto chama a esposa dele de Ninbanda. Esta palavra pode ser um nome, mas também pode significar \"jovem rainha\".",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "5039bc17-662f-4c09-9ceb-07e357655b6e",
+         "prev": "55b69c5f-6bfe-48be-ba48-b05c3398fb36",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "5039bc17-662f-4c09-9ceb-07e357655b6e",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "476957d7-8570-459f-860d-5bd6fd148a86",
+               "text": "History Tracers Team. Elamitas – Dinastia de Awan",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=25634853-9132-45fa-a6d9-3285e16922e8",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Tradução",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Três reis sem nome\n\n**O que as pistas dizem:**\n\n• A Lista dos Reis Sumérios diz que três reis governaram em um lugar chamado Awan.\n\n• Só conseguimos ler um pedaço do nome do terceiro rei: \"Ku-ul...\". Os outros dois nomes se perderam.\n\n• Existe outra lista, com doze reis de Awan. Ninguém sabe se as duas listas falam dos mesmos reis.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "652bb03e-b127-4478-904c-e45a2ff18a7f",
+         "prev": "7bc45bd9-dfc8-42a3-bd60-2cd1e3751358",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "652bb03e-b127-4478-904c-e45a2ff18a7f",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "476957d7-8570-459f-860d-5bd6fd148a86",
+               "text": "History Tracers Team. Elamitas – Dinastia de Awan",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=25634853-9132-45fa-a6d9-3285e16922e8",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Tradução",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Os doze reis de Awan\n\n**O que as pistas dizem:**\n\n• Uma lista encontrada na cidade de Susa tem os nomes de doze reis de Awan.\n\n• Os sete primeiros reis estão somente nesta lista.\n\n• O oitavo rei, Luhishshan, também está em um texto da época dele, escrito mais de 500 anos antes da lista.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "bb977734-e263-42d9-9358-7d433ab55793",
+         "prev": "5039bc17-662f-4c09-9ceb-07e357655b6e",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "bb977734-e263-42d9-9358-7d433ab55793",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "476957d7-8570-459f-860d-5bd6fd148a86",
+               "text": "History Tracers Team. Elamitas – Dinastia de Awan",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=25634853-9132-45fa-a6d9-3285e16922e8",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Tradução",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "e88a66b0-8ff9-4d5d-ae64-0c36bfd0c833",
+               "text": "Potts, D. T. (1999)",
+               "page": "https://doi.org/10.1017/cbo9780511489617.006",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1999",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Um rei que escreveu sobre si mesmo\n\n**O que as pistas dizem:**\n\n• Puzur-Inshushinak foi um rei. Pelo menos doze textos da época dele falam sobre ele.\n\n• Muitos pesquisadores acham que ele é o último rei da lista dos doze reis de Awan.\n\n• O rei que vem antes dele na lista, Hita, pode ter vivido cerca de 180 anos antes.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "34db93b1-a3f1-4089-a324-16df199ac5c6",
+         "prev": "652bb03e-b127-4478-904c-e45a2ff18a7f",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "34db93b1-a3f1-4089-a324-16df199ac5c6",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "1462a3f9-7f4a-4de0-991b-a766108f6172",
+               "text": "History Tracers Team. Sumérios - Dinastias de Kish (Parte II)",
+               "page": "https://www.historytracers.org/index.html?page=tree&arg=30897c65-37fc-40e9-b73d-a1e55e034a41",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "cb216fdf-1282-42e0-aaf4-3547b53857d7",
+               "text": "Black, J.A. et al. (1998)",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/c211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "c8dd380c-6f66-415c-94fa-b116308adeef",
+               "text": "Black, J.A. et al. (1998). Tradução",
+               "page": "https://etcsl.orinst.ox.ac.uk/section2/tr211.htm",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1998",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Um nome que ninguém consegue ler\n\n**O que as pistas dizem:**\n\n• A Lista dos Reis Sumérios tem um rei de Kish cujo nome ninguém entende bem.\n\n• Os pesquisadores têm duas ideias para o nome dele: \"Ibbi-Ea\" ou \"Enbi-Ištar\".\n\n• A lista diz que ele governou por 290 anos. Outros reis do grupo dele também teriam governado por centenas de anos.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "cc4d4e37-affb-4605-88e7-1e60f0ca1d9b",
+         "prev": "bb977734-e263-42d9-9358-7d433ab55793",
+         "jumpTo": "",
+         "answer": null,
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "cc4d4e37-affb-4605-88e7-1e60f0ca1d9b",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d13c692c-e678-4c06-bf8b-00e23a51ade9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Parabéns!\n\nVocê terminou todos os níveis desta partida. Agora você sabe o que faz um bom detetive da história:\n\n🔎 Procura pistas feitas perto do tempo da pessoa.\n\n🧩 Compara muitas pistas.\n\n👑 Pergunta o que o autor queria mostrar.\n\n💬 Diz \"não sei\" quando não há pistas.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "34db93b1-a3f1-4089-a324-16df199ac5c6",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}

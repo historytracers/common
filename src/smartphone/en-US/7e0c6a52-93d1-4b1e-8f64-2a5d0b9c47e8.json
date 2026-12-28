@@ -1,0 +1,582 @@
+{
+   "title": "Which Source Do I Use?",
+   "index": "literature_and_facts",
+   "sources": [
+      "sources"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798393245"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "592d33d5-9126-4090-bb04-9102934f3557",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "0eff7270-c6b4-4bab-b685-67d3c2970a93",
+               "text": "Library of Congress",
+               "page": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "sources",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=sources",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### A History Detective\n\nImagine that you are a detective. You want to know what happened long ago, before your grandparents were born. You were not there, so you need clues.\n\nEverything that gives us information is called a **source**. A source can be a stone, a letter, a book or a video.\n\nCan we trust all of them in the same way? In this class, we will find out which sources help us most to build our history.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "e65cbfc2-6fa1-4642-acab-5f90ebd49784",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "e65cbfc2-6fa1-4642-acab-5f90ebd49784",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "0eff7270-c6b4-4bab-b685-67d3c2970a93",
+               "text": "Library of Congress",
+               "page": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "3ec8a96e-09c1-4241-891a-db9476761232",
+               "text": "Ajayi, V. O. (2017)",
+               "page": "https://www.researchgate.net/publication/320010397_Primary_Sources_of_Data_and_Secondary_Sources_of_Data",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2017",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "sources",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=sources",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Made at That Time\n\nA **primary source** comes directly from the time we want to know about. It was made by people who were there.\n\nHere are some examples:\n\n📜 An old letter or a diary.\n\n👶 A document that says when a person was born.\n\n🏛️ A paper written by a government long ago.\n\n🔬 A result that a scientist found and that other scientists can test again.\n\nThese are the most reliable sources, because nobody had to retell the story before it reached us.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "fcb36bd6-a9a8-408c-b224-7b36e01d0db0",
+         "prev": "592d33d5-9126-4090-bb04-9102934f3557",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "fcb36bd6-a9a8-408c-b224-7b36e01d0db0",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "1e007481-9bd3-4a09-ad4d-6e812fe79641",
+               "text": "Copán Archaeological Park",
+               "page": "https://ihah.hn/parque-arqueologico-copan/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "217bfbe4-4194-4fa1-bd0f-d44a9b783488",
+               "text": "Hutnick, Anastasia (2020)",
+               "page": "https://ahutnick.github.io/copanaltarqkings/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "sources",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=sources",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### A Stone That Tells a Story\n\nSome primary sources are objects. An object made by people long ago is called an **archaeological artifact**. It can be a pot, a tool or a big stone, such as Altar Q:",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<img src=\"https://www.historytracers.org/images/Copan/CopanAltarGenealogy0.jpg\" />",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "A square stone altar with kings carved on its sides, sitting side by side.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Image of Altar Q in Copán, Honduras. Photo taken during a visit to the site.*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "The Maya people carved this altar around the year <htdate0>. It shows 16 kings of the city of Copán.\n\nThe altar is still there. Anyone can look at it, measure it and study it. This is why an artifact is such a strong clue.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "776",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "4c8a3306-5f6e-4827-906d-5241d76cf9ee",
+         "prev": "e65cbfc2-6fa1-4642-acab-5f90ebd49784",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "4c8a3306-5f6e-4827-906d-5241d76cf9ee",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "2659babf-36dc-480f-a3d9-d37b8c4e1159",
+               "text": "Templeton A. R. (2013)",
+               "page": "https://doi.org/10.1016/j.shpsc.2013.04.010",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2013",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "sources",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=sources",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### A Clue Inside You\n\nThere is also a primary source inside your body: **DNA**. It works like a tiny book of instructions that you received from your parents.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<img src=\"https://www.historytracers.org/images/HistoryTracers/DNA.png\" />",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Drawing of DNA: two blue ribbons twisted around each other, joined by colored bars.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Drawing of DNA. Each color is one of its four parts: adenine, thymine, cytosine and guanine.*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "Some parts of your DNA make you unique. Other parts are the same in your family, in all humans and even in other living things.\n\nScientists can test DNA again and again. When different scientists find the same result, we can trust it more.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "060ba9b9-d036-450c-8e32-00a94a95fe9d",
+         "prev": "fcb36bd6-a9a8-408c-b224-7b36e01d0db0",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "060ba9b9-d036-450c-8e32-00a94a95fe9d",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### Let Us Think!\n\nPrimary sources and artifacts are the most reliable clues we have.\n\nDoes this mean that they are always perfect?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "6d0471d8-1dde-4c3b-93ee-ce38cca37140",
+         "prev": "4c8a3306-5f6e-4827-906d-5241d76cf9ee",
+         "jumpTo": "",
+         "answer": "no",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "6d0471d8-1dde-4c3b-93ee-ce38cca37140",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "217bfbe4-4194-4fa1-bd0f-d44a9b783488",
+               "text": "Hutnick, Anastasia (2020)",
+               "page": "https://ahutnick.github.io/copanaltarqkings/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "b43eff03-c370-4692-875a-2455e2c99d03",
+               "text": "Juste, Alberto C. (1980)",
+               "page": "https://dialnet.unirioja.es/servlet/articulo?codigo=15651",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "1980",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "sources",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=sources",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Compare the Clues\n\nPrimary sources are not perfect. People can forget, make mistakes or tell only the part they like.\n\nTwo old texts talk about the death of a man called Musa ibn Fortún. One says that he died in <htdate0>. The other says <htdate1>. They cannot both be right.\n\nAltar Q also needs help. When it was carved, many of its kings had died long before. So archaeologists look for other clues about them.\n\nA good detective never stops at the first clue. When many clues agree, we are closer to what really happened.",
+               "source": [],
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "789",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "802",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "880ac3f0-c4eb-489b-9cf0-0b219ea12470",
+         "prev": "060ba9b9-d036-450c-8e32-00a94a95fe9d",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "880ac3f0-c4eb-489b-9cf0-0b219ea12470",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "3ec8a96e-09c1-4241-891a-db9476761232",
+               "text": "Ajayi, V. O. (2017)",
+               "page": "https://www.researchgate.net/publication/320010397_Primary_Sources_of_Data_and_Secondary_Sources_of_Data",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2017",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "sources",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=sources",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Someone Told Me\n\nMany books and articles were written by people who were not there. They studied primary sources and then wrote about them. We call these texts **references**, or secondary sources.\n\nThink of a cake. Tasting the cake is like using a primary source. Listening to a friend who tasted it is like using a reference.\n\nA good reference tells you where its information came from. Then you can go to the primary source and check it.\n\nBe careful: some texts say many things, but do not show where they found them.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "9dadf869-e02f-4783-b74a-e360601ae65b",
+         "prev": "6d0471d8-1dde-4c3b-93ee-ce38cca37140",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "9dadf869-e02f-4783-b74a-e360601ae65b",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "97ad972d-e3f9-443a-9038-965df6c99fd5",
+               "text": "Calvillo, J., & Martínez, C. E. A. (2016)",
+               "page": "https://www.researchgate.net/profile/Martin-Echeverria/publication/324503500_Del_Homo_Videns_al_Homo_Twitter_Democracia_y_redes_sociales/links/5ad0b96aaca272fdaf76354a/Del-Homo-Videns-al-Homo-Twitter-Democracia-y-redes-sociales.pdf",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2016",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "sources",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=sources",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### An Idea Is Not a Proof\n\nThere are other sources too, such as videos, messages, posts on social media and legends.\n\nThey can give us good ideas and make us curious. But anyone can post a video, even without checking if it is true. So these sources are **not proofs**.\n\nReligious books are very important to many people, and we respect what each person believes. To use them in history, we also look for clues that we can check.\n\nWhen someone tells you something, you can ask: *How do you know that?*",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "3480b83a-a58f-4138-9308-e7722ca6518f",
+         "prev": "880ac3f0-c4eb-489b-9cf0-0b219ea12470",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "3480b83a-a58f-4138-9308-e7722ca6518f",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### Choosing a Source\n\nYou want to know who the kings of Copán were. You have two sources:\n\n🗿 Altar Q, carved by the Maya people.\n\n📱 A video that does not say where its information came from.\n\nIs Altar Q the more reliable source?",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "cb8c2bfc-f8a5-4d0d-a4d8-b4a6499180b9",
+         "prev": "9dadf869-e02f-4783-b74a-e360601ae65b",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "cb8c2bfc-f8a5-4d0d-a4d8-b4a6499180b9",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 0,
+               "uuid": "0eff7270-c6b4-4bab-b685-67d3c2970a93",
+               "text": "Library of Congress",
+               "page": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 0,
+               "uuid": "3ec8a96e-09c1-4241-891a-db9476761232",
+               "text": "Ajayi, V. O. (2017)",
+               "page": "https://www.researchgate.net/publication/320010397_Primary_Sources_of_Data_and_Secondary_Sources_of_Data",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2017",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "sources",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=sources",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Which Source Comes First?\n\nNow you know how to choose your sources:\n\n🥇 **Primary sources and artifacts**: old documents, Altar Q and DNA. They are the most reliable, and we use them to build our history.\n\n🥈 **References**: books and articles that talk about primary sources. They help us understand and show us where to look.\n\n🥉 **Other sources**: videos, posts and legends. They can give us ideas, but they are not proofs.\n\nAnd remember to compare the clues, like a detective.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "3480b83a-a58f-4138-9308-e7722ca6518f",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
