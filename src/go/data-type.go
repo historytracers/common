@@ -63,6 +63,9 @@ type HTText struct {
 	ImgDesc     string     `json:"imgdesc"`
 	Format      string     `json:"format"`
 	PostMention string     `json:"PostMention"`
+	// Section is used only in Family.Common: name of the introduction page
+	// that starts at this entry.
+	Section string `json:"section,omitempty"`
 }
 
 // Prerequisite accepts either a plain string or a full HTText object
