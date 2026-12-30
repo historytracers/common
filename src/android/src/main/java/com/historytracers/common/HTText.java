@@ -19,4 +19,8 @@ public class HTText {
 
     @SerializedName("PostMention")
     public String postMention;
+
+    // Used only in Family.common: name of the introduction page that starts
+    // at this entry. It is null when the entry does not start a page.
+    public String section;
 }
