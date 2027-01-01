@@ -1,0 +1,316 @@
+{
+   "title": "New Frontiers",
+   "index": "Filling Spaces",
+   "sources": [
+      "4299d10b-590f-4ebb-b208-a97975d4cc2b"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798807366"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "160314f7-6f2c-4a5f-ae30-6c3cde7fc38a",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Introduction\n\nIn the previous classes, we learned that we can split an area into small rectangles, all of the same size. In the figure below, ten rectangles fill the path from 0 to 10.\n\nBut how do we name the values that are inside one of these rectangles? In this class, we will learn how to define these values.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "77ae00d7-0b8a-400e-ba67-a0e6811e5f3c",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "77ae00d7-0b8a-400e-ba67-a0e6811e5f3c",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### A First Step\n\nTo measure values smaller than 1, we turn again to our hands. We used our ten fingers to count, and now we will use ten again to divide.\n\nLet us look closely at the space between 0 and 1. We split it into ten small rectangles of the same size.\n\nWe know the numbers at the two ends, but the marks between them still have no name. How would you fill them in?",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "efe43e6e-15b1-44fa-b32d-0b14ab22717e",
+         "prev": "160314f7-6f2c-4a5f-ae30-6c3cde7fc38a",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "efe43e6e-15b1-44fa-b32d-0b14ab22717e",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### A New Notation\n\nIf we only put digits side by side, we get confused: 1 and 5 together make 15, a number that already has its own place, far from here.\n\nSo we use a dot (.) to show that a value is between two whole numbers:\n\n- On the left of the dot, we write the whole number where we started.\n\n- On the right of the dot, we write how many small rectangles we have passed.\n\nThe first rectangle ends at 0.1, the second ends at 0.2, and so on. After 0.9, we reach 1.0, which is the same as 1.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "8e5b0d96-a4a0-456c-8cf7-983a0893a4ae",
+         "prev": "77ae00d7-0b8a-400e-ba67-a0e6811e5f3c",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "8e5b0d96-a4a0-456c-8cf7-983a0893a4ae",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Comparing the Paths\n\nBoth paths below have ten rectangles, but they are not the same:\n\n- The first path goes from 0 to 10, and the second goes only from 0 to 1.\n\n- The first path has whole numbers, without a dot. The second has decimal numbers, with a dot.\n\n- In the first path, each rectangle measures 1. In the second, each rectangle measures 0.1.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "8f339e7d-dd3b-4b68-8ab6-113fefc5c4ba",
+         "prev": "efe43e6e-15b1-44fa-b32d-0b14ab22717e",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "8f339e7d-dd3b-4b68-8ab6-113fefc5c4ba",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Thinking\n\nLook at the numbers 0.3 and 0.8 on the path. Both are between 0 and 1, and the next whole number for both of them is 1.\n\nIs 0.8 closer to the next whole number than 0.3?",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "d9054b9e-b73d-4e3a-b0ea-ad3aa730f046",
+         "prev": "8e5b0d96-a4a0-456c-8cf7-983a0893a4ae",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "d9054b9e-b73d-4e3a-b0ea-ad3aa730f046",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Closer and Closer\n\nYes, 0.8 is closer! From 0.8 to 1.0 there are only 2 small rectangles, the ones with a different color below. From 0.3 to 1.0 there are 7.\n\nWhen the digit on the right of the dot grows toward 9, we move closer to the next whole number. When it shrinks toward 0, we move back to the whole number on the left of the dot.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "c1e3aad9-b2a8-49b1-b173-08ab98c2ee74",
+         "prev": "8f339e7d-dd3b-4b68-8ab6-113fefc5c4ba",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "c1e3aad9-b2a8-49b1-b173-08ab98c2ee74",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Between 1 and 2\n\nDoes the same idea work between 1 and 2? Yes! We split this space into ten small rectangles again.\n\nOnly the digit on the left of the dot changes, because now we start at 1. The values are 1.1, 1.2, 1.3, and so on, up to 1.9. The next one is 2.0, which is the same as 2.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "eefe746d-b5f1-4410-b152-d5a17036090a",
+         "prev": "d9054b9e-b73d-4e3a-b0ea-ad3aa730f046",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "eefe746d-b5f1-4410-b152-d5a17036090a",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusion\n\nIn this class, we crossed a new frontier: the space between two whole numbers. We split it into ten rectangles of the same size and used a dot to give a name to each value.\n\nThe digit on the left of the dot shows the whole number where we started, and the digit on the right shows how close we are to the next one.\n\nWe have not finished yet: there are still other values to discover between these numbers.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "c1e3aad9-b2a8-49b1-b173-08ab98c2ee74",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
