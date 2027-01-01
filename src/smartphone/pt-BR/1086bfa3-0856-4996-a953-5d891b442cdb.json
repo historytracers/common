@@ -1,0 +1,353 @@
+{
+   "title": "Meu apelido é",
+   "index": "Preenchendo espaços",
+   "sources": [
+      "3bcce27b-3a3a-4a20-b294-1b98f7f72728"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798820940"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "c2886aee-d1cd-44da-824d-dcd7c48b8be5",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Introdução\n\nNa aula anterior, nossos números novos receberam seus nomes: décimo, centésimo, milésimo e milionésimo.\n\nMuitas pessoas têm um nome e também um **apelido**: um nome curto que a família e os amigos usam. Você tem um?\n\nAlguns números também têm apelidos! Nesta aula, vamos conhecê-los e descobrir onde eles aparecem no nosso dia.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "a5c5cfb6-cd80-4c31-8d6a-414cbe3b69ff",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "a5c5cfb6-cd80-4c31-8d6a-414cbe3b69ff",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Melhor juntos\n\nO apelido de um número não gosta de ficar sozinho. Nós o colocamos **antes de outra palavra**, e juntos eles formam uma palavra nova.\n\nPor exemplo, **quilo** é o apelido de mil. Quando juntamos quilo e grama, temos quilograma: mil gramas.\n\nÉ uma forma mais curta de dizer a mesma coisa. Na escola, esses apelidos são chamados de **prefixos**.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "490fbe3f-4199-453f-8170-3ed7b257ac92",
+         "prev": "c2886aee-d1cd-44da-824d-dcd7c48b8be5",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "490fbe3f-4199-453f-8170-3ed7b257ac92",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Apelidos de números grandes\n\nVamos começar com dois números que usamos para contar:\n\n- **Quilo** é mil. A distância entre duas cidades é dada em quilômetros, e 1 quilômetro são 1.000 metros.\n\n- **Mega** é um milhão. As fotos de um celular são medidas em megapixels, e 1 megapixel são 1.000.000 de pontinhos coloridos!",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "3daf4125-fb9f-4b9d-867e-909902ee7bf0",
+         "prev": "a5c5cfb6-cd80-4c31-8d6a-414cbe3b69ff",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "3daf4125-fb9f-4b9d-867e-909902ee7bf0",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Apelidos de números pequenos\n\nNossos números novos, aqueles que ficam entre 0 e 1, também têm apelidos:\n\n- **Deci** é um décimo.\n\n- **Centi** é um centésimo.\n\n- **Mili** é um milésimo.\n\n- **Micro** é um milionésimo. É tão pequeno que a palavra aparece em microscópio, o instrumento que usamos para ver coisas minúsculas.\n\nAqui vai um truque: **centi** se parece com centena, que são 100, e **mili** se parece com milênio, que são 1.000 anos.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "12ecbaff-6054-43d7-9565-731bd5174e3b",
+         "prev": "490fbe3f-4199-453f-8170-3ed7b257ac92",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "12ecbaff-6054-43d7-9565-731bd5174e3b",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Na régua\n\nPegue uma régua e observe-a de perto. Você vai encontrar dois apelidos nela!\n\n- A parte laranja é 1 **centímetro**: um centésimo de um metro. Precisamos de 100 deles para ter 1 metro.\n\n- A parte verde é 1 **milímetro**: um milésimo de um metro. Precisamos de 1.000 deles para ter 1 metro.\n\nConte os espaços pequenos entre 0 e 1: há 10 milímetros em cada centímetro.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "4180547a-71cb-41d7-ba75-cf747d115883",
+         "prev": "3daf4125-fb9f-4b9d-867e-909902ee7bf0",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "4180547a-71cb-41d7-ba75-cf747d115883",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Pensando\n\nAgora vamos para a cozinha. Leite, suco e água são medidos em litros, e 1 litro são 1.000 **mililitros**.\n\nUma garrafa tem 500 mililitros de água. Isso é a metade de um litro?",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "a8e4ffef-1a1f-4e50-8c8b-033baaf4df73",
+         "prev": "12ecbaff-6054-43d7-9565-731bd5174e3b",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "a8e4ffef-1a1f-4e50-8c8b-033baaf4df73",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Na cozinha\n\nSim, é a metade de um litro! Duas garrafas de 500 mililitros completam 1 litro: 500 + 500 = 1.000.\n\nNa figura, a água chega ao meio da jarra. Quando sabemos que mili é um milésimo, podemos entender os rótulos de garrafas, receitas e remédios.\n\nDê uma olhada nas embalagens da sua casa. Quais apelidos você consegue encontrar?",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "03718835-88bd-4900-ad55-c315363d31ff",
+         "prev": "4180547a-71cb-41d7-ba75-cf747d115883",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "03718835-88bd-4900-ad55-c315363d31ff",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Quando o apelido está sozinho\n\nNa feira, muitas vezes pedimos \"um quilo\" de frutas. Todos entendem que queremos 1 quilograma, mas dissemos apenas o apelido!\n\nPrecisamos ter cuidado, porque quilo significa apenas mil. Mil do quê? Podem ser gramas, metros ou outra coisa.\n\nQuando conversamos, a forma curta funciona bem. Quando escrevemos ou calculamos, é melhor usar a palavra completa.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "25153dc3-16f2-478a-ab6f-ea76b632c46b",
+         "prev": "a8e4ffef-1a1f-4e50-8c8b-033baaf4df73",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "25153dc3-16f2-478a-ab6f-ea76b632c46b",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusão\n\nNesta aula, conhecemos os apelidos de alguns números: quilo e mega para os números grandes, e deci, centi, mili e micro para os números entre 0 e 1.\n\nEles vêm antes de outras palavras, como grama, metro e litro, e nos dizem quantas vezes algo é maior ou menor.\n\nAgora você conhece seus nomes e seus apelidos. Olhe ao seu redor: eles estão nas réguas, nas garrafas, nas estradas e nas suas fotos!",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "03718835-88bd-4900-ad55-c315363d31ff",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}

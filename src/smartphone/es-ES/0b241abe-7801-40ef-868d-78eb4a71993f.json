@@ -1,0 +1,316 @@
+{
+   "title": "Mi nombre es",
+   "index": "Llenando espacios",
+   "sources": [
+      "3bcce27b-3a3a-4a20-b294-1b98f7f72728"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798820940"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "1fc56e4a-ca05-4495-a9f5-5a38071ba040",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Introducción\n\nEn las clases anteriores, aprendimos **números nuevos**, como 0,1 y 0,2. Viven entre los números que usamos para contar.\n\nPero los aprendimos ¡**sin darles nombres**! Es como conocer nuevos amigos y no preguntar cómo se llaman.\n\nEn esta clase, daremos nombres a esos números, porque con un nombre es mucho más fácil recordarlos.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "c0376089-dce5-4095-9b0c-02cbe92db6c7",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "c0376089-dce5-4095-9b0c-02cbe92db6c7",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### ¿Por qué usamos nombres?\n\nDamos nombres a personas, animales y objetos. Con un nombre, sabemos rápidamente de quién o de qué habla alguien.\n\nHacemos lo mismo con los números. ¿Qué es más fácil de recordar: \"un uno seguido de seis ceros\" o \"un millón\"?",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "62aa42e7-64a8-4a9a-b5b1-3ac64e354e1a",
+         "prev": "1fc56e4a-ca05-4495-a9f5-5a38071ba040",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "62aa42e7-64a8-4a9a-b5b1-3ac64e354e1a",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Nombres que ya conocemos\n\nComencemos con los números que usamos para contar. Probablemente ya has usado estos nombres muchas veces: uno, diez, cien, mil y millón.\n\nDiez veces uno es diez, diez veces diez es cien, y diez veces cien es mil. Para llegar a un millón, ¡necesitamos mil veces mil!",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "72baa4a7-17e6-4860-b7dd-6a0889030c3d",
+         "prev": "c0376089-dce5-4095-9b0c-02cbe92db6c7",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "72baa4a7-17e6-4860-b7dd-6a0889030c3d",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Nuevos nombres\n\nLos números nuevos reciben sus nombres de los números que ya conocemos. El nombre cambia un poco, pero todavía podemos reconocerlo:\n\n- Diez se convierte en **décimo**.\n\n- Cien se convierte en **centésimo**.\n\n- Mil se convierte en **milésimo**.\n\n- Millón se convierte en **millonésimo**.\n\nAquí tienes un truco: 100 tiene dos ceros, y 0,01 tiene dos dígitos después de la coma. ¡Funciona en todas las líneas de la tabla!",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "8f6b565e-73cc-4c07-abbd-b235c070c5e6",
+         "prev": "62aa42e7-64a8-4a9a-b5b1-3ac64e354e1a",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "8f6b565e-73cc-4c07-abbd-b235c070c5e6",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Un décimo\n\n¿Recuerdas nuestro camino del 0 al 1? Lo dividimos en diez rectángulos del mismo tamaño. Cada uno es **un décimo**, y escribimos 0,1.\n\nEn la figura, tres rectángulos tienen un color diferente. Son **tres décimos**, y escribimos 0,3.\n\nCuando juntamos los diez décimos, tenemos 1 nuevamente.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "d352052e-357e-47ba-915c-2b35ff6a3f63",
+         "prev": "72baa4a7-17e6-4860-b7dd-6a0889030c3d",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "d352052e-357e-47ba-915c-2b35ff6a3f63",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Pensando\n\nCien es mayor que diez. Lo sabemos muy bien cuando contamos.\n\nAhora piensa en los números nuevos. ¿Es un centésimo **menor** que un décimo?",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "549c8d10-84a1-40ca-8414-dd3f12df3886",
+         "prev": "8f6b565e-73cc-4c07-abbd-b235c070c5e6",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "549c8d10-84a1-40ca-8414-dd3f12df3886",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Un centésimo\n\n¡Sí, es menor! El cuadrado grande de abajo es 1.\n\n- La columna naranja es **un décimo** (0,1): dividimos el cuadrado en 10 partes iguales y tomamos una.\n\n- El cuadrado verde es **un centésimo** (0,01): dividimos el cuadrado grande en 100 partes iguales y tomamos una.\n\nCuantas más partes hacemos, más pequeña es cada parte. Por eso, se necesitan diez centésimos para llenar un décimo.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "eb0a18c5-7850-443a-b64a-f1206d3e5534",
+         "prev": "d352052e-357e-47ba-915c-2b35ff6a3f63",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "eb0a18c5-7850-443a-b64a-f1206d3e5534",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusión\n\nEn esta clase, nuestros números nuevos recibieron sus nombres: décimos, centésimos, milésimos y millonésimos.\n\nNo necesitamos memorizar todo desde el principio, porque estos nombres vienen de números que ya conocíamos: diez, cien, mil y millón.\n\nHay muchos otros nombres, ¡porque los números nunca terminan! Y, al igual que las personas, algunos números también tienen un apodo. Los conoceremos en la próxima clase.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "549c8d10-84a1-40ca-8414-dd3f12df3886",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}

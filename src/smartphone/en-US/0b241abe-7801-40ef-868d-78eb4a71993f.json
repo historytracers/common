@@ -1,0 +1,316 @@
+{
+   "title": "My Name Is",
+   "index": "Filling Spaces",
+   "sources": [
+      "3bcce27b-3a3a-4a20-b294-1b98f7f72728"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798820940"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "1fc56e4a-ca05-4495-a9f5-5a38071ba040",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Introduction\n\nIn the previous classes, we learned **new numbers**, such as 0.1 and 0.2. They live between the numbers we use to count.\n\nBut we learned them **without giving them names**! It is like meeting new friends and not asking what they are called.\n\nIn this class, we will give names to these numbers, because a name makes them much easier to remember.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "c0376089-dce5-4095-9b0c-02cbe92db6c7",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "c0376089-dce5-4095-9b0c-02cbe92db6c7",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Why Do We Use Names?\n\nWe give names to people, animals, and objects. With a name, we quickly know who or what someone is talking about.\n\nWe do the same with numbers. Which is easier to remember: \"a one followed by six zeros\" or \"one million\"?",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "62aa42e7-64a8-4a9a-b5b1-3ac64e354e1a",
+         "prev": "1fc56e4a-ca05-4495-a9f5-5a38071ba040",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "62aa42e7-64a8-4a9a-b5b1-3ac64e354e1a",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Names We Already Know\n\nLet us begin with the numbers we count with. You have probably used these names many times: one, ten, hundred, thousand, and million.\n\nTen ones make one ten, ten tens make one hundred, and ten hundreds make one thousand. To reach one million, we need one thousand thousands!",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "72baa4a7-17e6-4860-b7dd-6a0889030c3d",
+         "prev": "c0376089-dce5-4095-9b0c-02cbe92db6c7",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "72baa4a7-17e6-4860-b7dd-6a0889030c3d",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### New Names\n\nThe new numbers take their names from the numbers we already know. We only add **th** at the end:\n\n- Ten becomes **tenth**.\n\n- Hundred becomes **hundredth**.\n\n- Thousand becomes **thousandth**.\n\n- Million becomes **millionth**.\n\nHere is a trick: 100 has two zeros, and 0.01 has two digits after the dot. It works for every line of the table!",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "8f6b565e-73cc-4c07-abbd-b235c070c5e6",
+         "prev": "62aa42e7-64a8-4a9a-b5b1-3ac64e354e1a",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "8f6b565e-73cc-4c07-abbd-b235c070c5e6",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### One Tenth\n\nDo you remember our path from 0 to 1? We split it into ten rectangles of the same size. Each one is **one tenth**, and we write 0.1.\n\nIn the figure, three rectangles have a different color. They are **three tenths**, and we write 0.3.\n\nWhen we put the ten tenths together, we have 1 again.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "d352052e-357e-47ba-915c-2b35ff6a3f63",
+         "prev": "72baa4a7-17e6-4860-b7dd-6a0889030c3d",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "d352052e-357e-47ba-915c-2b35ff6a3f63",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Thinking\n\nOne hundred is greater than ten. We know this very well when we count.\n\nNow think about the new numbers. Is one hundredth **smaller** than one tenth?",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "549c8d10-84a1-40ca-8414-dd3f12df3886",
+         "prev": "8f6b565e-73cc-4c07-abbd-b235c070c5e6",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "549c8d10-84a1-40ca-8414-dd3f12df3886",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### One Hundredth\n\nYes, it is smaller! The large square below is 1.\n\n- The orange column is **one tenth** (0.1): we split the square into 10 equal parts and took one.\n\n- The green square is **one hundredth** (0.01): we split the large square into 100 equal parts and took one.\n\nThe more parts we make, the smaller each part is. So ten hundredths are needed to fill one tenth.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "eb0a18c5-7850-443a-b64a-f1206d3e5534",
+         "prev": "d352052e-357e-47ba-915c-2b35ff6a3f63",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "eb0a18c5-7850-443a-b64a-f1206d3e5534",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusion\n\nIn this class, our new numbers received their names: tenths, hundredths, thousandths, and millionths.\n\nWe do not need to memorize everything from the beginning, because these names come from numbers we already knew: ten, hundred, thousand, and million.\n\nThere are many other names, because numbers never end! And, just like people, some numbers also have a nickname. We will meet them in the next class.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "549c8d10-84a1-40ca-8414-dd3f12df3886",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
