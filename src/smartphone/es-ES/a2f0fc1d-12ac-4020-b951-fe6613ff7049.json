@@ -1,0 +1,353 @@
+{
+   "title": "Continuidad",
+   "index": "Llenando espacios",
+   "sources": [
+      "a2f0fc1d-12ac-4020-b951-fe6613ff7049"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798827123"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "90c89f06-45c9-4f7b-83b1-db57f5b29467",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Introducción\n\nObserva el camino de abajo. Cada número tiene su lugar, pero entre un número y el siguiente hay un espacio vacío.\n\nEn esta clase, usaremos una hoja de papel para llenar esos espacios, sin dejar huecos. Cuando algo no tiene huecos, decimos que es **continuo**.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "df9c4459-6ac1-4eef-beb0-04581add7e73",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "df9c4459-6ac1-4eef-beb0-04581add7e73",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Un primer paso\n\nToma una hoja de papel y colócala a lo largo del camino, del 0 al 10. Es una sola pieza, sin agujeros.\n\nCubre todo el camino, pero es mucho más larga que el espacio entre un número y el siguiente. ¿Qué podemos hacer?",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "81218524-2e26-4a11-8cd0-9877a8098030",
+         "prev": "90c89f06-45c9-4f7b-83b1-db57f5b29467",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "81218524-2e26-4a11-8cd0-9877a8098030",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Partes más pequeñas\n\nLa hoja es demasiado larga, así que la dividiremos en partes más pequeñas.\n\n¿Cuántas partes necesitamos? ¡Cuenta los círculos de la figura! El camino tiene 11 números, pero solo 10 espacios: tantos como los dedos de nuestras dos manos.\n\nTodos los espacios tienen el mismo tamaño. Del 0 al 1 caminamos 1, del 1 al 2 caminamos 1 otra vez, y así hasta el 10.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "19858937-38e2-440c-90af-6bddb2c14598",
+         "prev": "df9c4459-6ac1-4eef-beb0-04581add7e73",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "19858937-38e2-440c-90af-6bddb2c14598",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Dividiendo el papel\n\n¡Ahora es tu turno! Toma una hoja de papel, una regla y un lápiz.\n\n- Con la regla, dibuja un rectángulo que vaya del 0 al 10.\n\n- Queremos 10 partes del mismo tamaño. Cuando repartimos 10 en 10 partes, a cada parte le toca 1: 10 ÷ 10 = 1.\n\n- Coloca el 0 de la regla en el lado izquierdo del rectángulo. Haz una pequeña marca en el 1, el 2, el 3, y así hasta el 9. Hazlo arriba y abajo.\n\n- Une cada marca de arriba con la marca de abajo con una línea recta.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "f99692ea-e8d5-4fe8-891b-6438558c7f32",
+         "prev": "81218524-2e26-4a11-8cd0-9877a8098030",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "f99692ea-e8d5-4fe8-891b-6438558c7f32",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Llenando los espacios\n\nEl papel sigue siendo una sola pieza, pero ahora vemos 10 rectángulos del mismo tamaño. Cada rectángulo cubre exactamente un espacio del camino.\n\nNingún espacio queda vacío y no sobra papel. Diez partes que llenan 1 espacio cada una llenan 10 espacios: 10 × 1 = 10.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "dbf9712b-197d-4f81-ba8c-6d1fd83965d3",
+         "prev": "19858937-38e2-440c-90af-6bddb2c14598",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "dbf9712b-197d-4f81-ba8c-6d1fd83965d3",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Otras formas de dividir\n\nTambién podemos dividir el mismo papel en otras cantidades de partes. Toca los botones de más y de menos y observa lo que pasa.\n\nCuando hacemos más partes, cada una es más pequeña. Pero todas las partes del papel siempre tienen el mismo tamaño.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "bc72619d-6073-42ac-ad75-5b57e960ca2d",
+         "prev": "f99692ea-e8d5-4fe8-891b-6438558c7f32",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "bc72619d-6073-42ac-ad75-5b57e960ca2d",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Pensando\n\nCada parte de nuestro papel llena un espacio, como el espacio entre 0 y 1.\n\n¿Podemos dividir esa parte otra vez, en partes aún más pequeñas y del mismo tamaño?",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "a7511e23-a354-4218-bc85-a2993b2a15ed",
+         "prev": "dbf9712b-197d-4f81-ba8c-6d1fd83965d3",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "a7511e23-a354-4218-bc85-a2993b2a15ed",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Entre 0 y 1\n\n¡Sí, podemos! Imagina que miras la parte del 0 al 1 con una lupa. La dividimos en 10 partes más pequeñas, como hicimos antes.\n\nCada parte pequeña es **una de diez partes iguales**, y escribimos 1/10.\n\nCuando juntamos las diez partes pequeñas, tenemos la parte entera otra vez: 1.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "e7698a83-5ede-42f5-b93f-83cc43977e02",
+         "prev": "bc72619d-6073-42ac-ad75-5b57e960ca2d",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "e7698a83-5ede-42f5-b93f-83cc43977e02",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusión\n\nEn esta clase, dividimos una hoja de papel en partes del mismo tamaño y usamos una regla para marcar cada parte.\n\nLas partes llenaron todos los espacios entre los números, sin dejar huecos. Después, dividimos una parte otra vez, en partes aún más pequeñas.\n\nCon los números, podemos hacer esto tantas veces como queramos: siempre hay algo entre un número y el siguiente. ¡Eso es la **continuidad**!",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "a7511e23-a354-4218-bc85-a2993b2a15ed",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}

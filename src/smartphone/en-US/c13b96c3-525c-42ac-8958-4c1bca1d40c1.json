@@ -1,0 +1,142 @@
+{
+   "title": "Greater or Smaller? (Real Numbers)",
+   "index": "Filling Spaces",
+   "sources": [
+      "c13b96c3-525c-42ac-8958-4c1bca1d40c1"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798827123"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "e76dc60d-b5c1-4974-84db-a845a536c843",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "c47a586f-6053-4b8e-8f9b-828cd6220110",
+               "text": "Weisstein, Eric W. (Greater)",
+               "page": "https://mathworld.wolfram.com/Greater.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "4e3c3945-0bf4-4040-9735-546541b27a50",
+               "text": "Weisstein, Eric W. (Less)",
+               "page": "https://mathworld.wolfram.com/Less.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "c13b96c3-525c-42ac-8958-4c1bca1d40c1",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=c13b96c3-525c-42ac-8958-4c1bca1d40c1",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Rules\n\n**Real numbers** are all the numbers on our path: the ones we use to count, like 3, and the ones with a dot, like 3.5.\n\nThe game shows two numbers, A and B, with the symbol **<** between them. It means \"is smaller than\". Its open side is like a mouth that wants to eat the larger number: 2 < 5.\n\nBut sometimes the game is wrong! Is B really greater than A?\n\n- Yes: tap **In order**.\n\n- No: tap **Not in order**.\n\nThere are four levels:\n\n- **Level 1:** numbers from 0 to 9, without a dot.\n\n- **Level 2:** numbers that begin the same way, like 4.2 and 4.7.\n\n- **Level 3:** numbers from 0 to 100.\n\n- **Level 4:** a small number and a giant one! We use ≪ (much smaller) and ≫ (much greater).",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "ac4338de-f461-4736-9b76-be4c6915c257",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "ac4338de-f461-4736-9b76-be4c6915c257",
+         "audio": "",
+         "smile": "",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "c47a586f-6053-4b8e-8f9b-828cd6220110",
+               "text": "Weisstein, Eric W. (Greater)",
+               "page": "https://mathworld.wolfram.com/Greater.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "4e3c3945-0bf4-4040-9735-546541b27a50",
+               "text": "Weisstein, Eric W. (Less)",
+               "page": "https://mathworld.wolfram.com/Less.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "c13b96c3-525c-42ac-8958-4c1bca1d40c1",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=c13b96c3-525c-42ac-8958-4c1bca1d40c1",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### In Order or Not?\n\nAre the numbers in order? Is B greater than A?",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "e76dc60d-b5c1-4974-84db-a845a536c843",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}

@@ -1,0 +1,264 @@
+{
+   "title": "Juegos de secuencia (Orden decimal)",
+   "index": "Llenando espacios",
+   "sources": [
+      "32aac9d1-f0ec-491b-9e4d-b32c10be4296"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798827123"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "da02d2c2-7d9b-47e8-9072-a2647158f0a1",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Nombrando",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "text": "Juego de secuencia (Órdenes)",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Reglas\n\nEn este juego, cada número tiene una **familia**. El nombre de la familia nos dice si el número es muy grande o muy pequeño. Por ejemplo, 4.000.000 es de la familia Millón, y 0,004 es de la familia Milésimos.\n\nHay seis números a la izquierda y los nombres de sus familias a la derecha, todos mezclados. Toca un número y después el nombre de su familia.\n\n¿Te equivocaste? ¡No pasa nada! Una pista te ayuda a intentarlo de nuevo.\n\nEl juego tiene tres niveles:\n\n- **Nivel 1:** solo números enteros, como los que usamos para contar.\n\n- **Nivel 2:** tres números enteros y tres números entre 0 y 1.\n\n- **Nivel 3:** solo números entre 0 y 1.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "0e6ac068-21d7-4eaf-95aa-69ef4a77b220",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "0e6ac068-21d7-4eaf-95aa-69ef4a77b220",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Nombrando",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "text": "Juego de secuencia (Órdenes)",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Cómo encontrar la familia\n\nAlgunos números son gigantes, y otros son diminutos. Pero hay un truco: ¡solo necesitamos **contar**!\n\n- **Números enteros:** los puntos separan los dígitos en grupos. ¡Cuenta los grupos! 4.000 tiene dos grupos: es de la familia Mil. 4.000.000 tiene tres grupos: es de la familia Millón.\n\n- **Números entre 0 y 1:** cuenta los dígitos después de la coma. 0,4 tiene un dígito: Décimos. 0,04 tiene dos dígitos: Centésimos. 0,004 tiene tres dígitos: Milésimos.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "6abecd67-626c-47bf-a2b5-0a0f73061282",
+         "prev": "da02d2c2-7d9b-47e8-9072-a2647158f0a1",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "6abecd67-626c-47bf-a2b5-0a0f73061282",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Nombrando",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "text": "Juego de secuencia (Órdenes)",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Las familias del juego\n\nEstas son todas las familias, de la mayor a la menor. No necesitas memorizarlas: ¡el juego te da pistas!\n\n**Nota:** aquí, Billón es 1.000.000.000. En España y en muchos otros países se llama mil millones.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "2813b1b6-7b06-441d-a7f4-7897caf96bdb",
+         "prev": "0e6ac068-21d7-4eaf-95aa-69ef4a77b220",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "2813b1b6-7b06-441d-a7f4-7897caf96bdb",
+         "audio": "",
+         "smile": "",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Nombrando",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "text": "Juego de secuencia (Órdenes)",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Encuentra la familia\n\nToca un número a la izquierda y después toca el nombre de su familia a la derecha.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "6abecd67-626c-47bf-a2b5-0a0f73061282",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
