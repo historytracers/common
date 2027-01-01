@@ -1,0 +1,142 @@
+{
+   "title": "Greater or Smaller? (Real Numbers)",
+   "index": "Filling Spaces",
+   "sources": [
+      "c13b96c3-525c-42ac-8958-4c1bca1d40c1"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798810268"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "e76dc60d-b5c1-4974-84db-a845a536c843",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "c47a586f-6053-4b8e-8f9b-828cd6220110",
+               "text": "Weisstein, Eric W. (Greater)",
+               "page": "https://mathworld.wolfram.com/Greater.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "4e3c3945-0bf4-4040-9735-546541b27a50",
+               "text": "Weisstein, Eric W. (Less)",
+               "page": "https://mathworld.wolfram.com/Less.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "c13b96c3-525c-42ac-8958-4c1bca1d40c1",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=c13b96c3-525c-42ac-8958-4c1bca1d40c1",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Rules\n\nTwo numbers appear: **A** on the left and **B** on the right. Ask yourself: is B greater than A? In other words, are the numbers in order (A < B)?\n\nChoose **In order** when the right number is greater than the left one, or **Not in order** when it is smaller. The open side of the symbol always faces the larger number.\n\nThis time the numbers may have one decimal position. There are four levels:\n\n- **Level 1:** only integers from 0 to 9.\n\n- **Level 2:** numbers with the same integer part, but different decimals.\n\n- **Level 3:** numbers between 0 and 100, with one decimal position.\n\n- **Level 4:** a small number, between 0 and 9.9, and one between 1 million and 10 million. We write much greater (≫) and much less (≪).\n\nThe game explains each answer. To try another pair, tap **New Exercise**, and after a correct answer you can move to the **Next Level**.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "ac4338de-f461-4736-9b76-be4c6915c257",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "ac4338de-f461-4736-9b76-be4c6915c257",
+         "audio": "",
+         "smile": "",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "c47a586f-6053-4b8e-8f9b-828cd6220110",
+               "text": "Weisstein, Eric W. (Greater)",
+               "page": "https://mathworld.wolfram.com/Greater.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "4e3c3945-0bf4-4040-9735-546541b27a50",
+               "text": "Weisstein, Eric W. (Less)",
+               "page": "https://mathworld.wolfram.com/Less.html",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "c13b96c3-525c-42ac-8958-4c1bca1d40c1",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=c13b96c3-525c-42ac-8958-4c1bca1d40c1",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### In Order or Not?\n\nAre the numbers in order? Is B greater than A?",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "e76dc60d-b5c1-4974-84db-a845a536c843",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
