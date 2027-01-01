@@ -1,0 +1,482 @@
+{
+   "title": "Copying Nature",
+   "index": "Filling Spaces",
+   "sources": [
+      "a2f0fc1d-12ac-4020-b951-fe6613ff7049"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798827123"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "c0f81014-f12d-4e52-b9fb-ce9a9a6de243",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Introduction\n\nIn the previous class, we split a sheet of paper into parts of the same size. When we put these parts together again, they form something larger.\n\nNature also builds large things from small parts. A long time ago, people from different places learned to do the same. In this class, we will see how.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "58a0ca97-0a58-4bbf-8050-a5fd6d539aea",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "58a0ca97-0a58-4bbf-8050-a5fd6d539aea",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Everything Begins Small\n\nA very, very long time ago, the universe was tiny, and it has been growing since then.\n\nThe same happens with living beings. A big tree was once a small seed. And each one of us began as a single **cell**, a little piece of life so small that we can hardly see it.\n\nLittle by little, small parts come together and form something larger.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "d0c98046-f3f1-4221-af7f-c144df110388",
+         "prev": "c0f81014-f12d-4e52-b9fb-ce9a9a6de243",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "d0c98046-f3f1-4221-af7f-c144df110388",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "992a6db5-b1a8-4e6a-b011-442d9c71a9b2",
+               "text": "Museo Jorge R. Acosta",
+               "page": "https://lugares.inah.gob.mx/es/node/4302",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "01",
+                  "day": "07"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "3643a89d-2bc0-4704-8059-493ed0eeeac6",
+               "text": "Tula Archaeological Site",
+               "page": "https://inah.gob.mx/zonas/zona-arqueologica-y-museo-de-sitio-de-tula",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "06",
+                  "day": "26"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Two Pieces of a Column\n\nPeople also build this way. A **column** is like a strong post that holds up a building. In the city of Tula, in Mexico, a museum has two pieces of a column.\n\nOne piece has a part that sticks out, and the other has a hole. They fit together, like toy blocks, to form a larger column.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<img src=\"https://www.historytracers.org/images/Tula/TulaColumna.jpg\" />",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Two cylindrical stone column pieces, one with a part that sticks out on top and the other with a hole.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Cylindrical column pieces that fit together. Photo taken on <htdate0>, during a visit to the archaeological site.*",
+               "source": null,
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "2016",
+                     "month": "10",
+                     "day": "18"
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "2e96234c-d3a1-4f47-ac8b-9773f00771cc",
+         "prev": "58a0ca97-0a58-4bbf-8050-a5fd6d539aea",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "2e96234c-d3a1-4f47-ac8b-9773f00771cc",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3643a89d-2bc0-4704-8059-493ed0eeeac6",
+               "text": "Tula Archaeological Site",
+               "page": "https://inah.gob.mx/zonas/zona-arqueologica-y-museo-de-sitio-de-tula",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "06",
+                  "day": "26"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### The Columns of Tula\n\nThis is Tula, an **archaeological site**: a place where we learn how people lived long ago. Its columns held up what was placed on top of them.\n\nLook closely at the photo. Some columns are round and others are square, but all of them are made of smaller pieces.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<img src=\"https://www.historytracers.org/images/Tula/CiudadTula.jpg\" />",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Rows of round and square columns at the archaeological site of Tula, with a green hill behind them.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Round and square columns in Tula. Photo taken on <htdate0>, during a visit to the archaeological site.*",
+               "source": null,
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "2016",
+                     "month": "10",
+                     "day": "18"
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "75c96b83-557a-4c61-9c18-432ab6b816b1",
+         "prev": "d0c98046-f3f1-4221-af7f-c144df110388",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "75c96b83-557a-4c61-9c18-432ab6b816b1",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "d333ede0-a06c-4193-87ec-3003740fb4d6",
+               "text": "The Parthenon",
+               "page": "https://www.thisisathens.org/antiquities/parthenon",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "01",
+                  "day": "07"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### The Columns of Athens\n\nIn Athens, a city in Greece, there is a very old building called the Parthenon. It was built around <htdate0>, more than 2,400 years ago. Its columns are also made of pieces that fit together.\n\nIn the photo, we can see some of these pieces on the ground.",
+               "source": null,
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "-438",
+                     "month": "",
+                     "day": ""
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            },
+            {
+               "text": "<img src=\"https://www.historytracers.org/images/Athens/ParthenonColumns.jpg\" />",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "Pieces of stone columns on the ground, in front of a wall, at the Parthenon.",
+               "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "*Pieces of columns at the Parthenon, Greece. Photo taken on <htdate0>, during a visit to the archaeological site.*",
+               "source": null,
+               "date_time": [
+                  {
+                     "type": "gregory",
+                     "year": "2019",
+                     "month": "9",
+                     "day": "2"
+                  }
+               ],
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "5c8e93aa-a895-430e-bb47-f683552c669f",
+         "prev": "2e96234c-d3a1-4f47-ac8b-9773f00771cc",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "5c8e93aa-a895-430e-bb47-f683552c669f",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Thinking\n\nTula is in the Americas (Abya Yala), and Athens is in Europe. There is an ocean between them, and the two peoples never met.\n\nCould both of them have had the same idea, without copying each other?",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "2538aa6a-7a0c-49b3-9631-d511111578af",
+         "prev": "75c96b83-557a-4c61-9c18-432ab6b816b1",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "2538aa6a-7a0c-49b3-9631-d511111578af",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "992a6db5-b1a8-4e6a-b011-442d9c71a9b2",
+               "text": "Museo Jorge R. Acosta",
+               "page": "https://lugares.inah.gob.mx/es/node/4302",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "01",
+                  "day": "07"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "3643a89d-2bc0-4704-8059-493ed0eeeac6",
+               "text": "Tula Archaeological Site",
+               "page": "https://inah.gob.mx/zonas/zona-arqueologica-y-museo-de-sitio-de-tula",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "06",
+                  "day": "26"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d333ede0-a06c-4193-87ec-3003740fb4d6",
+               "text": "The Parthenon",
+               "page": "https://www.thisisathens.org/antiquities/parthenon",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "01",
+                  "day": "07"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Comparing with Our Paper\n\nYes, they could! Both peoples built columns with pieces that fit together, even though they never met.\n\nNow look at our paper beside the columns. With the paper, we began with one large piece and split it into parts. With the columns, they began with the parts and built one large piece.\n\nThe idea is the same: the parts touch each other, and together they fill the whole space.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "b57f2d1a-d816-482e-8a0c-1372c28825ce",
+         "prev": "5c8e93aa-a895-430e-bb47-f683552c669f",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "b57f2d1a-d816-482e-8a0c-1372c28825ce",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusion\n\nIn this class, we saw that everything begins small and grows: the universe, living beings, and even the columns of Tula and Athens.\n\nWhen small parts fit together with no gaps, we see a single object. We say that it is **continuous**.\n\nNature builds this way, and people from different places learned to do the same.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "2538aa6a-7a0c-49b3-9631-d511111578af",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}

@@ -1,0 +1,316 @@
+{
+   "title": "New Frontiers",
+   "index": "Filling Spaces",
+   "sources": [
+      "4299d10b-590f-4ebb-b208-a97975d4cc2b"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798827123"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "160314f7-6f2c-4a5f-ae30-6c3cde7fc38a",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Introduction\n\nIn the previous classes, we learned that we can split an area into small rectangles, all of the same size. In the figure below, ten rectangles fill the path from 0 to 10.\n\nBut there are other numbers hidden inside each rectangle! In this class, we will learn how to define these values, which means finding the place of each one and learning how to write it.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "77ae00d7-0b8a-400e-ba67-a0e6811e5f3c",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "77ae00d7-0b8a-400e-ba67-a0e6811e5f3c",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### A First Step\n\nLet us look at the space between 0 and 1, as if we had a magnifying glass.\n\nWe have ten fingers, and we use them to count. So we will use ten again: we split this space into ten small rectangles of the same size.\n\nWe know the numbers at the two ends, 0 and 1. But the marks between them still have no number. What would you write there?",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "efe43e6e-15b1-44fa-b32d-0b14ab22717e",
+         "prev": "160314f7-6f2c-4a5f-ae30-6c3cde7fc38a",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "efe43e6e-15b1-44fa-b32d-0b14ab22717e",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### A New Way to Write\n\nTo write the number of each mark, we use a dot (.):\n\n- On the left of the dot, we write the number where we started. Here, it is 0.\n\n- On the right of the dot, we write how many small rectangles we have walked.\n\nAfter one rectangle, we are at 0.1. After two, we are at 0.2. After 0.9, we take one more step and reach 1.0, which is the same as 1.\n\nNumbers written with this dot are called **decimal numbers**.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "8e5b0d96-a4a0-456c-8cf7-983a0893a4ae",
+         "prev": "77ae00d7-0b8a-400e-ba67-a0e6811e5f3c",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "8e5b0d96-a4a0-456c-8cf7-983a0893a4ae",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Comparing the Paths\n\nEach path below has ten rectangles. Let us compare them:\n\n- The first path goes from 0 to 10. The second goes only from 0 to 1.\n\n- The first has **whole numbers**, the ones we use to count. The second has decimal numbers.\n\n- On the first path, each rectangle is worth 1. On the second, each one is much smaller: it is worth 0.1.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "8f339e7d-dd3b-4b68-8ab6-113fefc5c4ba",
+         "prev": "efe43e6e-15b1-44fa-b32d-0b14ab22717e",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "8f339e7d-dd3b-4b68-8ab6-113fefc5c4ba",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Thinking\n\nFind the numbers 0.3 and 0.8 on the path. Imagine that you are walking to the next whole number, which is 1.\n\nIs 0.8 closer to 1 than 0.3?",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "d9054b9e-b73d-4e3a-b0ea-ad3aa730f046",
+         "prev": "8e5b0d96-a4a0-456c-8cf7-983a0893a4ae",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "d9054b9e-b73d-4e3a-b0ea-ad3aa730f046",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Closer and Closer\n\nYes, 0.8 is closer! Let us count the rectangles until we reach 1. From 0.8, we walk only 2, the ones with a different color. From 0.3, we walk 7.\n\nWhen the digit on the right of the dot is large, like 8 or 9, we are almost at the next whole number. When it is small, like 1 or 2, we have just begun to walk.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "c1e3aad9-b2a8-49b1-b173-08ab98c2ee74",
+         "prev": "8f339e7d-dd3b-4b68-8ab6-113fefc5c4ba",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "c1e3aad9-b2a8-49b1-b173-08ab98c2ee74",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Between 1 and 2\n\nDoes the same idea work between 1 and 2? Yes! We split this space into ten small rectangles again.\n\nNow we start at 1, so we write 1 on the left of the dot. The numbers are 1.1, 1.2, 1.3, and so on, up to 1.9. Then comes 2.0, which is the same as 2.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "eefe746d-b5f1-4410-b152-d5a17036090a",
+         "prev": "d9054b9e-b73d-4e3a-b0ea-ad3aa730f046",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "eefe746d-b5f1-4410-b152-d5a17036090a",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=4299d10b-590f-4ebb-b208-a97975d4cc2b",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusion\n\nIn this class, we crossed a new frontier: we found numbers that live between the numbers we use to count!\n\nWe split the space into ten parts and used a dot to write each number. The digit on the left of the dot shows where we started, and the digit on the right shows how many small steps we walked.\n\nWe have not finished yet: there are still other numbers to discover there.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "c1e3aad9-b2a8-49b1-b173-08ab98c2ee74",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
