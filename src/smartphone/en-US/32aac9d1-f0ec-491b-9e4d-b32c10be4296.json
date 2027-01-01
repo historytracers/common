@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1798825428"
+      "1798827123"
    ],
    "authors": "",
    "reviewers": "",
@@ -60,7 +60,7 @@
          ],
          "text": [
             {
-               "text": "#### Rules\n\nThe goal of the game is to pair each number with the name of its family. For example, 4,000,000 is in the Million family, and 0.004 is in the Thousandths family.\n\nSix numbers appear on the left, and the names of their families appear on the right, in a different order. Select a number and then the name of its family.\n\nIf the pair is wrong, a hint helps you to learn from the mistake and try again.\n\nThe game has three levels:\n\n- **Level 1:** only whole numbers.\n\n- **Level 2:** three whole numbers and three decimals between 0 and 1.\n\n- **Level 3:** only decimals between 0 and 1.\n\nMatch the six pairs to go to the **Next Level**. To start again with other numbers, tap **New Game**.",
+               "text": "#### Rules\n\nIn this game, each number has a **family**. The name of the family tells us how large or how small the number is. For example, 4,000,000 is in the Million family, and 0.004 is in the Thousandths family.\n\nThere are six numbers on the left and the names of their families on the right, all mixed up. Tap a number, and then tap the name of its family.\n\nDid you make a mistake? No problem! A hint helps you to try again.\n\nThe game has three levels:\n\n- **Level 1:** only whole numbers, the ones we use to count.\n\n- **Level 2:** three whole numbers and three numbers between 0 and 1.\n\n- **Level 3:** only numbers between 0 and 1.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -121,7 +121,7 @@
          ],
          "text": [
             {
-               "text": "#### How to Find the Family\n\nFirst, ask yourself: is it a whole number or a decimal?\n\n- **Whole number:** form groups of three digits, from the right, and count the groups. Two groups mean Thousand, and three mean Million.\n\n- **Decimal:** count the digits after the dot. One digit means Tenths, and two mean Hundredths.\n\nFor example, 4,000,000 has three groups: 4, 000, and 000. It is in the Million family. And 0.04 has two digits after the dot, so it is in the Hundredths family.",
+               "text": "#### How to Find the Family\n\nSome numbers are giant, and others are tiny. But there is a trick: we only need to **count**!\n\n- **Whole numbers:** the commas split the digits into groups. Count the groups! 4,000 has two groups: it is in the Thousand family. 4,000,000 has three groups: it is in the Million family.\n\n- **Numbers between 0 and 1:** count the digits after the dot. 0.4 has one digit: Tenths. 0.04 has two digits: Hundredths. 0.004 has three digits: Thousandths.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -182,7 +182,7 @@
          ],
          "text": [
             {
-               "text": "#### The Families of the Game\n\nThese are all the families, from the largest to the smallest. Each number is the first one of its family.",
+               "text": "#### The Families of the Game\n\nThese are all the families, from the largest to the smallest. Some names are long, but you do not need to memorize them: the game gives you hints!",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -243,7 +243,7 @@
          ],
          "text": [
             {
-               "text": "#### Find the Family\n\nSelect a number on the left, and then select the name of its family on the right.",
+               "text": "#### Find the Family\n\nTap a number on the left, and then tap the name of its family on the right.",
                "source": null,
                "date_time": null,
                "isTable": false,

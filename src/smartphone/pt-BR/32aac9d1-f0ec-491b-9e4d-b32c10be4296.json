@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1798825428"
+      "1798827123"
    ],
    "authors": "",
    "reviewers": "",
@@ -60,7 +60,7 @@
          ],
          "text": [
             {
-               "text": "#### Regras\n\nO objetivo do jogo é associar cada número ao nome da sua família. Por exemplo, 4.000.000 pertence à família Milhão, e 0,004 pertence à família Milésimos.\n\nSeis números aparecem à esquerda, e os nomes das suas famílias aparecem à direita, em uma ordem diferente. Selecione um número e depois o nome da sua família.\n\nSe o par não estiver correto, uma dica ajuda você a aprender com o erro e tentar de novo.\n\nO jogo tem três níveis:\n\n- **Nível 1:** apenas números inteiros.\n\n- **Nível 2:** três números inteiros e três decimais entre 0 e 1.\n\n- **Nível 3:** apenas decimais entre 0 e 1.\n\nAssocie os seis pares para ir ao **Próximo nível**. Para começar de novo com outros números, toque em **Novo Jogo**.",
+               "text": "#### Regras\n\nNeste jogo, cada número tem uma **família**. O nome da família nos diz se o número é muito grande ou muito pequeno. Por exemplo, 4.000.000 é da família Milhão, e 0,004 é da família Milésimos.\n\nHá seis números à esquerda e os nomes das suas famílias à direita, todos misturados. Toque em um número e depois no nome da sua família.\n\nErrou? Não tem problema! Uma dica ajuda você a tentar de novo.\n\nO jogo tem três níveis:\n\n- **Nível 1:** apenas números inteiros, como os que usamos para contar.\n\n- **Nível 2:** três números inteiros e três números entre 0 e 1.\n\n- **Nível 3:** apenas números entre 0 e 1.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -121,7 +121,7 @@
          ],
          "text": [
             {
-               "text": "#### Como encontrar a família\n\nPrimeiro, pergunte a si mesmo: é um número inteiro ou um decimal?\n\n- **Número inteiro:** forme grupos de três dígitos, a partir da direita, e conte os grupos. Dois grupos significam Mil, e três significam Milhão.\n\n- **Decimal:** conte os dígitos depois da vírgula. Um dígito significa Décimos, e dois significam Centésimos.\n\nPor exemplo, 4.000.000 tem três grupos: 4, 000 e 000. Ele pertence à família Milhão. E 0,04 tem dois dígitos depois da vírgula, então pertence à família Centésimos.",
+               "text": "#### Como encontrar a família\n\nAlguns números são gigantes, e outros são minúsculos. Mas existe um truque: só precisamos **contar**!\n\n- **Números inteiros:** os pontos separam os dígitos em grupos. Conte os grupos! 4.000 tem dois grupos: é da família Mil. 4.000.000 tem três grupos: é da família Milhão.\n\n- **Números entre 0 e 1:** conte os dígitos depois da vírgula. 0,4 tem um dígito: Décimos. 0,04 tem dois dígitos: Centésimos. 0,004 tem três dígitos: Milésimos.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -182,7 +182,7 @@
          ],
          "text": [
             {
-               "text": "#### As famílias do jogo\n\nEstas são todas as famílias, da maior para a menor. Cada número é o primeiro da sua família.",
+               "text": "#### As famílias do jogo\n\nEstas são todas as famílias, da maior para a menor. Alguns nomes são compridos, mas você não precisa decorá-los: o jogo dá dicas!",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -243,7 +243,7 @@
          ],
          "text": [
             {
-               "text": "#### Encontre a família\n\nSelecione um número à esquerda e depois selecione o nome da sua família à direita.",
+               "text": "#### Encontre a família\n\nToque em um número à esquerda e depois toque no nome da sua família à direita.",
                "source": null,
                "date_time": null,
                "isTable": false,

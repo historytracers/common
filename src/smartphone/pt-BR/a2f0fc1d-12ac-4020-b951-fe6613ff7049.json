@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1798762035"
+      "1798827123"
    ],
    "authors": "",
    "reviewers": "",
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introdução\n\nObserve o caminho abaixo. Cada número tem o seu lugar, mas entre um número e o próximo existe um espaço vazio.\n\nNesta aula, vamos usar uma folha de papel para preencher esses espaços. Para isso, vamos aprender a dividi-la em partes de mesmo comprimento.",
+               "text": "#### Introdução\n\nObserve o caminho abaixo. Cada número tem o seu lugar, mas entre um número e o próximo existe um espaço vazio.\n\nNesta aula, vamos usar uma folha de papel para preencher esses espaços, sem deixar buracos. Quando algo não tem buracos, dizemos que é **contínuo**.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### Um primeiro passo\n\nPegue uma folha de papel e coloque-a ao longo do caminho, do 0 ao 10. A folha é a nossa região: um único pedaço, sem buracos.\n\nEla cobre todo o caminho, mas é maior do que o espaço entre um número e o próximo. Isso ainda não resolve nosso problema, mas nos aproxima de uma solução.",
+               "text": "#### Um primeiro passo\n\nPegue uma folha de papel e coloque-a ao longo do caminho, do 0 ao 10. Ela é um único pedaço, sem buracos.\n\nEla cobre todo o caminho, mas é muito maior do que o espaço entre um número e o próximo. O que podemos fazer?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -110,7 +110,7 @@
          ],
          "text": [
             {
-               "text": "#### Fracionando novamente\n\nSe a folha inteira é comprida demais, podemos fazer o que o universo fez: fracionar o todo.\n\nDe quantas partes precisamos? O caminho tem 11 números, mas apenas 10 espaços: a mesma quantidade de dedos das nossas duas mãos.\n\nTodos os espaços têm o mesmo comprimento: 1 − 0 = 1, 2 − 1 = 1, e assim por diante, até 10 − 9 = 1.",
+               "text": "#### Partes menores\n\nA folha é comprida demais, então vamos dividi-la em partes menores.\n\nDe quantas partes precisamos? Conte os círculos da figura! O caminho tem 11 números, mas apenas 10 espaços: a mesma quantidade de dedos das nossas duas mãos.\n\nTodos os espaços têm o mesmo tamanho. Do 0 ao 1 andamos 1, do 1 ao 2 andamos 1 de novo, e assim por diante, até o 10.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -147,7 +147,7 @@
          ],
          "text": [
             {
-               "text": "#### Dividindo o papel\n\nAgora é a sua vez! Pegue uma folha de papel, uma régua e um lápis.\n\n- Com a régua, desenhe um retângulo que vai do 0 ao 10. Esta é a sua região.\n\n- Divida o comprimento pelo número de partes: 10 ÷ 10 = 1. O comprimento de cada parte será 1.\n\n- Coloque o 0 da régua na ponta esquerda do retângulo e marque 1, 2, 3, e assim por diante, até 9. Faça isso na borda de cima e na borda de baixo.\n\n- Ligue cada marca de cima à marca de baixo com uma linha reta.",
+               "text": "#### Dividindo o papel\n\nAgora é a sua vez! Pegue uma folha de papel, uma régua e um lápis.\n\n- Com a régua, desenhe um retângulo que vai do 0 ao 10.\n\n- Queremos 10 partes do mesmo tamanho. Quando repartimos 10 em 10 partes, cada parte fica com 1: 10 ÷ 10 = 1.\n\n- Coloque o 0 da régua no lado esquerdo do retângulo. Faça uma pequena marca no 1, no 2, no 3, e assim por diante, até o 9. Faça isso em cima e embaixo.\n\n- Ligue cada marca de cima à marca de baixo com uma linha reta.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -184,7 +184,7 @@
          ],
          "text": [
             {
-               "text": "#### Preenchendo os espaços\n\nNossa região continua sendo um único pedaço, mas as linhas agora mostram 10 retângulos com a mesma altura e o mesmo comprimento. No caminho do 0 ao 10, cada retângulo cobre exatamente um espaço.\n\nNenhum espaço fica vazio e não sobra nada. Dez partes que preenchem 1 espaço cada uma preenchem 10 espaços: 10 × 1 = 10.",
+               "text": "#### Preenchendo os espaços\n\nO papel continua sendo um único pedaço, mas agora vemos 10 retângulos do mesmo tamanho. Cada retângulo cobre exatamente um espaço do caminho.\n\nNenhum espaço fica vazio e não sobra papel. Dez partes que preenchem 1 espaço cada uma preenchem 10 espaços: 10 × 1 = 10.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -221,7 +221,7 @@
          ],
          "text": [
             {
-               "text": "#### Outras formas de dividir\n\nPodemos dividir o mesmo retângulo, do 0 ao 10, em outras quantidades de partes. Toque nos botões de mais e de menos e observe o papel.\n\nQuanto mais partes fazemos, menor é cada uma, mas todas têm o mesmo comprimento.",
+               "text": "#### Outras formas de dividir\n\nTambém podemos dividir o mesmo papel em outras quantidades de partes. Toque nos botões de mais e de menos e observe o que acontece.\n\nQuando fazemos mais partes, cada uma fica menor. Mas todas as partes do papel sempre têm o mesmo tamanho.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -258,7 +258,7 @@
          ],
          "text": [
             {
-               "text": "#### Pensando\n\nCada parte do nosso papel preenche um espaço, como o espaço entre 0 e 1.\n\nPodemos dividir essa parte novamente em partes menores de mesmo comprimento?",
+               "text": "#### Pensando\n\nCada parte do nosso papel preenche um espaço, como o espaço entre 0 e 1.\n\nPodemos dividir essa parte de novo, em partes ainda menores e do mesmo tamanho?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -295,7 +295,7 @@
          ],
          "text": [
             {
-               "text": "#### Entre 0 e 1\n\nSim, podemos dividi-la novamente! Pegamos a parte que vai do 0 ao 1 e repetimos os mesmos passos: dividimos o comprimento por 10.\n\nCada parte pequena é 1 ÷ 10, que escrevemos como 1/10. Quando juntamos as dez partes pequenas, temos 10/10, que é 1 novamente.",
+               "text": "#### Entre 0 e 1\n\nSim, podemos! Imagine que você olha a parte do 0 ao 1 com uma lupa. Nós a dividimos em 10 partes menores, como fizemos antes.\n\nCada parte pequena é **uma de dez partes iguais**, e escrevemos 1/10.\n\nQuando juntamos as dez partes pequenas, temos a parte inteira de novo: 1.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -332,7 +332,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusão\n\nNesta aula, pegamos uma folha de papel e a dividimos em partes de mesmo comprimento. Para isso, dividimos o comprimento da folha pelo número de partes e marcamos cada parte com uma régua.\n\nAs partes preencheram os espaços entre os números, e depois dividimos uma delas novamente. Com os números, podemos repetir isso quantas vezes quisermos: sempre existe algo entre um número e o próximo.",
+               "text": "#### Conclusão\n\nNesta aula, dividimos uma folha de papel em partes do mesmo tamanho e usamos uma régua para marcar cada parte.\n\nAs partes preencheram todos os espaços entre os números, sem deixar buracos. Depois, dividimos uma parte de novo, em partes ainda menores.\n\nCom os números, podemos fazer isso quantas vezes quisermos: sempre existe algo entre um número e o próximo. Isso é **continuidade**!",
                "source": null,
                "date_time": null,
                "isTable": false,

@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1798807366"
+      "1798827123"
    ],
    "authors": "",
    "reviewers": "",
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introducción\n\nEn las clases anteriores, aprendimos que podemos dividir un área en pequeños rectángulos, todos del mismo tamaño. En la figura de abajo, diez rectángulos llenan el camino del 0 al 10.\n\nPero ¿cómo nombramos los valores que están dentro de uno de esos rectángulos? En esta clase, aprenderemos a definir esos valores.",
+               "text": "#### Introducción\n\nEn las clases anteriores, aprendimos que podemos dividir un área en pequeños rectángulos, todos del mismo tamaño. En la figura de abajo, diez rectángulos llenan el camino del 0 al 10.\n\n¡Pero hay otros números escondidos dentro de cada rectángulo! En esta clase, aprenderemos a definir esos valores, es decir, a encontrar el lugar de cada uno y a escribirlo.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### Un primer paso\n\nPara medir valores menores que 1, recurrimos de nuevo a nuestras manos. Usamos nuestros diez dedos para contar, y ahora usaremos el diez otra vez para dividir.\n\nMiremos de cerca el espacio entre 0 y 1. Lo dividimos en diez pequeños rectángulos del mismo tamaño.\n\nConocemos los números de los dos extremos, pero las marcas entre ellos todavía no tienen nombre. ¿Cómo las completarías?",
+               "text": "#### Un primer paso\n\nMiremos el espacio entre 0 y 1 como si tuviéramos una lupa.\n\nTenemos diez dedos y los usamos para contar. Entonces usaremos el diez otra vez: dividimos ese espacio en diez pequeños rectángulos del mismo tamaño.\n\nConocemos los números de los dos extremos, 0 y 1. Pero las marcas entre ellos todavía no tienen número. ¿Qué escribirías allí?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -110,7 +110,7 @@
          ],
          "text": [
             {
-               "text": "#### Una nueva notación\n\nSi solo colocamos los dígitos uno al lado del otro, nos confundimos: 1 y 5 juntos forman 15, un número que ya tiene su lugar, lejos de aquí.\n\nPor eso usamos una coma (,) para mostrar que un valor está entre dos números enteros:\n\n- A la izquierda de la coma, escribimos el número entero desde donde partimos.\n\n- A la derecha de la coma, escribimos cuántos rectángulos pequeños hemos pasado.\n\nEl primer rectángulo termina en 0,1, el segundo termina en 0,2, y así sucesivamente. Después de 0,9, llegamos a 1,0, que es lo mismo que 1.",
+               "text": "#### Una nueva forma de escribir\n\nPara escribir el número de cada marca, usamos una coma (,):\n\n- A la izquierda de la coma, escribimos el número de donde salimos. Aquí, es el 0.\n\n- A la derecha de la coma, escribimos cuántos rectángulos pequeños hemos caminado.\n\nDespués de un rectángulo, estamos en 0,1. Después de dos, estamos en 0,2. Después de 0,9, damos un paso más y llegamos a 1,0, que es lo mismo que 1.\n\nLos números escritos con esta coma se llaman **números decimales**.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -147,7 +147,7 @@
          ],
          "text": [
             {
-               "text": "#### Comparando los caminos\n\nLos dos caminos de abajo tienen diez rectángulos, pero no son iguales:\n\n- El primer camino va del 0 al 10, y el segundo va solo del 0 al 1.\n\n- El primer camino tiene números enteros, sin coma. El segundo tiene números decimales, con coma.\n\n- En el primer camino, cada rectángulo mide 1. En el segundo, cada rectángulo mide 0,1.",
+               "text": "#### Comparando los caminos\n\nCada camino de abajo tiene diez rectángulos. Compara:\n\n- El primer camino va del 0 al 10. El segundo va solo del 0 al 1.\n\n- El primero tiene **números enteros**, usados para contar. El segundo tiene números decimales.\n\n- En el primer camino, cada rectángulo vale 1. En el segundo, cada uno es mucho más pequeño: vale 0,1.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -184,7 +184,7 @@
          ],
          "text": [
             {
-               "text": "#### Pensando\n\nObserva los números 0,3 y 0,8 en el camino. Los dos están entre 0 y 1, y el siguiente número entero para ambos es 1.\n\n¿Está 0,8 más cerca del siguiente número entero que 0,3?",
+               "text": "#### Pensando\n\nEncuentra los números 0,3 y 0,8 en el camino. Imagina que caminas hasta el siguiente número entero, que es el 1.\n\n¿Está 0,8 más cerca del 1 que 0,3?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -221,7 +221,7 @@
          ],
          "text": [
             {
-               "text": "#### Cada vez más cerca\n\n¡Sí, 0,8 está más cerca! De 0,8 a 1,0 hay solo 2 rectángulos pequeños, los que tienen un color diferente abajo. De 0,3 a 1,0 hay 7.\n\nCuando el dígito a la derecha de la coma crece hacia 9, nos acercamos al siguiente número entero. Cuando disminuye hacia 0, volvemos al número entero a la izquierda de la coma.",
+               "text": "#### Cada vez más cerca\n\n¡Sí, 0,8 está más cerca! Contemos los rectángulos hasta llegar al 1. Desde 0,8, caminamos solo 2, los que tienen un color diferente. Desde 0,3, caminamos 7.\n\nCuando el dígito a la derecha de la coma es grande, como 8 o 9, estamos casi en el siguiente número entero. Cuando es pequeño, como 1 o 2, acabamos de empezar a caminar.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -258,7 +258,7 @@
          ],
          "text": [
             {
-               "text": "#### Entre 1 y 2\n\n¿Funciona la misma idea entre 1 y 2? ¡Sí! Dividimos ese espacio nuevamente en diez pequeños rectángulos.\n\nSolo cambia el dígito a la izquierda de la coma, porque ahora partimos del 1. Los valores son 1,1; 1,2; 1,3; y así sucesivamente, hasta 1,9. El siguiente es 2,0, que es lo mismo que 2.",
+               "text": "#### Entre 1 y 2\n\n¿Funciona la misma idea entre 1 y 2? ¡Sí! Dividimos ese espacio en diez pequeños rectángulos otra vez.\n\nAhora salimos del 1, así que escribimos 1 a la izquierda de la coma. Los números son 1,1; 1,2; 1,3; y así hasta 1,9. Después viene 2,0, que es lo mismo que 2.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -295,7 +295,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn esta clase, cruzamos una nueva frontera: el espacio entre dos números enteros. Lo dividimos en diez rectángulos del mismo tamaño y usamos una coma para dar nombre a cada valor.\n\nEl dígito a la izquierda de la coma muestra el número entero desde donde partimos, y el dígito a la derecha muestra qué tan cerca estamos del siguiente.\n\nTodavía no hemos terminado: hay otros valores por descubrir entre estos números.",
+               "text": "#### Conclusión\n\nEn esta clase, cruzamos una nueva frontera: ¡encontramos números que viven entre los números que usamos para contar!\n\nDividimos el espacio en diez partes y usamos una coma para escribir cada número. El dígito a la izquierda de la coma muestra de dónde salimos, y el dígito a la derecha muestra cuántos pasos pequeños caminamos.\n\nTodavía no hemos terminado: hay otros números por descubrir allí.",
                "source": null,
                "date_time": null,
                "isTable": false,

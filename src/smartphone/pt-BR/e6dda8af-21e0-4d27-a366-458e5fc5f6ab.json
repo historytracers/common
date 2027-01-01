@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1798807366"
+      "1798827123"
    ],
    "authors": "",
    "reviewers": "",
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introdução\n\nNas aulas anteriores, aprendemos que podemos dividir uma área em pequenos retângulos, todos do mesmo tamanho. Na figura abaixo, dez retângulos preenchem o caminho do 0 ao 10.\n\nMas como damos nome aos valores que estão dentro de um desses retângulos? Nesta aula, vamos aprender a definir esses valores.",
+               "text": "#### Introdução\n\nNas aulas anteriores, aprendemos que podemos dividir uma área em pequenos retângulos, todos do mesmo tamanho. Na figura abaixo, dez retângulos preenchem o caminho do 0 ao 10.\n\nMas existem outros números escondidos dentro de cada retângulo! Nesta aula, vamos aprender a definir esses valores, ou seja, encontrar o lugar de cada um e aprender a escrevê-lo.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### Um primeiro passo\n\nPara medir valores menores que 1, recorremos novamente às nossas mãos. Usamos nossos dez dedos para contar, e agora usaremos o dez novamente para dividir.\n\nVamos olhar de perto o espaço entre 0 e 1. Nós o dividimos em dez pequenos retângulos do mesmo tamanho.\n\nConhecemos os números das duas pontas, mas as marcas entre eles ainda não têm nome. Como você as preencheria?",
+               "text": "#### Um primeiro passo\n\nVamos olhar o espaço entre 0 e 1 como se tivéssemos uma lupa.\n\nTemos dez dedos e os usamos para contar. Então vamos usar o dez de novo: dividimos esse espaço em dez pequenos retângulos do mesmo tamanho.\n\nConhecemos os números das duas pontas, 0 e 1. Mas as marcas entre eles ainda não têm número. O que você escreveria ali?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -110,7 +110,7 @@
          ],
          "text": [
             {
-               "text": "#### Uma nova notação\n\nSe apenas colocarmos os dígitos lado a lado, ficaremos confusos: 1 e 5 juntos formam 15, um número que já tem o seu lugar, longe daqui.\n\nPor isso, usamos uma vírgula (,) para mostrar que um valor está entre dois números inteiros:\n\n- À esquerda da vírgula, escrevemos o número inteiro de onde partimos.\n\n- À direita da vírgula, escrevemos por quantos retângulos pequenos já passamos.\n\nO primeiro retângulo termina em 0,1, o segundo termina em 0,2, e assim por diante. Depois de 0,9, chegamos a 1,0, que é o mesmo que 1.",
+               "text": "#### Uma nova forma de escrever\n\nPara escrever o número de cada marca, usamos uma vírgula (,):\n\n- À esquerda da vírgula, escrevemos o número de onde saímos. Aqui, é o 0.\n\n- À direita da vírgula, escrevemos quantos retângulos pequenos já andamos.\n\nDepois de um retângulo, estamos em 0,1. Depois de dois, estamos em 0,2. Depois de 0,9, damos mais um passo e chegamos a 1,0, que é o mesmo que 1.\n\nOs números escritos com essa vírgula são chamados de **números decimais**.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -147,7 +147,7 @@
          ],
          "text": [
             {
-               "text": "#### Comparando os caminhos\n\nOs dois caminhos abaixo têm dez retângulos, mas não são iguais:\n\n- O primeiro caminho vai do 0 ao 10, e o segundo vai apenas do 0 ao 1.\n\n- O primeiro caminho tem números inteiros, sem vírgula. O segundo tem números decimais, com vírgula.\n\n- No primeiro caminho, cada retângulo mede 1. No segundo, cada retângulo mede 0,1.",
+               "text": "#### Comparando os caminhos\n\nCada caminho abaixo tem dez retângulos. Compare:\n\n- O primeiro caminho vai do 0 ao 10. O segundo vai apenas do 0 ao 1.\n\n- O primeiro tem **números inteiros**, usados para contar. O segundo tem números decimais.\n\n- No primeiro caminho, cada retângulo vale 1. No segundo, cada um é muito menor: vale 0,1.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -184,7 +184,7 @@
          ],
          "text": [
             {
-               "text": "#### Pensando\n\nObserve os números 0,3 e 0,8 no caminho. Os dois estão entre 0 e 1, e o próximo número inteiro para ambos é 1.\n\nO número 0,8 está mais próximo do próximo número inteiro do que 0,3?",
+               "text": "#### Pensando\n\nEncontre os números 0,3 e 0,8 no caminho. Imagine que você está andando até o próximo número inteiro, que é o 1.\n\nO 0,8 está mais perto do 1 do que o 0,3?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -221,7 +221,7 @@
          ],
          "text": [
             {
-               "text": "#### Cada vez mais perto\n\nSim, 0,8 está mais próximo! De 0,8 até 1,0 há apenas 2 retângulos pequenos, os que têm uma cor diferente abaixo. De 0,3 até 1,0 há 7.\n\nQuando o dígito à direita da vírgula cresce em direção a 9, nos aproximamos do próximo número inteiro. Quando ele diminui em direção a 0, voltamos ao número inteiro à esquerda da vírgula.",
+               "text": "#### Cada vez mais perto\n\nSim, 0,8 está mais perto! Vamos contar os retângulos até chegar ao 1. Saindo de 0,8, andamos apenas 2, os que têm uma cor diferente. Saindo de 0,3, andamos 7.\n\nQuando o dígito à direita da vírgula é grande, como 8 ou 9, estamos quase no próximo número inteiro. Quando ele é pequeno, como 1 ou 2, acabamos de começar a andar.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -258,7 +258,7 @@
          ],
          "text": [
             {
-               "text": "#### Entre 1 e 2\n\nA mesma ideia funciona entre 1 e 2? Sim! Dividimos esse espaço novamente em dez pequenos retângulos.\n\nApenas o dígito à esquerda da vírgula muda, porque agora partimos do 1. Os valores são 1,1; 1,2; 1,3; e assim por diante, até 1,9. O próximo é 2,0, que é o mesmo que 2.",
+               "text": "#### Entre 1 e 2\n\nA mesma ideia funciona entre 1 e 2? Sim! Dividimos esse espaço em dez pequenos retângulos de novo.\n\nAgora saímos do 1, então escrevemos 1 à esquerda da vírgula. Os números são 1,1; 1,2; 1,3; e assim por diante, até 1,9. Depois vem 2,0, que é o mesmo que 2.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -295,7 +295,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusão\n\nNesta aula, cruzamos uma nova fronteira: o espaço entre dois números inteiros. Nós o dividimos em dez retângulos do mesmo tamanho e usamos uma vírgula para dar nome a cada valor.\n\nO dígito à esquerda da vírgula mostra o número inteiro de onde partimos, e o dígito à direita mostra o quanto estamos perto do próximo.\n\nAinda não terminamos: existem outros valores para descobrir entre esses números.",
+               "text": "#### Conclusão\n\nNesta aula, cruzamos uma nova fronteira: encontramos números que vivem entre os números que usamos para contar!\n\nDividimos o espaço em dez partes e usamos uma vírgula para escrever cada número. O dígito à esquerda da vírgula mostra de onde saímos, e o dígito à direita mostra quantos passos pequenos andamos.\n\nAinda não terminamos: existem outros números para descobrir ali.",
                "source": null,
                "date_time": null,
                "isTable": false,

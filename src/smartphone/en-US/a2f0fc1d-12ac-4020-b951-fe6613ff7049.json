@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1798762035"
+      "1798827123"
    ],
    "authors": "",
    "reviewers": "",
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introduction\n\nLook at the path below. Each number has its own place, but between one number and the next there is an empty space.\n\nIn this class, we will use a sheet of paper to fill these spaces. To do this, we will learn how to split it into parts of equal length.",
+               "text": "#### Introduction\n\nLook at the path below. Each number has its own place, but between one number and the next there is an empty space.\n\nIn this class, we will use a sheet of paper to fill these spaces, with no gaps. When something has no gaps, we say that it is **continuous**.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### A First Step\n\nTake a sheet of paper and lay it along the path, from 0 to 10. The sheet is our region: a single piece, with no holes.\n\nIt covers the whole path, but it is longer than the space between one number and the next. This does not solve our problem yet, but it brings us closer to a solution.",
+               "text": "#### A First Step\n\nTake a sheet of paper and lay it along the path, from 0 to 10. It is a single piece, with no holes.\n\nIt covers the whole path, but it is much longer than the space between one number and the next. What can we do?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -110,7 +110,7 @@
          ],
          "text": [
             {
-               "text": "#### Fractionating Again\n\nIf the whole sheet is too long, we can do what the universe did: fractionate the whole.\n\nHow many parts do we need? The path has 11 numbers, but only 10 spaces: as many as the fingers on our two hands.\n\nAll the spaces have the same length: 1 − 0 = 1, 2 − 1 = 1, and so on, up to 10 − 9 = 1.",
+               "text": "#### Smaller Parts\n\nThe sheet is too long, so we will split it into smaller parts.\n\nHow many parts do we need? Count the circles in the figure! The path has 11 numbers, but only 10 spaces: as many as the fingers on our two hands.\n\nAll the spaces have the same size. From 0 to 1 we walk 1, from 1 to 2 we walk 1 again, and so on, up to 10.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -147,7 +147,7 @@
          ],
          "text": [
             {
-               "text": "#### Splitting the Paper\n\nNow it is your turn! Get a sheet of paper, a ruler, and a pencil.\n\n- With the ruler, draw a rectangle that goes from 0 to 10. This is your region.\n\n- Divide its length by the number of parts: 10 ÷ 10 = 1. The length of each part will be 1.\n\n- Put the 0 of the ruler at the left end of the rectangle and mark 1, 2, 3, and so on, up to 9. Do this on the top edge and on the bottom edge.\n\n- Join each top mark to the bottom mark with a straight line.",
+               "text": "#### Splitting the Paper\n\nNow it is your turn! Get a sheet of paper, a ruler, and a pencil.\n\n- With the ruler, draw a rectangle that goes from 0 to 10.\n\n- We want 10 parts of the same size. When we share 10 among 10 parts, each part gets 1: 10 ÷ 10 = 1.\n\n- Put the 0 of the ruler on the left side of the rectangle. Make a small mark at 1, 2, 3, and so on, up to 9. Do this at the top and at the bottom.\n\n- Join each mark at the top to the mark below it with a straight line.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -184,7 +184,7 @@
          ],
          "text": [
             {
-               "text": "#### Filling the Spaces\n\nOur region is still a single piece, but the lines now show 10 rectangles with the same height and the same length. On the path from 0 to 10, each rectangle covers exactly one space.\n\nNo space is left empty and nothing is left over. Ten parts that fill 1 space each fill 10 spaces: 10 × 1 = 10.",
+               "text": "#### Filling the Spaces\n\nThe paper is still a single piece, but now we see 10 rectangles of the same size. Each rectangle covers exactly one space of the path.\n\nNo space is empty, and no paper is left over. Ten parts that fill 1 space each fill 10 spaces: 10 × 1 = 10.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -221,7 +221,7 @@
          ],
          "text": [
             {
-               "text": "#### Other Ways to Split\n\nWe can split the same rectangle, from 0 to 10, into other numbers of parts. Press the plus and minus buttons and watch the paper.\n\nThe more parts we make, the shorter each one is, but they all have the same length.",
+               "text": "#### Other Ways to Split\n\nWe can also split the same paper into other numbers of parts. Press the plus and minus buttons and watch what happens.\n\nWhen we make more parts, each one becomes smaller. But all the parts of the paper always have the same size.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -258,7 +258,7 @@
          ],
          "text": [
             {
-               "text": "#### Thinking\n\nEach part of our paper fills one space, such as the space between 0 and 1.\n\nCan we split this part again into smaller parts of equal length?",
+               "text": "#### Thinking\n\nEach part of our paper fills one space, such as the space between 0 and 1.\n\nCan we split this part again, into even smaller parts of the same size?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -295,7 +295,7 @@
          ],
          "text": [
             {
-               "text": "#### Between 0 and 1\n\nYes, we can split it again! We take the part that goes from 0 to 1 and repeat the same steps: we divide its length by 10.\n\nEach small part is 1 ÷ 10, which we write as 1/10. When we put the ten small parts together, we have 10/10, which is 1 again.",
+               "text": "#### Between 0 and 1\n\nYes, we can! Imagine that you look at the part from 0 to 1 with a magnifying glass. We split it into 10 smaller parts, just as we did before.\n\nEach small part is **one of ten equal parts**, and we write 1/10.\n\nWhen we put the ten small parts together, we have the whole part again: 1.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -332,7 +332,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusion\n\nIn this class, we took one sheet of paper and split it into parts of equal length. To do this, we divided the length of the sheet by the number of parts and marked each part with a ruler.\n\nThe parts filled the spaces between the numbers, and then we split one of them again. With numbers, we can repeat this as many times as we want: there is always something between one number and the next.",
+               "text": "#### Conclusion\n\nIn this class, we split a sheet of paper into parts of the same size, and we used a ruler to mark each part.\n\nThe parts filled all the spaces between the numbers, with no gaps. Then we split one part again, into even smaller parts.\n\nWith numbers, we can do this as many times as we want: there is always something between one number and the next. This is **continuity**!",
                "source": null,
                "date_time": null,
                "isTable": false,

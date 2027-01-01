@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1798810268"
+      "1798827123"
    ],
    "authors": "",
    "reviewers": "",
@@ -60,7 +60,7 @@
          ],
          "text": [
             {
-               "text": "#### Rules\n\nTwo numbers appear: **A** on the left and **B** on the right. Ask yourself: is B greater than A? In other words, are the numbers in order (A < B)?\n\nChoose **In order** when the right number is greater than the left one, or **Not in order** when it is smaller. The open side of the symbol always faces the larger number.\n\nThis time the numbers may have one decimal position. There are four levels:\n\n- **Level 1:** only integers from 0 to 9.\n\n- **Level 2:** numbers with the same integer part, but different decimals.\n\n- **Level 3:** numbers between 0 and 100, with one decimal position.\n\n- **Level 4:** a small number, between 0 and 9.9, and one between 1 million and 10 million. We write much greater (≫) and much less (≪).\n\nThe game explains each answer. To try another pair, tap **New Exercise**, and after a correct answer you can move to the **Next Level**.",
+               "text": "#### Rules\n\n**Real numbers** are all the numbers on our path: the ones we use to count, like 3, and the ones with a dot, like 3.5.\n\nThe game shows two numbers, A and B, with the symbol **<** between them. It means \"is smaller than\". Its open side is like a mouth that wants to eat the larger number: 2 < 5.\n\nBut sometimes the game is wrong! Is B really greater than A?\n\n- Yes: tap **In order**.\n\n- No: tap **Not in order**.\n\nThere are four levels:\n\n- **Level 1:** numbers from 0 to 9, without a dot.\n\n- **Level 2:** numbers that begin the same way, like 4.2 and 4.7.\n\n- **Level 3:** numbers from 0 to 100.\n\n- **Level 4:** a small number and a giant one! We use ≪ (much smaller) and ≫ (much greater).",
                "source": null,
                "date_time": null,
                "isTable": false,

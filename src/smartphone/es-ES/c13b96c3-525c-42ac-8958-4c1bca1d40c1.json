@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1798810269"
+      "1798827123"
    ],
    "authors": "",
    "reviewers": "",
@@ -60,7 +60,7 @@
          ],
          "text": [
             {
-               "text": "#### Reglas\n\nAparecen dos números: **A** a la izquierda y **B** a la derecha. Pregúntate: ¿es B mayor que A? Es decir, ¿están los números en orden (A < B)?\n\nElige **En orden** cuando el número de la derecha sea mayor que el de la izquierda, o **Fuera de orden** cuando sea menor. El lado abierto del símbolo siempre mira al número mayor.\n\nEsta vez los números pueden tener una posición decimal. Hay cuatro niveles:\n\n- **Nivel 1:** solo enteros del 0 al 9.\n\n- **Nivel 2:** números con la misma parte entera, pero decimales diferentes.\n\n- **Nivel 3:** números entre 0 y 100, con una posición decimal.\n\n- **Nivel 4:** un número pequeño, entre 0 y 9,9, y uno entre 1 millón y 10 millones. Escribimos mucho mayor (≫) y mucho menor (≪).\n\nEl juego explica cada respuesta. Para probar otro par, toca **Nuevo Ejercicio**, y después de una respuesta correcta puedes pasar al **Siguiente nivel**.",
+               "text": "#### Reglas\n\nLos **números reales** son todos los números de nuestro camino: los que usamos para contar, como 3, y los que tienen coma, como 3,5.\n\nEl juego muestra dos números, A y B, con el símbolo **<** entre ellos. Significa \"es menor que\". Su lado abierto es como una boca que quiere comerse el número mayor: 2 < 5.\n\n¡Pero a veces el juego se equivoca! ¿Es B de verdad mayor que A?\n\n- Sí: toca **En orden**.\n\n- No: toca **Fuera de orden**.\n\nHay cuatro niveles:\n\n- **Nivel 1:** números del 0 al 9, sin coma.\n\n- **Nivel 2:** números que empiezan igual, como 4,2 y 4,7.\n\n- **Nivel 3:** números del 0 al 100.\n\n- **Nivel 4:** ¡un número pequeño y uno gigante! Usamos ≪ (mucho menor) y ≫ (mucho mayor).",
                "source": null,
                "date_time": null,
                "isTable": false,

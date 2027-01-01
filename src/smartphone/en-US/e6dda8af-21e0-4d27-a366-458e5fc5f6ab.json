@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1798807366"
+      "1798827123"
    ],
    "authors": "",
    "reviewers": "",
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introduction\n\nIn the previous classes, we learned that we can split an area into small rectangles, all of the same size. In the figure below, ten rectangles fill the path from 0 to 10.\n\nBut how do we name the values that are inside one of these rectangles? In this class, we will learn how to define these values.",
+               "text": "#### Introduction\n\nIn the previous classes, we learned that we can split an area into small rectangles, all of the same size. In the figure below, ten rectangles fill the path from 0 to 10.\n\nBut there are other numbers hidden inside each rectangle! In this class, we will learn how to define these values, which means finding the place of each one and learning how to write it.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### A First Step\n\nTo measure values smaller than 1, we turn again to our hands. We used our ten fingers to count, and now we will use ten again to divide.\n\nLet us look closely at the space between 0 and 1. We split it into ten small rectangles of the same size.\n\nWe know the numbers at the two ends, but the marks between them still have no name. How would you fill them in?",
+               "text": "#### A First Step\n\nLet us look at the space between 0 and 1, as if we had a magnifying glass.\n\nWe have ten fingers, and we use them to count. So we will use ten again: we split this space into ten small rectangles of the same size.\n\nWe know the numbers at the two ends, 0 and 1. But the marks between them still have no number. What would you write there?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -110,7 +110,7 @@
          ],
          "text": [
             {
-               "text": "#### A New Notation\n\nIf we only put digits side by side, we get confused: 1 and 5 together make 15, a number that already has its own place, far from here.\n\nSo we use a dot (.) to show that a value is between two whole numbers:\n\n- On the left of the dot, we write the whole number where we started.\n\n- On the right of the dot, we write how many small rectangles we have passed.\n\nThe first rectangle ends at 0.1, the second ends at 0.2, and so on. After 0.9, we reach 1.0, which is the same as 1.",
+               "text": "#### A New Way to Write\n\nTo write the number of each mark, we use a dot (.):\n\n- On the left of the dot, we write the number where we started. Here, it is 0.\n\n- On the right of the dot, we write how many small rectangles we have walked.\n\nAfter one rectangle, we are at 0.1. After two, we are at 0.2. After 0.9, we take one more step and reach 1.0, which is the same as 1.\n\nNumbers written with this dot are called **decimal numbers**.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -147,7 +147,7 @@
          ],
          "text": [
             {
-               "text": "#### Comparing the Paths\n\nBoth paths below have ten rectangles, but they are not the same:\n\n- The first path goes from 0 to 10, and the second goes only from 0 to 1.\n\n- The first path has whole numbers, without a dot. The second has decimal numbers, with a dot.\n\n- In the first path, each rectangle measures 1. In the second, each rectangle measures 0.1.",
+               "text": "#### Comparing the Paths\n\nEach path below has ten rectangles. Let us compare them:\n\n- The first path goes from 0 to 10. The second goes only from 0 to 1.\n\n- The first has **whole numbers**, the ones we use to count. The second has decimal numbers.\n\n- On the first path, each rectangle is worth 1. On the second, each one is much smaller: it is worth 0.1.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -184,7 +184,7 @@
          ],
          "text": [
             {
-               "text": "#### Thinking\n\nLook at the numbers 0.3 and 0.8 on the path. Both are between 0 and 1, and the next whole number for both of them is 1.\n\nIs 0.8 closer to the next whole number than 0.3?",
+               "text": "#### Thinking\n\nFind the numbers 0.3 and 0.8 on the path. Imagine that you are walking to the next whole number, which is 1.\n\nIs 0.8 closer to 1 than 0.3?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -221,7 +221,7 @@
          ],
          "text": [
             {
-               "text": "#### Closer and Closer\n\nYes, 0.8 is closer! From 0.8 to 1.0 there are only 2 small rectangles, the ones with a different color below. From 0.3 to 1.0 there are 7.\n\nWhen the digit on the right of the dot grows toward 9, we move closer to the next whole number. When it shrinks toward 0, we move back to the whole number on the left of the dot.",
+               "text": "#### Closer and Closer\n\nYes, 0.8 is closer! Let us count the rectangles until we reach 1. From 0.8, we walk only 2, the ones with a different color. From 0.3, we walk 7.\n\nWhen the digit on the right of the dot is large, like 8 or 9, we are almost at the next whole number. When it is small, like 1 or 2, we have just begun to walk.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -258,7 +258,7 @@
          ],
          "text": [
             {
-               "text": "#### Between 1 and 2\n\nDoes the same idea work between 1 and 2? Yes! We split this space into ten small rectangles again.\n\nOnly the digit on the left of the dot changes, because now we start at 1. The values are 1.1, 1.2, 1.3, and so on, up to 1.9. The next one is 2.0, which is the same as 2.",
+               "text": "#### Between 1 and 2\n\nDoes the same idea work between 1 and 2? Yes! We split this space into ten small rectangles again.\n\nNow we start at 1, so we write 1 on the left of the dot. The numbers are 1.1, 1.2, 1.3, and so on, up to 1.9. Then comes 2.0, which is the same as 2.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -295,7 +295,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusion\n\nIn this class, we crossed a new frontier: the space between two whole numbers. We split it into ten rectangles of the same size and used a dot to give a name to each value.\n\nThe digit on the left of the dot shows the whole number where we started, and the digit on the right shows how close we are to the next one.\n\nWe have not finished yet: there are still other values to discover between these numbers.",
+               "text": "#### Conclusion\n\nIn this class, we crossed a new frontier: we found numbers that live between the numbers we use to count!\n\nWe split the space into ten parts and used a dot to write each number. The digit on the left of the dot shows where we started, and the digit on the right shows how many small steps we walked.\n\nWe have not finished yet: there are still other numbers to discover there.",
                "source": null,
                "date_time": null,
                "isTable": false,

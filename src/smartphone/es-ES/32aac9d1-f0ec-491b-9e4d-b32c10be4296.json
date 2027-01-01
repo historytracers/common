@@ -9,7 +9,7 @@
       "CC BY-NC 4.0 DEED"
    ],
    "last_update": [
-      "1798825428"
+      "1798827123"
    ],
    "authors": "",
    "reviewers": "",
@@ -60,7 +60,7 @@
          ],
          "text": [
             {
-               "text": "#### Reglas\n\nEl objetivo del juego es emparejar cada número con el nombre de su familia. Por ejemplo, 4.000.000 pertenece a la familia Millón, y 0,004 pertenece a la familia Milésimos.\n\nSeis números aparecen a la izquierda, y los nombres de sus familias aparecen a la derecha, en un orden diferente. Selecciona un número y después el nombre de su familia.\n\nSi la pareja no es correcta, una pista te ayuda a aprender del error y a intentarlo de nuevo.\n\nEl juego tiene tres niveles:\n\n- **Nivel 1:** solo números enteros.\n\n- **Nivel 2:** tres números enteros y tres decimales entre 0 y 1.\n\n- **Nivel 3:** solo decimales entre 0 y 1.\n\nEmpareja las seis parejas para ir al **Siguiente nivel**. Para empezar de nuevo con otros números, toca **Nuevo juego**.",
+               "text": "#### Reglas\n\nEn este juego, cada número tiene una **familia**. El nombre de la familia nos dice si el número es muy grande o muy pequeño. Por ejemplo, 4.000.000 es de la familia Millón, y 0,004 es de la familia Milésimos.\n\nHay seis números a la izquierda y los nombres de sus familias a la derecha, todos mezclados. Toca un número y después el nombre de su familia.\n\n¿Te equivocaste? ¡No pasa nada! Una pista te ayuda a intentarlo de nuevo.\n\nEl juego tiene tres niveles:\n\n- **Nivel 1:** solo números enteros, como los que usamos para contar.\n\n- **Nivel 2:** tres números enteros y tres números entre 0 y 1.\n\n- **Nivel 3:** solo números entre 0 y 1.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -121,7 +121,7 @@
          ],
          "text": [
             {
-               "text": "#### Cómo encontrar la familia\n\nPrimero, pregúntate: ¿es un número entero o un decimal?\n\n- **Número entero:** forma grupos de tres cifras, empezando por la derecha, y cuenta los grupos. Dos grupos significan Mil, y tres significan Millón.\n\n- **Decimal:** cuenta las cifras después de la coma. Una cifra significa Décimos, y dos significan Centésimos.\n\nPor ejemplo, 4.000.000 tiene tres grupos: 4, 000 y 000. Pertenece a la familia Millón. Y 0,04 tiene dos cifras después de la coma, así que pertenece a la familia Centésimos.",
+               "text": "#### Cómo encontrar la familia\n\nAlgunos números son gigantes, y otros son diminutos. Pero hay un truco: ¡solo necesitamos **contar**!\n\n- **Números enteros:** los puntos separan los dígitos en grupos. ¡Cuenta los grupos! 4.000 tiene dos grupos: es de la familia Mil. 4.000.000 tiene tres grupos: es de la familia Millón.\n\n- **Números entre 0 y 1:** cuenta los dígitos después de la coma. 0,4 tiene un dígito: Décimos. 0,04 tiene dos dígitos: Centésimos. 0,004 tiene tres dígitos: Milésimos.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -182,7 +182,7 @@
          ],
          "text": [
             {
-               "text": "#### Las familias del juego\n\nEstas son todas las familias, de la mayor a la menor. Cada número es el primero de su familia.\n\n**Nota:** este juego usa la escala corta estadounidense, en la que Billón equivale a 1.000.000.000. En España, un billón equivale a 1.000.000.000.000.",
+               "text": "#### Las familias del juego\n\nEstas son todas las familias, de la mayor a la menor. No necesitas memorizarlas: ¡el juego te da pistas!\n\n**Nota:** aquí, Billón es 1.000.000.000. En España y en muchos otros países se llama mil millones.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -243,7 +243,7 @@
          ],
          "text": [
             {
-               "text": "#### Encuentra la familia\n\nSelecciona un número a la izquierda y después selecciona el nombre de su familia a la derecha.",
+               "text": "#### Encuentra la familia\n\nToca un número a la izquierda y después toca el nombre de su familia a la derecha.",
                "source": null,
                "date_time": null,
                "isTable": false,
