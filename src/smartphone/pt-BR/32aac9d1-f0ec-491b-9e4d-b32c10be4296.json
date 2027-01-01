@@ -1,0 +1,264 @@
+{
+   "title": "Jogos de sequência (Ordem decimal)",
+   "index": "Preenchendo espaços",
+   "sources": [
+      "32aac9d1-f0ec-491b-9e4d-b32c10be4296"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798825428"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "da02d2c2-7d9b-47e8-9072-a2647158f0a1",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Nomeando",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "text": "Jogo de sequência (Ordens)",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Regras\n\nO objetivo do jogo é associar cada número ao nome da sua família. Por exemplo, 4.000.000 pertence à família Milhão, e 0,004 pertence à família Milésimos.\n\nSeis números aparecem à esquerda, e os nomes das suas famílias aparecem à direita, em uma ordem diferente. Selecione um número e depois o nome da sua família.\n\nSe o par não estiver correto, uma dica ajuda você a aprender com o erro e tentar de novo.\n\nO jogo tem três níveis:\n\n- **Nível 1:** apenas números inteiros.\n\n- **Nível 2:** três números inteiros e três decimais entre 0 e 1.\n\n- **Nível 3:** apenas decimais entre 0 e 1.\n\nAssocie os seis pares para ir ao **Próximo nível**. Para começar de novo com outros números, toque em **Novo Jogo**.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "0e6ac068-21d7-4eaf-95aa-69ef4a77b220",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "0e6ac068-21d7-4eaf-95aa-69ef4a77b220",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Nomeando",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "text": "Jogo de sequência (Ordens)",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Como encontrar a família\n\nPrimeiro, pergunte a si mesmo: é um número inteiro ou um decimal?\n\n- **Número inteiro:** forme grupos de três dígitos, a partir da direita, e conte os grupos. Dois grupos significam Mil, e três significam Milhão.\n\n- **Decimal:** conte os dígitos depois da vírgula. Um dígito significa Décimos, e dois significam Centésimos.\n\nPor exemplo, 4.000.000 tem três grupos: 4, 000 e 000. Ele pertence à família Milhão. E 0,04 tem dois dígitos depois da vírgula, então pertence à família Centésimos.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "6abecd67-626c-47bf-a2b5-0a0f73061282",
+         "prev": "da02d2c2-7d9b-47e8-9072-a2647158f0a1",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "6abecd67-626c-47bf-a2b5-0a0f73061282",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Nomeando",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "text": "Jogo de sequência (Ordens)",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### As famílias do jogo\n\nEstas são todas as famílias, da maior para a menor. Cada número é o primeiro da sua família.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "2813b1b6-7b06-441d-a7f4-7897caf96bdb",
+         "prev": "0e6ac068-21d7-4eaf-95aa-69ef4a77b220",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "2813b1b6-7b06-441d-a7f4-7897caf96bdb",
+         "audio": "",
+         "smile": "",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Nomeando",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "text": "Jogo de sequência (Ordens)",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Encontre a família\n\nSelecione um número à esquerda e depois selecione o nome da sua família à direita.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "6abecd67-626c-47bf-a2b5-0a0f73061282",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}

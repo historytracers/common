@@ -1,0 +1,264 @@
+{
+   "title": "Sequence Games (Decimal Order)",
+   "index": "Filling Spaces",
+   "sources": [
+      "32aac9d1-f0ec-491b-9e4d-b32c10be4296"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798825428"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "da02d2c2-7d9b-47e8-9072-a2647158f0a1",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Naming",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "text": "Sequence game (Orders)",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Rules\n\nThe goal of the game is to pair each number with the name of its family. For example, 4,000,000 is in the Million family, and 0.004 is in the Thousandths family.\n\nSix numbers appear on the left, and the names of their families appear on the right, in a different order. Select a number and then the name of its family.\n\nIf the pair is wrong, a hint helps you to learn from the mistake and try again.\n\nThe game has three levels:\n\n- **Level 1:** only whole numbers.\n\n- **Level 2:** three whole numbers and three decimals between 0 and 1.\n\n- **Level 3:** only decimals between 0 and 1.\n\nMatch the six pairs to go to the **Next Level**. To start again with other numbers, tap **New Game**.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "0e6ac068-21d7-4eaf-95aa-69ef4a77b220",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "0e6ac068-21d7-4eaf-95aa-69ef4a77b220",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Naming",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "text": "Sequence game (Orders)",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### How to Find the Family\n\nFirst, ask yourself: is it a whole number or a decimal?\n\n- **Whole number:** form groups of three digits, from the right, and count the groups. Two groups mean Thousand, and three mean Million.\n\n- **Decimal:** count the digits after the dot. One digit means Tenths, and two mean Hundredths.\n\nFor example, 4,000,000 has three groups: 4, 000, and 000. It is in the Million family. And 0.04 has two digits after the dot, so it is in the Hundredths family.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "6abecd67-626c-47bf-a2b5-0a0f73061282",
+         "prev": "da02d2c2-7d9b-47e8-9072-a2647158f0a1",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "6abecd67-626c-47bf-a2b5-0a0f73061282",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Naming",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "text": "Sequence game (Orders)",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### The Families of the Game\n\nThese are all the families, from the largest to the smallest. Each number is the first one of its family.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "2813b1b6-7b06-441d-a7f4-7897caf96bdb",
+         "prev": "0e6ac068-21d7-4eaf-95aa-69ef4a77b220",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "2813b1b6-7b06-441d-a7f4-7897caf96bdb",
+         "audio": "",
+         "smile": "",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "text": "Naming",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=3bcce27b-3a3a-4a20-b294-1b98f7f72728",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "text": "Sequence game (Orders)",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=570ee074-46dd-46cb-8b19-9f5dbd57c02d",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=32aac9d1-f0ec-491b-9e4d-b32c10be4296",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Find the Family\n\nSelect a number on the left, and then select the name of its family on the right.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "6abecd67-626c-47bf-a2b5-0a0f73061282",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
