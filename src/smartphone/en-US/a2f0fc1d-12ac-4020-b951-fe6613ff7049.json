@@ -1,0 +1,353 @@
+{
+   "title": "Filling Spaces",
+   "index": "The Language Is Continuous",
+   "sources": [
+      "a2f0fc1d-12ac-4020-b951-fe6613ff7049"
+   ],
+   "license": [
+      "SPDX-License-Identifier: GPL-3.0-or-later",
+      "CC BY-NC 4.0 DEED"
+   ],
+   "last_update": [
+      "1798762035"
+   ],
+   "authors": "",
+   "reviewers": "",
+   "version": 1,
+   "type": "sm_game",
+   "content": [
+      {
+         "id": "90c89f06-45c9-4f7b-83b1-db57f5b29467",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Introduction\n\nLook at the path below. Each number has its own place, but between one number and the next there is an empty space.\n\nIn this class, we will use a sheet of paper to fill these spaces. To do this, we will learn how to split it into parts of equal length.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "df9c4459-6ac1-4eef-beb0-04581add7e73",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "df9c4459-6ac1-4eef-beb0-04581add7e73",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### A First Step\n\nTake a sheet of paper and lay it along the path, from 0 to 10. The sheet is our region: a single piece, with no holes.\n\nIt covers the whole path, but it is longer than the space between one number and the next. This does not solve our problem yet, but it brings us closer to a solution.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "81218524-2e26-4a11-8cd0-9877a8098030",
+         "prev": "90c89f06-45c9-4f7b-83b1-db57f5b29467",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "81218524-2e26-4a11-8cd0-9877a8098030",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Fractionating Again\n\nIf the whole sheet is too long, we can do what the universe did: fractionate the whole.\n\nHow many parts do we need? The path has 11 numbers, but only 10 spaces: as many as the fingers on our two hands.\n\nAll the spaces have the same length: 1 − 0 = 1, 2 − 1 = 1, and so on, up to 10 − 9 = 1.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "19858937-38e2-440c-90af-6bddb2c14598",
+         "prev": "df9c4459-6ac1-4eef-beb0-04581add7e73",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "19858937-38e2-440c-90af-6bddb2c14598",
+         "audio": "",
+         "smile": "nerd",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Splitting the Paper\n\nNow it is your turn! Get a sheet of paper, a ruler, and a pencil.\n\n- With the ruler, draw a rectangle that goes from 0 to 10. This is your region.\n\n- Divide its length by the number of parts: 10 ÷ 10 = 1. The length of each part will be 1.\n\n- Put the 0 of the ruler at the left end of the rectangle and mark 1, 2, 3, and so on, up to 9. Do this on the top edge and on the bottom edge.\n\n- Join each top mark to the bottom mark with a straight line.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "f99692ea-e8d5-4fe8-891b-6438558c7f32",
+         "prev": "81218524-2e26-4a11-8cd0-9877a8098030",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "f99692ea-e8d5-4fe8-891b-6438558c7f32",
+         "audio": "",
+         "smile": "inlove",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Filling the Spaces\n\nOur region is still a single piece, but the lines now show 10 rectangles with the same height and the same length. On the path from 0 to 10, each rectangle covers exactly one space.\n\nNo space is left empty and nothing is left over. Ten parts that fill 1 space each fill 10 spaces: 10 × 1 = 10.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "dbf9712b-197d-4f81-ba8c-6d1fd83965d3",
+         "prev": "19858937-38e2-440c-90af-6bddb2c14598",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "dbf9712b-197d-4f81-ba8c-6d1fd83965d3",
+         "audio": "",
+         "smile": "happy",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Other Ways to Split\n\nWe can split the same rectangle, from 0 to 10, into other numbers of parts. Press the plus and minus buttons and watch the paper.\n\nThe more parts we make, the shorter each one is, but they all have the same length.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "bc72619d-6073-42ac-ad75-5b57e960ca2d",
+         "prev": "f99692ea-e8d5-4fe8-891b-6438558c7f32",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "bc72619d-6073-42ac-ad75-5b57e960ca2d",
+         "audio": "",
+         "smile": "thinking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Thinking\n\nEach part of our paper fills one space, such as the space between 0 and 1.\n\nCan we split this part again into smaller parts of equal length?",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "a7511e23-a354-4218-bc85-a2993b2a15ed",
+         "prev": "dbf9712b-197d-4f81-ba8c-6d1fd83965d3",
+         "jumpTo": "",
+         "answer": "yes",
+         "score": 2,
+         "position": ""
+      },
+      {
+         "id": "a7511e23-a354-4218-bc85-a2993b2a15ed",
+         "audio": "",
+         "smile": "shocking",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Between 0 and 1\n\nYes, we can split it again! We take the part that goes from 0 to 1 and repeat the same steps: we divide its length by 10.\n\nEach small part is 1 ÷ 10, which we write as 1/10. When we put the ten small parts together, we have 10/10, which is 1 again.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "e7698a83-5ede-42f5-b93f-83cc43977e02",
+         "prev": "bc72619d-6073-42ac-ad75-5b57e960ca2d",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      },
+      {
+         "id": "e7698a83-5ede-42f5-b93f-83cc43977e02",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=a2f0fc1d-12ac-4020-b951-fe6613ff7049",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
+         "text": [
+            {
+               "text": "#### Conclusion\n\nIn this class, we took one sheet of paper and split it into parts of equal length. To do this, we divided the length of the sheet by the number of parts and marked each part with a ruler.\n\nThe parts filled the spaces between the numbers, and then we split one of them again. With numbers, we can repeat this as many times as we want: there is always something between one number and the next.",
+               "source": null,
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "a7511e23-a354-4218-bc85-a2993b2a15ed",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
+      }
+   ]
+}
