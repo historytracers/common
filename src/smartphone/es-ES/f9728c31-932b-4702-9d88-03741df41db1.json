@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Practicando Suma con Números Elegidos\n\nElige los números y haz clic en Comenzar. Después, en cada columna, escribe en la fila del resultado el dígito que queda y, cuando la suma llegue a diez, escribe 1 en la casilla del acarreo sobre el siguiente orden.\n\nEscribe dos números entre 0 y 99999.",
+               "text": "#### Practicando Suma con Números Elegidos\n\n¡Aquí tú eliges los números! Después, suma una columna a la vez, empezando por las unidades. Escribe debajo de la línea el dígito que se queda en la columna. Si la suma llega a diez, escribe también 1 en la casilla de arriba.\n\nEscribe dos números del 0 al 99999.",
                "source": [],
                "date_time": null,
                "isTable": false,

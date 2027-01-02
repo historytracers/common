@@ -22,7 +22,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Familias numéricas\n\nHasta el momento, hemos visto cómo podemos relacionar la vida de los padres con sus hijos a través de números con unidades y decenas.\n\nPero, en la vida, necesitamos contar mucho más allá de 99.\n\nEn esta clase, profundizaremos en este conocimiento.",
+               "text": "#### Familias numéricas\n\nEn la Parte 1, vimos que las unidades son como los hijos y las decenas son como los padres. Con ellas, podemos contar hasta 99.\n\nPero, en la vida, ¡necesitamos contar muchas más de 99 cosas!\n\nEn esta lección, veremos cómo crece la familia de los números.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -46,7 +46,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nPara usar números mayores que 99, ¿bastaría con iniciar una nueva familia numérica — orden — a partir del número 100, yendo hasta 199, luego del 200 al 299, y así sucesivamente?",
+               "text": "#### Pensando\n\nLas familias tienen hijos, padres y abuelos. Después del 99, no hay más cifras para usar en las unidades y en las decenas.\n\nPara escribir 100, ¿necesitamos un nuevo miembro en la familia de los números?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -70,7 +70,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Lógica\n\nEl cambio de familia numérica — orden — siempre ocurre de la misma manera cuando trabajamos con números. Siempre que todas las órdenes anteriores llegan al 9, el siguiente número se altera y los anteriores vuelven a cero.\n\nVeamos algunos ejemplos:\n\n- Después de 99 tenemos 100\n- Después de 999 tenemos 1000\n- Después de 9.999 tenemos 10.000\n\nY así sucesivamente.",
+               "text": "#### Lógica\n\nLa regla es siempre la misma. Cuando todas las cifras son 9, vuelven a 0, y aparece un 1 delante de ellas.\n\nVeamos algunos ejemplos:\n\n- Después de 99 viene 100\n- Después de 999 viene 1.000\n- Después de 9.999 viene 10.000\n\nY así sucesivamente.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -94,7 +94,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### ¿Las Órdenes Tienen Nombres?\n\nYa hemos dicho que los números tienen sus generaciones — órdenes — que llamamos unidades y decenas. ¿Las demás órdenes también tienen nombres?",
+               "text": "#### ¿Los Órdenes Tienen Nombres?\n\nCada miembro de la familia de los números se llama **orden**. El orden muestra el lugar de una cifra en el número.\n\nYa conocemos dos órdenes: las unidades y las decenas. ¿Los otros también tienen nombres?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -155,7 +155,7 @@
          ],
          "text": [
             {
-               "text": "#### Mi nombre es\n\nDe la misma manera que nosotros tenemos un nombre, nuestros padres tienen los suyos y nuestros abuelos tenían los suyos, como sucede en el Altar Q de Copán, en Honduras.",
+               "text": "#### Mi nombre es\n\nNosotros tenemos un nombre. Nuestros padres y abuelos también. Los reyes del Altar Q, en Copán, Honduras, también tenían los suyos.\n\nCon los órdenes es igual: cada uno tiene su propio nombre.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -210,7 +210,7 @@
          ],
          "text": [
             {
-               "text": "#### Nombrando los números\n\nCada número tiene su nombre, pero aquí trataremos solo de las familias numéricas, u órdenes.\n\nEstas familias numéricas siguen un patrón presentado a continuación:",
+               "text": "#### Nombrando los números\n\nLa tabla muestra el nombre de cada orden, con su primer y su último número. Cada nuevo orden tiene una cifra más que el anterior.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -219,7 +219,7 @@
                "PostMention": ""
             },
             {
-               "text": "|Familia / Orden|Primer número|Último número|\n|-----|-----|------|\n|Unidad|0|9|\n|Decena|10|99|\n|Centena|100|999|\n|Unidad de mil|1.000|9.999|\n|Decena de mil|10.000|99.999|\n|Centena de mil|100.000|999.999|\n|Millón|1.000.000|9.999.999|\n|Decena de millón|10.000.000|99.999.999|\n|Centena de millón|100.000.000|999.999.999|\n|Mil millones|1.000.000.000|9.999.999.999|",
+               "text": "|Orden|Primer número|Último número|\n|-----|-----|------|\n|Unidad|0|9|\n|Decena|10|99|\n|Centena|100|999|\n|Unidad de mil|1.000|9.999|\n|Decena de mil|10.000|99.999|\n|Centena de mil|100.000|999.999|\n|Millón|1.000.000|9.999.999|\n|Decena de millón|10.000.000|99.999.999|\n|Centena de millón|100.000.000|999.999.999|\n|Mil millones|1.000.000.000|9.999.999.999|",
                "source": [],
                "date_time": [],
                "isTable": true,
@@ -243,7 +243,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nEn la pantalla anterior, enumeramos números hasta los mil millones. ¿Existen más números?",
+               "text": "#### Pensando\n\nEl último número de la tabla fue 9.999.999.999. ¡Son casi diez mil millones! ¿Existen números mayores que ese?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -267,7 +267,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn esta clase, vimos que los números se agrupan por familias. Estas familias siempre tienen su último valor cuando todas las órdenes poseen el valor 9. Cuando eso ocurre, pasamos a la siguiente familia.\n\nAunque solo hemos listado algunas familias numéricas, este no es el final.\n\nEn las próximas clases, continuaremos estudiando otros números.",
+               "text": "#### Conclusión\n\nEn esta lección, aprendimos que los números se organizan en órdenes: unidades, decenas, centenas, unidades de mil y muchos otros. Cuando todas las cifras llegan al 9, empieza un nuevo orden.\n\nVimos solo algunos órdenes. ¡La familia de los números no termina aquí!\n\nEn las próximas lecciones, seguiremos estudiando los números.",
                "source": [],
                "date_time": null,
                "isTable": false,

@@ -35,7 +35,7 @@
          ],
          "text": [
             {
-               "text": "#### O número zero\n\nHoje, quando falamos de um número que mostra o que não temos, ou o vazio, usamos o zero (0). Mas nem sempre foi assim. Pode parecer estranho, mas por muito tempo essa ideia não existiu.\n\nNesta aula, estudaremos como esse conhecimento cresceu. Também estudaremos por que precisávamos de um número para mostrar o que não temos.",
+               "text": "#### O número zero\n\nHoje, usamos o zero (0) para mostrar que não há nada. Mas nem sempre foi assim. Por muito tempo, muitos povos sabiam o que era \"nada\", mas não tinham um símbolo para isso.\n\nNesta aula, veremos como o zero virou um número.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -83,7 +83,7 @@
          ],
          "text": [
             {
-               "text": "#### O que é um zero?\n\nA pergunta pode parecer estranha. As pessoas podem pensar que zero só significa não ter algo. Mas o zero é muito mais do que isso.\n\nDe acordo com o Doutor Auwalu Musa, existe mais de um tipo de zero. Nesta aula, falaremos de dois deles:\n- Intuitivo\n- Numeral\n\nVamos conhecê-los melhor.",
+               "text": "#### O que é um zero?\n\nPode parecer que o zero só quer dizer \"nada\". Mas o zero é muito mais do que isso.\n\nDe acordo com o doutor Auwalu Musa, existe mais de um tipo de zero. Vamos conhecer dois deles:\n- Intuitivo: a ideia de não ter nada\n- Numeral: o símbolo que escrevemos",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -131,7 +131,7 @@
          ],
          "text": [
             {
-               "text": "#### Intuitivo\n\nEste é o tipo mais comum de zero. Até os povos antigos conheciam esse zero, e eles nunca criaram um símbolo para ele.\n\nPor exemplo, se abaixarmos todos os dedos da mão, nenhum dedo fica levantado. Então temos zero (0) dedos levantados.\n\nEsse zero intuitivo não precisa de um símbolo para ser escrito. O mais importante aqui é a ideia.",
+               "text": "#### Intuitivo\n\nIntuitivo é aquilo que entendemos sem ninguém explicar.\n\nFeche a mão. Quantos dedos estão levantados? Nenhum! Você tem zero (0) dedos levantados.\n\nOs povos antigos também entendiam essa ideia. Não precisamos escrever um símbolo para entendê-la.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -166,6 +166,18 @@
             },
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "648fb7b4-ba73-452e-980b-6d68d57d16b9",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=b88b8566-9b25-4cef-adeb-0e5c8697f81a",
@@ -179,7 +191,7 @@
          ],
          "text": [
             {
-               "text": "#### O número\n\nO número zero também era conhecido por muitos povos no passado. Por exemplo, o zero maia era desenhado como uma concha.",
+               "text": "#### O número\n\nAlguns povos antigos também criaram um símbolo para o zero. Por exemplo, os maias desenhavam uma concha.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -197,7 +209,7 @@
                "PostMention": ""
             },
             {
-               "text": "*Representação do zero Maia.*",
+               "text": "*Representação do zero maia.*",
                "source": [],
                "date_time": [],
                "isTable": false,
@@ -220,7 +232,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nComo o zero (0) é um número que representa \"não ter algo\", ele deveria ser o primeiro dos números?",
+               "text": "#### Pensando\n\nO zero (0) mostra que ainda não temos nada. Então, o zero deve vir antes do um (1)?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -243,7 +255,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusão\n\nNesta aula, aprendemos sobre o número zero. Vimos que existe mais de um tipo de zero. Também vimos que a ideia do zero existia antes de diferentes povos criarem um símbolo para ele.\n\nTambém vimos que o zero tem a ideia de \"não ter algo\". Por isso, ele será o primeiro número que usaremos.",
+               "text": "#### Conclusão\n\nNesta aula, aprendemos que existe mais de um tipo de zero. Primeiro veio a ideia de não ter nada. Depois, alguns povos criaram um símbolo para ela.\n\nO zero vem antes do um. Por isso, vamos começar por ele: 0, 1, 2, 3...",
                "source": [],
                "date_time": null,
                "isTable": false,

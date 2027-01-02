@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Writing Large Numbers\n\nOn the next screen, you will practice writing large numbers (1 to 99,999,999) on three abacuses: the Soroban (算盤), the Suanpan (算盤), and the Schyoty (счёты). All three share the same values. Use the 9 columns for units, tens, hundreds, and so on. Tap Next to start, then set the value shown in the yellow box using any of the abacuses.",
+               "text": "#### Writing Large Numbers\n\nNow you will write large numbers, up to 99,999,999. You can use the Soroban (算盤), the Suanpan (算盤), or the Schyoty (счёты).\n\nEach place on the abacus is one order: units, tens, hundreds, and so on.\n\nTap Next to start. Then make the number shown in the yellow box.",
                "source": null,
                "date_time": null,
                "isTable": false,

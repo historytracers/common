@@ -22,7 +22,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Más que los dedos\n\nEn las últimas lecciones, estudiamos nuestro cuerpo y cómo podemos contar. Ahora podemos aprender más sobre el conteo.\n\nHasta ahora, vimos que nuestras manos se usan para contar desde hace mucho tiempo. Esto empezó antes de que apareciera la escritura, pero después de que se desarrollara el habla. Por eso, el conocimiento pudo pasarse de padres a hijos.\n\nPero hay un problema que todavía no se ha resuelto. Empezamos a estudiarlo ahora: ¿qué sucede cuando necesitamos contar muchas cosas?",
+               "text": "#### Más que los dedos\n\nVimos que las personas cuentan con las manos desde hace mucho tiempo, desde antes de que existiera la escritura. Los padres enseñaban esto a sus hijos hablando.\n\nPero hay un problema: ¿qué sucede cuando necesitamos contar muchas, muchas cosas?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -116,6 +116,18 @@
             },
             {
                "type": 1,
+               "uuid": "5206e6bd-66c6-5342-9713-0ab417af200a",
+               "text": "Overmann, K. A. (2021)",
+               "page": "https://doi.org/10.3389/fpsyg.2021.723492",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "36dcbdd0-8d4d-48ac-a1cc-57bf9c8beaa4",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=590d1c30-1e72-4975-bc00-2011905b3dba",
@@ -129,7 +141,7 @@
          ],
          "text": [
             {
-               "text": "#### Usando los pies\n\nLa idea de usar más que los dedos de las manos no es nueva. En América (*Abya Yala*), algunos pueblos indígenas crearon un sistema de conteo hace mucho tiempo. Este sistema pudo estar inspirado en los dedos de las manos y en los dedos de los pies.",
+               "text": "#### Usando los pies\n\nUsar más que los dedos de las manos para contar no es una idea nueva. Hace mucho tiempo, algunos pueblos indígenas de América crearon una forma de contar en grupos de 20. La idea pudo venir de los dedos de las manos y de los pies.\n\n*Abya Yala* es un nombre que muchos pueblos indígenas usan para América.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -211,7 +223,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Mejor, pero aún puede avanzar\n\nContar con los pies es un paso adelante. Pero todavía tendríamos problemas para contar cantidades muy grandes.\n\nPodríamos llamar a más y más personas para que nos ayuden. Pero, ¿y si no hay personas suficientes?\n\nEsto muestra que necesitamos usar nuestro cuerpo como inspiración para crear algo nuevo.",
+               "text": "#### Mejor, pero aún puede avanzar\n\nContar con los pies es un paso adelante. Pero todavía es difícil contar cantidades muy grandes.\n\nPodríamos llamar a más personas para que nos ayuden. Pero ¿y si no hay personas suficientes?\n\nNecesitamos crear algo nuevo, usando nuestro cuerpo como inspiración.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -259,7 +271,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn esta lección, vimos que los pies pueden ayudarnos a contar. Muy probablemente inspiraron a pueblos de América (*Abya Yala*). Pero no son la solución final para contar.\n\nEn las próximas lecciones, veremos qué soluciones se usaron alrededor del mundo para contar.",
+               "text": "#### Conclusión\n\nEn esta lección, vimos que los pies pueden ayudarnos a contar. Los dedos de las manos y de los pies pudieron inspirar a pueblos de América (*Abya Yala*). Pero no bastan para contarlo todo.\n\nEn las próximas lecciones, veremos otras formas de contar usadas alrededor del mundo.",
                "source": [],
                "date_time": null,
                "isTable": false,

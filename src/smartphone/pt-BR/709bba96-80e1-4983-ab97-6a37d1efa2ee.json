@@ -1,5 +1,5 @@
 {
-   "title": "Escrevendo para \"Schyoty\"",
+   "title": "Escrevendo no Schyoty",
    "index": "Another Way to Count",
    "sources": [
       "1aad8822-1ace-45fd-954e-833799836d1a"
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Escrevendo para \"Schyoty\"\n\nNo Schyoty (счёты), todas as contas têm o mesmo valor: quando estão todas à direita, o valor é zero. Para representar números, mova as contas para a esquerda. As contas 5 e 6, contadas da esquerda, são cinzas. O Schyoty tem 9 linhas; cada uma representa uma casa decimal, com as unidades embaixo e as ordens superiores acima.",
+               "text": "#### Escrevendo no Schyoty\n\nNo Schyoty (счёты), a linha de baixo mostra as unidades. As linhas acima dela mostram as dezenas, as centenas e assim por diante.\n\nMova contas para a esquerda para escrever um número. As contas cinza ajudam a contar.",
                "source": null,
                "date_time": null,
                "isTable": false,

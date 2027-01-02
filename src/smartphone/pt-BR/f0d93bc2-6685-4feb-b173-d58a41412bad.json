@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### O Vai-Um na Adição\n\nImagine que você está contando nos dedos. Levanta um dedo de cada vez: 1, 2, 3... até 9. Mas o que acontece quando precisa contar mais um? Você não tem mais dedos disponíveis nessa mão!\n\nNo sistema decimal, a mesma coisa acontece. Contamos até o nove (9)—o maior dígito. Depois voltamos ao zero (0) e somamos um ao dígito à esquerda. Essa é a ideia básica por trás do **vai-um**.",
+               "text": "#### O Vai-Um na Adição\n\nPara escrever os números, usamos só dez símbolos: 0, 1, 2, 3, 4, 5, 6, 7, 8 e 9. Eles se chamam **dígitos**.\n\nConte comigo: 6, 7, 8, 9... e agora? Acabaram os dígitos! Então voltamos ao 0 e escrevemos um 1 à esquerda dele: **10**. Esse 1 quer dizer um grupo de dez.\n\nEsse jeito de escrever os números se chama **sistema decimal**. E levar o 1 para a esquerda se chama **vai-um**. Vamos ver como funciona!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -85,7 +85,7 @@
          ],
          "text": [
             {
-               "text": "#### Somando 1 a 9\n\nVamos ver o que acontece quando somamos 1 a 9 usando o formato vertical:\n\n```\n   1 \n    9\n+   1\n_____\n   10\n```\n\nO resultado é 10. Mas olhe com atenção—o número 1 parece que apenas \"cai\" no resultado. Será que foi realmente isso que aconteceu? Vamos dar uma olhada mais de perto.",
+               "text": "#### Somando 1 a 9\n\nVamos somar 9 + 1. Escrevemos um número embaixo do outro, e o resultado vai embaixo da linha:\n\n```\n   1 \n    9\n+   1\n_____\n   10\n```\n\nO resultado é 10. Agora olhe a coluna da esquerda. Os números que somamos, 9 e 1, não têm nada ali, mas o resultado tem um 1.\n\nDe onde veio esse 1? Vamos olhar mais de perto.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -134,7 +134,7 @@
          ],
          "text": [
             {
-               "text": "#### O Zero Escondido\n\nAqui vai um segredo: todo número tem zeros invisíveis à sua esquerda. O número 9 é na verdade 09, e 1 é na verdade 01. Só não os escrevemos porque eles não mudam o valor.\n\nVamos reescrever o cálculo com os zeros escondidos aparecendo:\n\n```\n   1 \n   09\n+  01\n_____\n   10\n```\n\nAgora podemos ver o que realmente acontece! Quando somamos 9 + 1, o resultado é 10. Como cada posição só pode ter um dígito (de 0 a 9), o valor extra não cabe na coluna das unidades. Então ele **passa para a próxima coluna à esquerda**—a coluna das dezenas. Essa é a ação do vai-um!",
+               "text": "#### O Zero Escondido\n\nAqui vai um segredo: todo número tem zeros escondidos à sua esquerda. 9 é o mesmo que 09, e 1 é o mesmo que 01. Não escrevemos esses zeros porque eles não mudam o valor.\n\nDesta vez, vamos escrevê-los:\n\n```\n   1 \n   09\n+  01\n_____\n   10\n```\n\nA coluna da direita é a das **unidades**: o que contamos de um em um. A coluna da esquerda é a das **dezenas**: os grupos de dez.\n\n9 + 1 são dez unidades. Mas só cabe um dígito em cada coluna! Então as dez unidades viram 1 grupo de dez, e esse 1 **passa para a coluna da esquerda**. Isso é o vai-um!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -158,7 +158,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nQuando somamos 9 + 1 e obtemos 10, o valor extra vai para a próxima coluna à esquerda?",
+               "text": "#### Pensando\n\nQuando somamos 9 + 1, temos dez unidades, e elas viram 1 grupo de dez.\n\nEsse 1 passa para a coluna da esquerda?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -219,7 +219,7 @@
          ],
          "text": [
             {
-               "text": "#### A Identidade Aditiva\n\nNo cálculo acima, usamos uma regra matemática importante sem dizer seu nome. Vamos dar uma olhada mais de perto.\n\nUm **axioma** é uma regra básica que aceitamos como verdadeira sem precisar provar. Aqui está um dos axiomas mais fundamentais da adição:\n\n*Existe um número, o zero (0), que quando somamos a qualquer número **a**, o resultado é **a**: a + 0 = a*\n\nIsso se chama **identidade aditiva**. Pense assim: se você tem 5 maçãs e alguém te dá 0 maçãs, você ainda tem 5 maçãs. O zero não muda nada quando somamos.",
+               "text": "#### A Identidade Aditiva\n\nNa coluna das dezenas, somamos zeros:\n\n**1 + 0 + 0 = 1**\n\nOs zeros não mudaram nada! Isso sempre acontece, e essa regra tem um nome.\n\nUm **axioma** é uma regra básica que aceitamos como verdadeira sem precisar provar. Este é um axioma da adição: quando somamos zero a qualquer número, o resultado é esse mesmo número.\n\n**a + 0 = a**\n\nA letra **a** pode ser qualquer número. Essa regra se chama **identidade aditiva**.\n\nPor exemplo: você tem 5 maçãs e alguém lhe dá 0 maçãs. Você continua com 5 maçãs!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -256,7 +256,7 @@
          ],
          "text": [
             {
-               "text": "#### Zero nas Nossas Mãos\n\nPodemos mostrar a identidade aditiva com as mãos. A mão esquerda tem todos os dedos abaixados—esse é o nosso zero. A mão direita mostra os números de 1 a 5 em cada dedo. Quando somamos zero (mão esquerda) a qualquer número (mão direita), o resultado é apenas o número na mão direita.",
+               "text": "#### Zero nas Nossas Mãos\n\nVamos ver a identidade aditiva com as mãos. A mão esquerda não tem números: ela é o nosso zero. A mão direita tem os números de 1 a 5, um em cada dedo.\n\nEscolha um número da mão direita e some o zero da mão esquerda. O que mudou? Nada! O resultado é o número que você escolheu.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -302,7 +302,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusão\n\nNesta aula, descobrimos como o vai-um funciona na adição. Quando 9 + 1 = 10, o valor extra não desaparece—ele passa para a próxima coluna. Essa é a ação do vai-um!\n\nTambém aprendemos sobre a **identidade aditiva**: qualquer número somado a zero é igual a ele mesmo. Essa regra simples é um dos blocos de construção de toda a matemática.\n\nAssim como aprender a caminhar, demos nossos primeiros passos para entender como os números se conectam. Cada +1 é um pequeno passo à frente. Na próxima aula, continuaremos e daremos passos maiores!",
+               "text": "#### Conclusão\n\nNesta aula, aprendemos duas coisas:\n\n- **Vai-um**: quando uma coluna chega a dez, esses dez viram 1 grupo, e esse 1 passa para a coluna da esquerda. É por isso que 9 + 1 = 10.\n- **Identidade aditiva**: qualquer número mais zero é esse mesmo número. Por exemplo, 5 + 0 = 5.\n\nEssas duas ideias vão ajudar você em todas as somas, até nas grandes!\n\nNa próxima aula, vamos descobrir se a ordem dos números muda o resultado.",
                "source": [],
                "date_time": null,
                "isTable": false,

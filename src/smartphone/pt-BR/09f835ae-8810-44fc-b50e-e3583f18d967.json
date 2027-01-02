@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Como Jogar\n\nAparecem dois números: A à esquerda e B à direita. B é maior que A?\n\n**Dica:** o lado aberto do símbolo de comparação sempre aponta para o número maior.\n\nNos dois últimos níveis a diferença é enorme, então usamos ≫ (muito maior) e ≪ (muito menor).",
+               "text": "#### Como Jogar\n\nO sinal **<** diz que A é menor que B. Mas às vezes o jogo está errado! O B é mesmo maior que o A?\n\nSe sim, toque em **Em ordem**. Se não, toque em **Fora de ordem**.\n\n**Dica:** o número maior precisa estar do lado aberto do sinal.\n\nNos níveis 3 e 4, usamos **≪** (muito menor).",
                "source": [],
                "date_time": null,
                "isTable": false,

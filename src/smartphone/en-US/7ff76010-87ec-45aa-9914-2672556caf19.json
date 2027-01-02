@@ -48,7 +48,7 @@
          ],
          "text": [
             {
-               "text": "#### Introduction\n\nSun Tzu (孙子) was a Chinese strategist. In *The Art of War*, he presents five factors to consider before acting: the law of morale, heaven, terrain, the commander, and method and discipline.\n\nIn this class, you will use these five factors as a strategy for learning addition. Each factor has its own screen.",
+               "text": "#### Introduction\n\nSun Tzu (孙子) was a Chinese strategist: a person who thinks and makes a plan before acting. In his book *The Art of War*, he presents five things to think about first:\n\n1. The law of morale\n2. Heaven\n3. Terrain\n4. The commander\n5. Method and discipline\n\nDo not worry, there is no war here! We will use these five ideas as a plan for learning addition. Each one has its own page.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -97,7 +97,7 @@
          ],
          "text": [
             {
-               "text": "#### The Law of Morale\n\nDo not stop after a single exercise. To reinforce what you have learned, practice until you feel more comfortable, and spread your practice across more than one day.",
+               "text": "#### The Law of Morale\n\nMorale is the will to keep going.\n\nOne exercise is only the beginning. Do another one, and then another, until addition feels easier to you.\n\nYou do not need to do everything today! Practice a little today, a little tomorrow, and a little on the other days.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -146,7 +146,7 @@
          ],
          "text": [
             {
-               "text": "#### Heaven\n\nUse your body as a natural tool for counting. Every time you add one number to another, check whether the result fits on your fingers or goes beyond them.\n\nThen find the same addition in other situations: the same idea appears everywhere.",
+               "text": "#### Heaven\n\nYou always have a counting tool with you: your own body!\n\nEach time you add two numbers, check: does the result fit on your ten fingers, or does it go beyond them? For example, 4 + 3 fits, but 8 + 5 goes beyond.\n\nThen look for additions around you: toys, fruit, the steps of a staircase. The same idea appears everywhere!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -195,7 +195,7 @@
          ],
          "text": [
             {
-               "text": "#### Terrain\n\nIn every addition, squares represent the digits. When a column carries 1, extra squares appear outside the group of ten.\n\nBefore adding two digits, ask yourself: is the second digit at least the complement of the first?\n\n- Yes: the column carries 1.\n- No: the sum stays below ten.",
+               "text": "#### Terrain\n\nThe terrain is the place where we act. Here, it is the addition itself, drawn with squares: each square is worth 1.\n\nTen squares make a group, and this group becomes the 1 that we carry. The extra squares stay outside the group.\n\nBefore adding, think of the **complement** of the first digit: how many are missing to reach 10. Is the second digit equal to or greater than it?\n\n- Yes: the column carries 1. In 7 + 5, 3 are missing, and 5 is greater than 3.\n- No: the sum stays below ten. In 7 + 2, 3 are missing, and 2 is less than 3.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -244,7 +244,7 @@
          ],
          "text": [
             {
-               "text": "#### The Commander\n\nAs the commander of your learning, you should:\n\n- Be benevolent: help yourself, and help others who have not understood addition yet.\n- Be honest: do not let confidence make you underestimate or overestimate the task ahead.\n- Respect yourself: math can be understood in different ways. Find the way that suits you and follow it — we will help you find your path.\n- Use wisdom: identify your weaknesses, train them, and turn them into strengths.\n- Use sincerity: see where you need to improve, and do not build barriers because of the difficulties you find.",
+               "text": "#### The Commander\n\nA commander guides others. Here, the commander is you, and you guide your own learning:\n\n- **Be kind**: help yourself, and help those who have not understood addition yet.\n- **Be honest**: before you start, do not think that a task is easier or harder than it is.\n- **Respect yourself**: there are different ways to understand math. Find yours, and we will help you.\n- **Be wise**: notice what you still find difficult, and practice it until you do it well.\n- **Be sincere**: see where you can improve, and do not give up when it is difficult.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -293,7 +293,7 @@
          ],
          "text": [
             {
-               "text": "#### Method and Discipline\n\nSet aside time to practice every day, and respect your rest time.",
+               "text": "#### Method and Discipline\n\n**Method** is having a way of doing things. **Discipline** is following it, even on the days when we do not feel like it.\n\nChoose a time to practice every day. It can be short!\n\nAnd respect your rest time: resting is part of the plan too.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -342,7 +342,7 @@
          ],
          "text": [
             {
-               "text": "#### What Comes Next\n\nYou have learned Sun Tzu's five factors: the law of morale, heaven, terrain, the commander, and method and discipline.\n\nIn the next classes, you will use them as a strategy for learning addition and other mathematical operations.",
+               "text": "#### What Comes Next\n\nNow you know Sun Tzu's five ideas and how each one helps you to learn:\n\n- **The law of morale**: keep practicing.\n- **Heaven**: use your fingers and look around you.\n- **Terrain**: think of the complement before adding.\n- **The commander**: guide your own learning.\n- **Method and discipline**: practice every day, and rest.\n\nIn the next classes, you will use them to learn addition and other calculations.",
                "source": [],
                "date_time": null,
                "isTable": false,

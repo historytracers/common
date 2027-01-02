@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introducción\n\nHasta ahora, siempre hemos usado el mismo grupo de números. Por eso, podríamos pensar que nuestra forma de contar es la única que existe y que la humanidad nunca ha creado otro tipo de sistema numérico.\n\nEn esta clase, comenzaremos a estudiar otros sistemas de conteo creados por la humanidad que ya no se usan hoy.",
+               "text": "#### Introducción\n\nSiempre usamos los mismos números: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. Pero las personas crearon otras formas de contar alrededor del mundo.\n\nEn esta lección, empezaremos a conocer algunas de ellas.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -97,7 +97,7 @@
          ],
          "text": [
             {
-               "text": "#### Uno de los Primeros\n\nAl excavar el sitio arqueológico de Caral, en Perú, los investigadores encontraron lo que puede ser uno de los sistemas de conteo más antiguos creados por la humanidad: los quipus.",
+               "text": "#### Uno de los Primeros\n\nCaral es una ciudad muy antigua de Perú. Cuando los investigadores excavaron allí, encontraron lo que puede ser una de las herramientas más antiguas para registrar números: el **quipu**, hecho de cuerdas y nudos.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -163,11 +163,23 @@
                   "month": "05",
                   "day": "08"
                }
+            },
+            {
+               "type": 1,
+               "uuid": "12635d57-a14e-5330-8eaf-761c6b1fbd0f",
+               "text": "Urton, G., & Brezine, C. J. (2005)",
+               "page": "https://doi.org/10.1126/science.1113426",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2005",
+                  "month": "",
+                  "day": ""
+               }
             }
          ],
          "text": [
             {
-               "text": "#### ¿Cómo Funciona?\n\nUn quipu tiene una cuerda horizontal principal. De ella cuelgan cuerdas verticales con nudos que representan números.\n\nAdemás de los números, los quipus también usaban colores. Esto permitía que los quipucamayocs registraran información aún más precisa.\n\nEn nuestras clases, vamos a representar los nudos de los quipus con círculos.",
+               "text": "#### ¿Cómo Funciona?\n\nUn quipu tiene una cuerda principal. De ella cuelgan otras cuerdas, y sus nudos muestran los números. Los colores de las cuerdas también registraban información.\n\nLas personas que hacían y leían los quipus se llamaban **quipucamayocs**.\n\nEn nuestras lecciones, dibujamos cada nudo como un círculo.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -225,7 +237,7 @@
          ],
          "text": [
             {
-               "text": "#### Números Pequeños\n\nPara los números entre 1 y 9, basta con contar cuántos nudos hay en la cuerda. Cada nudo representa una unidad.\n\nCuando una cuerda no tiene nudos, representa el número cero.",
+               "text": "#### Números Pequeños\n\nPara los números del 1 al 9, basta con contar los nudos de la cuerda. Cada nudo vale uno.\n\nUna cuerda sin nudos muestra que no hay nada que contar.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -295,7 +307,7 @@
          ],
          "text": [
             {
-               "text": "#### Números Grandes\n\nPara números más grandes, los quipucamayocs usaban niveles de nudos. En los dos quipus de abajo, representamos los números 12 y 21.\n\nObserva que los quipus están alineados: las unidades son siempre los nudos de abajo, y las decenas son el siguiente grupo hacia arriba.",
+               "text": "#### Números Grandes\n\nPara números más grandes, los nudos van en grupos. El grupo de abajo muestra las unidades. El grupo que está encima muestra las decenas.\n\nMira los dos quipus de abajo. Muestran 12 y 21.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -328,7 +340,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nUn quipu registra números usando nudos colocados en órdenes diferentes.\n\n**¿Puede un quipu representar cualquier número?**",
+               "text": "#### Pensando\n\nEn un quipu, siempre podemos poner otro grupo de nudos más arriba: unidades, decenas, centenas, unidades de mil...\n\n**¿Un quipu puede mostrar números muy grandes?**",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -389,7 +401,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn esta clase, aprendimos sobre el quipu, un sistema numérico decimal que se usó en los Andes, posiblemente durante miles de años.\n\nAl igual que los números que usamos todos los días, un quipu puede representar cualquier número. Pero, en lugar de añadir dígitos a la izquierda, los quipucamayocs seguían añadiendo nudos hacia arriba.",
+               "text": "#### Conclusión\n\nEn esta lección, aprendimos que el quipu muestra números con nudos. Se usó en los Andes, las grandes montañas de América del Sur, tal vez durante miles de años.\n\nCuando nuestros números crecen, ponemos cifras a la izquierda. En el quipu, ponemos nudos más arriba.",
                "source": null,
                "date_time": null,
                "isTable": false,

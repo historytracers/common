@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introducción\n\nYa sabemos que una regla puede medir objetos. Ahora aprendamos a usarla.\n\nEn esta clase damos los primeros pasos: medir longitud en una sola dirección.",
+               "text": "#### Introducción\n\n¿Qué tan largo es tu lápiz? Para averiguarlo, podemos **medirlo** con una regla. Medir es encontrar el tamaño de algo usando números.\n\nEn esta clase, mediremos la **longitud**: qué tan larga es una cosa, de una punta a la otra.\n\nIremos solo de un lado al otro. Por eso decimos que medimos en **una dirección**.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### Paso a Paso\n\nPara medir un objeto con una regla, sigue estos pasos:\n\n- Colócalo a lo largo del borde, con un extremo en la marca 0.\n- Mantenlo recto, sin inclinarlo. Observa la marca bajo el otro extremo.\n- Ese número es la medida: la longitud del objeto en la dirección que elegiste.",
+               "text": "#### Paso a Paso\n\nPara medir un objeto con una regla:\n\n- **Paso 1:** coloca el objeto al lado de la regla, con una punta en el 0.\n\n- **Paso 2:** mantén el objeto recto, sin inclinarlo.\n\n- **Paso 3:** mira la otra punta. ¡El número que está allí es la longitud!\n\n**Cuidado:** empieza siempre en el 0. Si empiezas en otra marca, el número del final no será la longitud.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -110,7 +110,7 @@
          ],
          "text": [
             {
-               "text": "#### Ejemplo\n\nMira el cordel sobre la regla de abajo. Empieza en 0 y termina en la marca 5, así que su longitud es 5.",
+               "text": "#### Ejemplo\n\nMira el cordel rojo encima de la regla. Una punta está en el 0, y la otra punta está en el 5.\n\nEntonces, la longitud del cordel es **5**. ¡Cuenta los espacios entre el 0 y el 5 para comprobarlo!",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -134,7 +134,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nMedir nos dice qué tan largo es un objeto.\n\n¿Podemos usarlo para comprobar si dos objetos son iguales?",
+               "text": "#### Pensando\n\nImagina dos cordeles en una mesa. Parecen iguales, pero no estás seguro. ¡Entonces recuerdas que tienes una regla!\n\n¿Medir puede ayudarnos a descubrir si dos objetos son iguales?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -171,7 +171,7 @@
          ],
          "text": [
             {
-               "text": "#### Comparando\n\nUsa la aplicación de abajo para comprobar tu idea. Pulsa los botones de más y menos para cambiar la longitud de los cordeles y observa qué dice.",
+               "text": "#### Comparando\n\nAquí hay tres cordeles: A, B y C. Toca **+** para alargar un cordel y **−** para acortarlo.\n\nIntenta que dos cordeles sean iguales. Lee las frases de abajo: ¿solo importa la longitud?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -208,7 +208,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusión\n\nAprendimos a medir con la regla y a comprobar si los objetos tienen la misma longitud.\n\nLa misma longitud es solo el primer paso: con los tres cordeles, dos objetos son totalmente iguales solo cuando coinciden en todas las características que comparamos — longitud y color juntos.",
+               "text": "#### Conclusión\n\nAhora sabemos medir una longitud: empezamos en el 0 y leemos el número en la otra punta.\n\nTambién vimos que tener la misma longitud es solo el primer paso. Los cordeles A y C pueden tener la misma longitud, pero uno es rojo y el otro es azul.\n\nDos objetos son totalmente iguales solo cuando todo lo que comparamos es igual: aquí, la longitud **y** el color.",
                "source": null,
                "date_time": null,
                "isTable": false,

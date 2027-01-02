@@ -23,6 +23,18 @@
          "source_menu": [
             {
                "type": 1,
+               "uuid": "5206e6bd-66c6-5342-9713-0ab417af200a",
+               "text": "Overmann, K. A. (2021)",
+               "page": "https://doi.org/10.3389/fpsyg.2021.723492",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "590d1c30-1e72-4975-bc00-2011905b3dba",
                "text": "Original Text",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=590d1c30-1e72-4975-bc00-2011905b3dba",
@@ -36,7 +48,7 @@
          ],
          "text": [
             {
-               "text": "#### Introduction\n\nWe have seen counting systems based on our fingers. But we also have toes, and they can help create another numerical system.\n\nIndigenous peoples in Mesoamerica may have taken inspiration from their toes to build theirs.",
+               "text": "#### Introduction\n\nWe have counted with the fingers of our hands. But we also have toes!\n\nFingers and toes together are 20. This may be why peoples of Mesoamerica counted in groups of 20.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,7 +85,7 @@
          ],
          "text": [
             {
-               "text": "#### Previous Numbers\n\nIn the last class, we counted up to 10 with Mesoamerican numbers. We observed:\n\n- Zero is an independent symbol.\n- Numbers 1 to 4 use circles on one line.\n- Five is a bar on the first line.\n- Numbers 6 to 10 keep the bar and add a second line with circles.",
+               "text": "#### Previous Numbers\n\nLet us remember what we learned:\n\n- 0 is a shell.\n- From 1 to 4, we draw one circle for each unit.\n- 5 is a bar.\n- From 6 to 9, we draw circles above a bar.\n- 10 is two bars.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -97,7 +109,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Thinking\n\nNow we want to represent the numbers from 11 to 15.\n\nShould we also add another line to represent them?",
+               "text": "#### Thinking\n\nNow we want to write 11. We already have two bars, which are worth 10.\n\nShould we add a line with one circle above them?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -145,6 +157,18 @@
             },
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "590d1c30-1e72-4975-bc00-2011905b3dba",
                "text": "Original Text",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=590d1c30-1e72-4975-bc00-2011905b3dba",
@@ -158,7 +182,7 @@
          ],
          "text": [
             {
-               "text": "#### The Logic Continues\n\nWith two hands and two feet, we keep using circles, bars, and lines. Here is how we write 11 to 15:",
+               "text": "#### The Logic Continues\n\nYes! From 11 to 14, we draw circles above two bars. The number 15 is three bars:",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -215,6 +239,18 @@
             },
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "590d1c30-1e72-4975-bc00-2011905b3dba",
                "text": "Original Text",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=590d1c30-1e72-4975-bc00-2011905b3dba",
@@ -228,7 +264,7 @@
          ],
          "text": [
             {
-               "text": "#### The Last Foot\n\nAlmost there! Here are the numbers from 16 to 19:",
+               "text": "#### The Last Foot\n\nThree bars are like two hands and one foot. Now we use the last foot!\n\nFrom 16 to 19, we draw circles above three bars:",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -274,7 +310,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusion\n\nWe completed the Mesoamerican numbers from 10 to 19. One single logic builds all of them, and it connects to the human body: hands and feet.",
+               "text": "#### Conclusion\n\nIn this lesson, we learned to write the numbers from 11 to 19. The rule is always the same: each circle is worth 1, and each bar is worth 5.\n\nWhen we have five circles, we change them for a bar.",
                "source": null,
                "date_time": null,
                "isTable": false,

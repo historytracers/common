@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Iguais, mesmo grupo ou diferentes?\n\nEm cada rodada, o jogo mostra dois elementos: números, figuras (círculos e quadrados) ou imagens. Você decide como eles se relacionam e escolhe um dos três botões:\n\n- **Iguais** (botão verde-claro): ambos os elementos são exatamente iguais.\n- **Mesmo grupo** (botão amarelo-claro): ambos os elementos não são exatamente iguais, mas pertencem ao mesmo grupo.\n- **Diferentes** (botão vermelho-claro): ambos os elementos não são iguais nem pertencem ao mesmo grupo.\n\nO jogo tem sete níveis. Nos três primeiros, você compara números e só duas respostas são possíveis: **Iguais** ou **Diferentes**. A partir do quarto nível aparecem figuras e imagens, e as três respostas passam a ser usadas.",
+               "text": "#### Iguais, mesmo grupo ou diferentes?\n\nO jogo mostra duas coisas. Compare e toque em um botão:\n\n- **Iguais** (verde): nada é diferente. Exemplo: dois círculos amarelos.\n\n- **Mesmo grupo** (amarelo): não são iguais, mas são o mesmo tipo de coisa. Exemplo: um círculo e um quadrado. Os dois são figuras.\n\n- **Diferentes** (vermelho): não são iguais nem são o mesmo tipo de coisa. Exemplo: um número e um círculo.\n\nO jogo tem sete níveis. Nos três primeiros, você só precisa ver se os números são iguais, por isso há dois botões: **Iguais** e **Diferentes**. As figuras e imagens vêm depois.",
                "source": null,
                "date_time": null,
                "isTable": false,

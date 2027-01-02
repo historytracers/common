@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Practicing Addition with Chosen Numbers\n\nChoose the numbers and click Start. Then, in each column, type the digit that stays in the result row and, when the sum reaches ten, type 1 in the carry box above the next order.\n\nType two numbers between 0 and 99999.",
+               "text": "#### Practicing Addition with Chosen Numbers\n\nHere, you choose the numbers! Then add one column at a time, starting with the units. Write below the line the digit that stays in the column. If the sum reaches ten, also write 1 in the small box at the top.\n\nWrite two numbers from 0 to 99999.",
                "source": [],
                "date_time": null,
                "isTable": false,

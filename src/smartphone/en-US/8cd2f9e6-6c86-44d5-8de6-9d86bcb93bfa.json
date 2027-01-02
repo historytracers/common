@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Hands on Yupana\n\nIn the Tawantinsuyu region highlighted on the map, the Incas created a system for representing numbers with our hands. Click \"Draw to Count\" to learn how the Incas represented numbers.",
+               "text": "#### Hands on Yupana\n\nThe map shows Tawantinsuyu, the land of the Incas. They used the Yupana to count in a way that reminds us of our hands.\n\nTap \"Draw to Count\" to learn how.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### Draw to Count\n\nOn this screen you will learn how numbers are represented on the Yupana. First, use the arrows below to watch numbers grow from right to left. Then compare the dots on the screen with the tips of your fingers. Finally, notice that no Yupana line can represent a number greater than 9.",
+               "text": "#### Draw to Count\n\nUse the arrows to change the number, and watch the dots grow from right to left.\n\nCompare the dots with the tips of your fingers. Each row of the Yupana shows 9 at most.",
                "source": null,
                "date_time": null,
                "isTable": false,

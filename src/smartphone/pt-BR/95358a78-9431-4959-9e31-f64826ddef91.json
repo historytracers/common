@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Correndo entre os números\n\nNas aulas anteriores, aprendemos a **caminhar** entre os números. Descobrimos duas regras poderosas:\n\n- A **Identidade Aditiva**: qualquer número somado a 0 permanece o mesmo, então **a + 0 = a**.\n- O **Axioma da Comutatividade**: a ordem dos números não importa, então **a + b = b + a**.\n\nNesta aula, vamos aprofundar nosso conhecimento e aprender como somar números grandes, passo a passo, e descobrir que não há segredo—apenas repetição de passos simples.",
+               "text": "#### Correndo entre os números\n\nAté agora, **andamos** entre os números, com passos pequenos. No caminho, aprendemos duas regras:\n\n- **Identidade aditiva**: somar 0 não muda o número. **a + 0 = a**\n- **Axioma da Comutatividade**: a ordem dos números não muda o resultado. **a + b = b + a**\n\nAgora é hora de **correr**: vamos somar números grandes! Eles podem parecer difíceis, mas não há segredo. Só repetimos os mesmos passos pequenos, um depois do outro.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -97,7 +97,7 @@
          ],
          "text": [
             {
-               "text": "#### Construindo Camada por Camada\n\nAs construções humanas geralmente crescem exatamente como os números. Um exemplo famoso é o **Templo 16 de Copán**.\n\nCada reconstrução adicionava uma nova camada—assim como cada adição soma a um total.",
+               "text": "#### Construindo Camada por Camada\n\nAs pessoas muitas vezes constroem coisas grandes aos poucos. Um exemplo famoso é o **Templo 16 de Copán**.\n\nCada vez que esse templo foi reconstruído, ele ganhou mais uma camada. Os números crescem do mesmo jeito: cada soma acrescenta um pouco mais ao total.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -194,7 +194,7 @@
          ],
          "text": [
             {
-               "text": "#### A Adição é uma Reconstrução\n\nAssim como um templo começa pequeno e cresce, uma adição parte dos valores menores e avança em direção aos maiores.\nE assim como os templos são construídos em pares de camadas, a adição sempre acontece em **pares** de números: **a + b**, repetidamente, até chegarmos ao resultado final.\n\nEntão, ao somar números grandes, lembre-se do templo: construa o resultado aos poucos!",
+               "text": "#### A Adição é uma Reconstrução\n\nUm templo começa pequeno e cresce. A adição faz o mesmo: começamos pelos valores menores, as unidades, e avançamos até os maiores.\n\nE assim como os templos são construídos em pares de camadas, a adição sempre junta **dois** números de cada vez: **a + b**.\n\nE se houver três números? Somamos dois deles e depois somamos o terceiro ao resultado:\n\n2 + 3 + 4\n5 + 4\n9\n\nEntão, quando os números forem grandes, lembre-se do templo: construa o resultado aos poucos!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -243,7 +243,7 @@
          ],
          "text": [
             {
-               "text": "#### Adição de Grandes Números\n\nPara somar números com mais de um dígito, seguimos um processo simples e repetitivo:\n\n1. Escrevemos os números um sobre o outro, alinhando os dígitos pelo valor posicional (unidades sob unidades, dezenas sob dezenas).\n2. Somamos **coluna por coluna**, começando pelo dígito mais à **direita** (as unidades).\n3. Avançamos para a esquerda, uma coluna por vez.\n\nSe a soma de uma coluna for 9 ou menos, apenas a escrevemos. Se for maior que 9, guardamos o dígito das unidades e **transportamos 1** para a próxima coluna.\n\nVamos tentar com **654321 + 543210**!",
+               "text": "#### Adição de Grandes Números\n\nPara somar números grandes, trabalhamos com uma coluna de cada vez:\n\n1. Escreva um número embaixo do outro: unidades embaixo de unidades, dezenas embaixo de dezenas.\n2. Comece pela coluna da **direita**, a das unidades. Depois, vá para a esquerda.\n3. Se a soma da coluna for 9 ou menos, escreva-a embaixo da linha.\n4. Se for maior que 9, escreva só o último dígito, e **vai 1** para a próxima coluna.\n\nVeja **654321 + 543210**. Na última coluna, 6 + 5 = 11: escrevemos 1 e vai 1.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -252,7 +252,7 @@
                "PostMention": ""
             },
             {
-               "text": "<p class=\"desc\"><svg width=\"480\" height=\"185\" fill=\"none\" font-family=\"monospace\"><text x=\"142\" y=\"40\" font-size=\"26\" fill=\"#E67E22\" text-anchor=\"middle\">1</text><text x=\"190\" y=\"72\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">6</text><text x=\"238\" y=\"72\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">5</text><text x=\"286\" y=\"72\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">4</text><text x=\"334\" y=\"72\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">3</text><text x=\"382\" y=\"72\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">2</text><text x=\"430\" y=\"72\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">1</text><text x=\"108\" y=\"104\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">+</text><text x=\"190\" y=\"104\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">5</text><text x=\"238\" y=\"104\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">4</text><text x=\"286\" y=\"104\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">3</text><text x=\"334\" y=\"104\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">2</text><text x=\"382\" y=\"104\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">1</text><text x=\"430\" y=\"104\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">0</text><line x1=\"110\" y1=\"118\" x2=\"450\" y2=\"118\" stroke=\"#2C3E50\" stroke-width=\"3\"/><text x=\"142\" y=\"152\" font-size=\"26\" fill=\"#E74C3C\" text-anchor=\"middle\">1</text><text x=\"190\" y=\"152\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">1</text><text x=\"238\" y=\"152\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">9</text><text x=\"286\" y=\"152\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">7</text><text x=\"334\" y=\"152\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">5</text><text x=\"382\" y=\"152\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">3</text><text x=\"430\" y=\"152\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">1</text></svg></p><p class=\"desc\"><b>Cálculo 3</b>: Adição dos números 654321 e 543210. O 1 pequeno acima das colunas é o dígito que transportamos para a casa dos milhões.</p>",
+               "text": "<p class=\"desc\"><svg width=\"480\" height=\"185\" fill=\"none\" font-family=\"monospace\"><text x=\"142\" y=\"40\" font-size=\"26\" fill=\"#E67E22\" text-anchor=\"middle\">1</text><text x=\"190\" y=\"72\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">6</text><text x=\"238\" y=\"72\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">5</text><text x=\"286\" y=\"72\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">4</text><text x=\"334\" y=\"72\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">3</text><text x=\"382\" y=\"72\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">2</text><text x=\"430\" y=\"72\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">1</text><text x=\"108\" y=\"104\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">+</text><text x=\"190\" y=\"104\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">5</text><text x=\"238\" y=\"104\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">4</text><text x=\"286\" y=\"104\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">3</text><text x=\"334\" y=\"104\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">2</text><text x=\"382\" y=\"104\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">1</text><text x=\"430\" y=\"104\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">0</text><line x1=\"110\" y1=\"118\" x2=\"450\" y2=\"118\" stroke=\"#2C3E50\" stroke-width=\"3\"/><text x=\"142\" y=\"152\" font-size=\"26\" fill=\"#E74C3C\" text-anchor=\"middle\">1</text><text x=\"190\" y=\"152\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">1</text><text x=\"238\" y=\"152\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">9</text><text x=\"286\" y=\"152\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">7</text><text x=\"334\" y=\"152\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">5</text><text x=\"382\" y=\"152\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">3</text><text x=\"430\" y=\"152\" font-size=\"26\" fill=\"#2C3E50\" text-anchor=\"middle\">1</text></svg></p><p class=\"desc\"><b>Cálculo 1</b>: 654321 + 543210. O pequeno 1 no alto é o que passou para a próxima coluna.</p>",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -276,7 +276,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nAo somar dois números coluna por coluna, se a soma de uma coluna for maior que 9, escrevemos o dígito das unidades no resultado e transportamos 1 para a próxima coluna?",
+               "text": "#### Pensando\n\nEm uma coluna, somamos 8 + 5 = 13. Isso é maior que 9.\n\nEscrevemos 3 no resultado, e vai 1 para a próxima coluna?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -325,7 +325,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusão\n\nO segredo de somar os números grandes é que não há segredo: apenas **repetimos os mesmos passos** de somar dois dígitos, coluna por coluna, quantas vezes for necessário.\n\nPortanto, não se intimide com o tamanho dos números—você já sabe correr entre eles! E também aprendeu como os povos da Mesoamérica construíam seus templos, camada por camada, exatamente como construímos nossos resultados.",
+               "text": "#### Conclusão\n\nQual é o segredo para somar números grandes? Não há segredo! **Repetimos os mesmos passos**: somamos dois dígitos, escrevemos o resultado e vamos para a próxima coluna.\n\nEntão não tenha medo dos números grandes: você já sabe correr entre eles!\n\nVocê também viu como os povos da Mesoamérica construíam seus templos: camada por camada, como construímos os nossos resultados.",
                "source": [],
                "date_time": null,
                "isTable": false,

@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introduction\n\nIn decimal systems, numbers go from 10 to 99, then 100 to 999, and so on.\n\nMesoamerican numbers are different: they do not follow a pure vigesimal system but a calendar system.",
+               "text": "#### Introduction\n\nOur numbers have orders: units, tens, hundreds... A new order begins after 9.\n\nMesoamerican numbers also have orders. But the second order begins only after 19.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -97,7 +97,7 @@
          ],
          "text": [
             {
-               "text": "#### The First Value\n\nSince we stopped at the symbol 19 in the first order, the next number, 20, begins a new order instead of a new line. This happens because Mesoamerican numbers always grow upwards.\n\nTo do this, we reset the first order to 0 and write a 1 in the next order.",
+               "text": "#### The First Value\n\nAfter 19, we start a new order, above the first one. This is how we write 20:\n- Above, we write 1. It is worth one group of 20.\n- Below, we write 0, because there are no units.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -154,6 +154,18 @@
             },
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "1a5c6dc9-a609-4fce-b360-54738e823cfc",
                "text": "Original Text",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=1a5c6dc9-a609-4fce-b360-54738e823cfc",
@@ -167,7 +179,7 @@
          ],
          "text": [
             {
-               "text": "#### The Last Value\n\nWe do not increase the second order to 19. If we did, the count would exceed 360.\n\nTo match the calendar, the maximum value is 359: 17 in the higher order and 19 in the lower order.",
+               "text": "#### The Last Value\n\nThe second order counts groups of 20. In the calendar, it usually goes only up to 17. Why? Because 18 groups of 20 are 360, almost the number of days in a year.\n\nSo, in this way of counting, the largest number with two orders is 359: 17 groups of 20, plus 19.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -200,6 +212,18 @@
          "source_menu": [
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "1a5c6dc9-a609-4fce-b360-54738e823cfc",
                "text": "Original Text",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=1a5c6dc9-a609-4fce-b360-54738e823cfc",
@@ -213,7 +237,7 @@
          ],
          "text": [
             {
-               "text": "#### Ancient Calendar\n\nMesoamerican peoples built calendar systems using their numbers:\n\n- The Tzolkin lasted 260 days.\n- The Haab lasted 365 days, like our year.\n- Both calendars aligned only every 52 years.\n- The Long Count tracked days in a continuous line.",
+               "text": "#### Ancient Calendar\n\nPeoples of Mesoamerica used these numbers in their calendars:\n\n- The Tzolkin had 260 days.\n- The Haab had 365 days, like our year.\n- The two calendars started together again every 52 years.\n- The Long Count counted all the days, one after another, from a very distant date.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -250,7 +274,7 @@
          ],
          "text": [
             {
-               "text": "#### Different Is Not Wrong\n\nThe Maya calendar system works differently from others we have seen, but different does not mean wrong.\n\nIt is a precise system, and we will explore more details in other classes.",
+               "text": "#### Different Is Not Wrong\n\nIt may seem strange to change the rule at 360. But it helped the Maya count the days very carefully.\n\nA different way of counting is not wrong. It is another good answer to the same problem.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -298,6 +322,18 @@
             },
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "1a5c6dc9-a609-4fce-b360-54738e823cfc",
                "text": "Original Text",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=1a5c6dc9-a609-4fce-b360-54738e823cfc",
@@ -311,7 +347,7 @@
          ],
          "text": [
             {
-               "text": "#### Next Orders\n\nHere is a table comparing Hindu-Arabic and Mesoamerican numbers.",
+               "text": "#### Next Orders\n\nThe table compares the orders of our numbers, called Indo-Arabic, with the Mesoamerican ones.\n\nIn ours, each order is worth 10 times the one before it. In the Mesoamerican ones, it is almost always 20 times.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -344,7 +380,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Thinking\n\nHindu-Arabic orders have different values than Mesoamerican orders. Does that mean Mesoamerican numbers can represent larger numbers?",
+               "text": "#### Thinking\n\nIn the table, the Mesoamerican orders are worth more than ours.\n\nDoes this mean that they can write numbers that we cannot write?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -381,7 +417,7 @@
          ],
          "text": [
             {
-               "text": "#### Not Exactly\n\nMesoamerican orders hold more values before changing. This only means Hindu-Arabic numbers sometimes need more orders to reach the same value.\n\nIn the end, both systems represent exactly the same numbers.",
+               "text": "#### Not Exactly\n\nBoth systems can write the same numbers. What changes is how many orders each one needs.\n\nFor example, we write 359 with three digits. Mesoamerican numbers need only two orders.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -418,7 +454,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusion\n\nWe learned that the Mesoamerican system is a calendar system, not a vigesimal one. It comes from a culture that used several calendars together.\n\nMost importantly, these numbers are equivalent to Hindu-Arabic and decimal numbers.",
+               "text": "#### Conclusion\n\nIn this lesson, we learned that Mesoamerican numbers count in groups of 20, with one change to follow the calendar.\n\nWe also learned that two different systems can show exactly the same numbers.",
                "source": null,
                "date_time": null,
                "isTable": false,

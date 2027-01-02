@@ -72,7 +72,7 @@
          ],
          "text": [
             {
-               "text": "#### Introduction\n\nWe still have two Etruscan-Roman symbols to study: the symbol for 500 (D) and the symbol for 1000 (M).\n\nBut we already know the logic behind the symbols we have. So let us apply what we learned before to write even more numbers.",
+               "text": "#### Introduction\n\nTwo Etruscan-Roman symbols are still missing: D (500) and M (1,000).\n\nIn this lesson, we will use them to write even larger numbers. The rules are the ones we already know.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -145,7 +145,7 @@
          ],
          "text": [
             {
-               "text": "#### Let Us Append\n\nAs with Hindu-Arabic numbers, when we move to the hundreds in Etruscan-Roman numbers, we add symbols in front of the tens and the units. Everything we learned before still applies.\n\nThe difference is that we are going to use a new group of symbols (C, D and M), instead of only reusing the previous symbols (I, V, X and L) in different positions.",
+               "text": "#### Let Us Append\n\nTo write a number, we start with the hundreds. Then we write the tens and, at the end, the units.\n\nLook at the number 123:\n- 100 is C\n- 20 is XX\n- 3 is III\n\nTogether, they are CXXIII.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -218,7 +218,7 @@
          ],
          "text": [
             {
-               "text": "#### The New Orders\n\nThe first five values of the hundreds use the symbol for 100 (C) and the symbol for 500 (D), in the same way we wrote the values between 10 (X) and 50 (L).\n\nThe table below shows the tens on top and the hundreds below. Note: this table shows only the values between 100 and 500.",
+               "text": "#### The New Orders\n\nWe write the hundreds in the same way as the tens. We only change the symbols: X becomes C, and L becomes D.\n\nThe table shows the tens on top and the hundreds below, from 100 to 500.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -260,7 +260,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Thinking\n\nWe wrote the first five hundreds by changing only the symbols we used for the first five tens: X, XX, XXX, XL and L became C, CC, CCC, CD and D.\n\nCan we continue using the same logic with the remaining groups (600 to 1000)?",
+               "text": "#### Thinking\n\nTo write the first hundreds, we only changed the symbols: X, XX, XXX, XL, and L became C, CC, CCC, CD, and D.\n\nCan we use the same idea to write from 600 to 1,000?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -333,7 +333,7 @@
          ],
          "text": [
             {
-               "text": "#### Let Us Continue\n\nThe logic is exactly the same. We are going to continue the table of the hundreds together with the tens, to reinforce our knowledge.\n\nThe table below shows the tens on top and the hundreds below. Note: this table shows only the values between 600 and 1000.",
+               "text": "#### Let Us Continue\n\nYes! For example, 600 is DC (500 + 100), and 900 is CM (1,000 − 100).\n\nThe table shows the tens on top and the hundreds below, from 600 to 1,000.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -424,7 +424,7 @@
          ],
          "text": [
             {
-               "text": "#### Modifying the Logic\n\nFor the thousands, we could keep writing the symbol M — but then we would have to write very long numbers.\n\nLook, for example, at the number 3456: MMMCDLVI.\n\nSo we use another way to represent these numbers: a bar drawn on top of the symbols.",
+               "text": "#### Modifying the Logic\n\nTo write thousands, we can repeat the M. For example, 3,456 is MMMCDLVI.\n\nBut the number becomes very long! So there is another way: we draw a bar on top of the symbols.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -497,7 +497,7 @@
          ],
          "text": [
             {
-               "text": "#### Welcome, New Old Logic\n\nTo use the bar, we take the numbers we have already learned and draw a bar on top of them. The bar shows that they represent thousands.\n\nThe table below repeats the Etruscan-Roman and Hindu-Arabic numbers, with four columns per line.",
+               "text": "#### Welcome, New Old Logic\n\nThe bar on top means \"times one thousand\". For example, V is 5. With a bar on top, it is 5,000.\n\nLook at the numbers from 1,000 to 9,000:",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -588,7 +588,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusion\n\nIn this class, we learned how to represent hundreds and thousands. The logic for the hundreds is exactly the same as for the tens — only the symbols change.\n\nFor the thousands, we could use the same logic too, but the numbers would become very long. So we draw a bar on top of the symbols to keep them short.",
+               "text": "#### Conclusion\n\nIn this lesson, we learned to write hundreds and thousands. The hundreds follow the same idea as the tens, with other symbols.\n\nFor the thousands, a bar on top of the symbols keeps the numbers short.",
                "source": null,
                "date_time": null,
                "isTable": false,

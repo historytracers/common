@@ -60,7 +60,7 @@
          ],
          "text": [
             {
-               "text": "#### A ordem da Adição\n\nNa aula anterior, aprendemos a **caminhar** entre os números. Cada passo somava 1, e descobrimos que qualquer número somado a 0 permanece o mesmo: essa é a **Identidade Aditiva**.\n\nNesta aula, exploraremos mais a fundo a ordem em que realizamos a soma de dois números.",
+               "text": "#### A ordem da Adição\n\nJá aprendemos a **andar** entre os números: cada passo soma 1. Também aprendemos a **identidade aditiva**: somar 0 não muda nada.\n\nAgora pense em como você se veste. Primeiro as meias, depois os sapatos. Se trocar a ordem, dá errado! Às vezes, a ordem importa.\n\nE na adição? Se trocarmos a ordem dos números, o resultado muda? É isso que vamos descobrir nesta aula.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -109,7 +109,7 @@
          ],
          "text": [
             {
-               "text": "#### Onde Estamos?\n\nPense no eixo numérico como uma estrada com marcas de 0 a 9. Uma pessoa parada no número 5 deu cinco passos para a direita da origem (0).\n\nAgora, o que acontece se somarmos 0? Nada muda: **5 + 0 = 5**. O zero é como um número mágico que não adiciona nenhum passo a mais!",
+               "text": "#### Onde Estamos?\n\nOlhe o eixo abaixo, a nossa estrada dos números. Comece no 0 e dê cinco passos para a direita. Onde você está agora? No número 5!\n\nAgora some 0. Isso quer dizer não dar nenhum passo, então você fica no mesmo lugar:\n\n**5 + 0 = 5**",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -118,7 +118,7 @@
                "PostMention": ""
             },
             {
-               "text": "<p class=\"desc\"><svg width=\"450\" height=\"100\"  fill=\"none\" stroke=\"black\"> <defs> <marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"> <path d=\"M 0 0 L 10 5 L 0 10 z\" /></marker> </defs> <line x1=\"2\" y1=\"15\" x2=\"400\" y2=\"15\" stroke=\"black\" stroke-width=\"3\" marker-end=\"url(#arrow)\" /> <text x=\"0\" y=\"40\" font-size=\"1.5em\">0</text> <text x=\"40\" y=\"40\" font-size=\"1.5em\">1</text> <text x=\"80\" y=\"40\" font-size=\"1.5em\">2</text> <text x=\"120\" y=\"40\" font-size=\"1.5em\">3</text> <text x=\"160\" y=\"40\" font-size=\"1.5em\">4</text> <text x=\"200\" y=\"40\" font-size=\"1.5em\">5</text> <text x=\"240\" y=\"40\" font-size=\"1.5em\">6</text> <text x=\"280\" y=\"40\" font-size=\"1.5em\">7</text> <text x=\"320\" y=\"40\" font-size=\"1.5em\">8</text> <text x=\"360\" y=\"40\" font-size=\"1.5em\">9</text> <line x1=\"5\" y1=\"15\" x2=\"5\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"45\" y1=\"15\" x2=\"45\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"85\" y1=\"15\" x2=\"85\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"125\" y1=\"15\" x2=\"125\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"165\" y1=\"15\" x2=\"165\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"205\" y1=\"15\" x2=\"205\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"245\" y1=\"15\" x2=\"245\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"285\" y1=\"15\" x2=\"285\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"325\" y1=\"15\" x2=\"325\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"365\" y1=\"15\" x2=\"365\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" />  </svg></p><p class=\"desc\"><b>Gráfico 1</b>: Representação de um eixo contendo números. A seta indica a direção em que os números crescem.</p>",
+               "text": "<p class=\"desc\"><svg width=\"450\" height=\"100\"  fill=\"none\" stroke=\"black\"> <defs> <marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"> <path d=\"M 0 0 L 10 5 L 0 10 z\" /></marker> </defs> <line x1=\"2\" y1=\"15\" x2=\"400\" y2=\"15\" stroke=\"black\" stroke-width=\"3\" marker-end=\"url(#arrow)\" /> <text x=\"0\" y=\"40\" font-size=\"1.5em\">0</text> <text x=\"40\" y=\"40\" font-size=\"1.5em\">1</text> <text x=\"80\" y=\"40\" font-size=\"1.5em\">2</text> <text x=\"120\" y=\"40\" font-size=\"1.5em\">3</text> <text x=\"160\" y=\"40\" font-size=\"1.5em\">4</text> <text x=\"200\" y=\"40\" font-size=\"1.5em\">5</text> <text x=\"240\" y=\"40\" font-size=\"1.5em\">6</text> <text x=\"280\" y=\"40\" font-size=\"1.5em\">7</text> <text x=\"320\" y=\"40\" font-size=\"1.5em\">8</text> <text x=\"360\" y=\"40\" font-size=\"1.5em\">9</text> <line x1=\"5\" y1=\"15\" x2=\"5\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"45\" y1=\"15\" x2=\"45\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"85\" y1=\"15\" x2=\"85\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"125\" y1=\"15\" x2=\"125\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"165\" y1=\"15\" x2=\"165\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"205\" y1=\"15\" x2=\"205\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"245\" y1=\"15\" x2=\"245\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"285\" y1=\"15\" x2=\"285\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"325\" y1=\"15\" x2=\"325\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"365\" y1=\"15\" x2=\"365\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" />  </svg></p><p class=\"desc\"><b>Gráfico 1</b>: Um eixo com os números de 0 a 9. A seta mostra para que lado os números crescem.</p>",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -167,7 +167,7 @@
          ],
          "text": [
             {
-               "text": "#### A Ordem Não Muda Nada\n\nVamos fazer uma brincadeira com dois cálculos:\n\n4 + 1 = 5\n1 + 4 = 5\n\nAmbos chegam a 5! No eixo, partir da posição 4 e dar 1 passo chega ao 5. Começar na posição 1 e dar 4 passos também chega ao 5. A ordem dos números não importa. Essa regra é o **Axioma da Comutatividade**:\n\n**a + b = b + a**",
+               "text": "#### A Ordem Não Muda Nada\n\nVamos fazer dois passeios na estrada dos números:\n\n- Comece no 4 e dê 1 passo: 4 + 1 = 5\n- Comece no 1 e dê 4 passos: 1 + 4 = 5\n\nOs dois passeios terminam no 5! A ordem dos números não muda o resultado. Essa regra se chama **Axioma da Comutatividade**:\n\n**a + b = b + a**\n\nAs letras **a** e **b** podem ser quaisquer números: eles podem trocar de lugar.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -200,7 +200,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nPor causa do Axioma da Comutatividade, 3 + 2 dá o mesmo resultado que 2 + 3?",
+               "text": "#### Pensando\n\nUma criança tem 3 maçãs e ganha mais 2. Outra criança tem 2 maçãs e ganha mais 3.\n\nLembre-se do Axioma da Comutatividade: 3 + 2 dá o mesmo resultado que 2 + 3?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -249,7 +249,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusão\n\nNesta aula, descobrimos duas regras poderosas. A **Identidade Aditiva** nos diz que somar 0 a qualquer número não muda nada: 5 + 0 = 5. E o **Axioma da Comutatividade** nos diz que a ordem da adição não importa: 4 + 1 = 1 + 4.\n\nAgora você está pronto para continuar movendo entre os números!",
+               "text": "#### Conclusão\n\nAgora você conhece duas regras da adição:\n\n- **Identidade aditiva**: somar 0 não muda o número. Por exemplo, 5 + 0 = 5.\n- **Axioma da Comutatividade**: a ordem dos números não muda o resultado. Por exemplo, 4 + 1 = 1 + 4.\n\nAqui vai uma dica: para somar 2 + 9, você pode trocar os números e fazer 9 + 2. Você começa no 9 e dá só 2 passos!\n\nAgora você já pode continuar andando entre os números!",
                "source": [],
                "date_time": null,
                "isTable": false,

@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Escribiendo en el Soroban\n\nEste es el primero de una serie de textos sobre cómo usar el Soroban (算盤). Aquí representaremos números del 0 al 9; en los próximos textos lo usaremos de forma más amplia. Por ahora, solo trabajamos con la primera columna de la derecha.\n\nEl marcador superior (rojo) vale 5 y el inferior (azul) vale 1. Coloca los valores que se piden en el cuadro amarillo, cerca del cuadro \"Valor\".",
+               "text": "#### Escribiendo en el Soroban\n\nVamos a escribir los números del 0 al 9 en el Soroban (算盤). Usa solo la primera columna de la derecha.\n\nEl marcador rojo, encima de la barra, vale 5. Cada marcador azul, debajo de la barra, vale 1.\n\nForma el número que aparece en el cuadro amarillo.",
                "source": null,
                "date_time": null,
                "isTable": false,

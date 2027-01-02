@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introducción\n\nEn las clases anteriores, aprendimos que no podemos escribir un número mayor que 9 en una sola posición. Cuando esto ocurre, necesitamos usar un nuevo orden — un nuevo lugar en la familia numérica — para guardar el número.\n\nEn esta clase, veremos esa misma idea desde otro ángulo: el complemento y los límites de una posición.",
+               "text": "#### Introducción\n\nYa sabemos que solo cabe un dígito, del 0 al 9, en cada columna de un número. Cuando pasamos de 9, necesitamos la siguiente columna a la izquierda.\n\nCada columna también se llama orden: el orden de las unidades, el orden de las decenas, el orden de las centenas...\n\nEn esta clase, aprenderemos a descubrir, antes de sumar, si vamos a necesitar el siguiente orden. Lo que nos ayuda se llama complemento.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### Complemento de 10\n\nAntes de sumar dos números, conviene comprobar si el resultado cabe dentro del límite de una posición.\n\nComo una posición no admite más de 9, miramos el complemento hasta 10: el número que podemos sumar sin pasar de 10.",
+               "text": "#### Complemento hasta 10\n\nEl complemento es cuánto falta para llegar a 10.\n\nPiensa en una caja donde caben 10 huevos. Hay 7 huevos dentro. ¿Cuántos faltan para llenar la caja? ¡3! Entonces el complemento de 7 es 3.\n\nAhora pongamos más huevos en la caja:\n\n- Con menos de 3, la caja todavía no está llena.\n- Con exactamente 3, la caja está llena: tenemos 10.\n- Con más de 3, algunos huevos no caben: necesitamos otra caja.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -110,7 +110,7 @@
          ],
          "text": [
             {
-               "text": "#### Nosotros mismos\n\nEmpecemos por nosotros. Cada mano tiene 5 dedos. Si sumamos 4 más, llegamos a 9 — todavía falta para el 10. Pero con 5 o más, el resultado alcanza o supera el límite de la posición, como muestra el Cálculo 1:",
+               "text": "#### Nosotros mismos\n\nAbre una mano: tiene 5 dedos. ¿Cuántos faltan para llegar a 10? Otros 5, ¡los dedos de la otra mano! Entonces el complemento de 5 es 5.\n\nSi sumamos 4 a esos 5 dedos, tenemos 9: no llegamos a 10. Pero, si sumamos 5 o más, llegamos a 10 o lo pasamos. Mira el Cálculo 1:",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -119,7 +119,7 @@
                "PostMention": ""
             },
             {
-               "text": "<center><div class=\"first_steps_reflection\" style=\"background-color:#FFFFFF;\"><p class=\"center_notation\" style=\"font-size:1.6em; line-height:1.6;\">5 + 5 = 10<br />6 + 5 = 11<br />7 + 5 = 12<br />8 + 5 = 13<br />9 + 5 = 14</p><p class=\"desc\"><b>Cálculo 1</b>: Sumar 5 a 5, 6, 7, 8 y 9. En todos los casos el resultado es 10 o más, por eso se necesita un nuevo orden.</p></div></center>",
+               "text": "<center><div class=\"first_steps_reflection\" style=\"background-color:#FFFFFF;\"><p class=\"center_notation\" style=\"font-size:1.6em; line-height:1.6;\">5 + 5 = 10<br />6 + 5 = 11<br />7 + 5 = 12<br />8 + 5 = 13<br />9 + 5 = 14</p><p class=\"desc\"><b>Cálculo 1</b>: Los números 5, 6, 7, 8 y 9, cada uno más 5. El resultado es siempre 10 o más, por eso siempre necesitamos el siguiente orden.</p></div></center>",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -156,7 +156,7 @@
          ],
          "text": [
             {
-               "text": "#### Mi complemento, mi límite\n\nEl complemento de un número hasta 10 es el número que hay que sumar para alcanzar el 10. Con 6, su complemento es 4, porque 6 + 4 = 10.\n\nVamos a dibujarlo para que quede aún más claro:",
+               "text": "#### Mi complemento, mi límite\n\nVeamos el complemento en un dibujo. Hay lugar para 10 cuadrados, y 6 de ellos son azules. ¿Cuántos faltan para llegar a 10? ¡Los 4 amarillos!\n\nEntonces el complemento de 6 es 4, porque 6 + 4 = 10. El complemento también es nuestro límite: si sumamos más de 4, pasamos de 10.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -165,7 +165,7 @@
                "PostMention": ""
             },
             {
-               "text": "<p class=\"desc\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 632 56\" width=\"100%\" style=\"max-width:632px; display:block; margin:0 auto;\" role=\"img\" aria-label=\"Seis cuadrados azul claro seguidos de cuatro cuadrados amarillo claro\"><title>Seis cuadrados azul claro y cuatro cuadrados amarillo claro, diez en total</title><rect x=\"0\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"64\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"128\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"192\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"256\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"320\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"384\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightyellow\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"448\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightyellow\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"512\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightyellow\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"576\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightyellow\" stroke=\"#333333\" stroke-width=\"2\"/></svg></p><p class=\"desc\"><b>Figura 1</b>: El número 6 (azul) y su complemento 4 (amarillo). Juntos completan los diez cuadrados.</p>",
+               "text": "<p class=\"desc\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 632 56\" width=\"100%\" style=\"max-width:632px; display:block; margin:0 auto;\" role=\"img\" aria-label=\"Seis cuadrados azul claro seguidos de cuatro cuadrados amarillo claro\"><title>Seis cuadrados azul claro y cuatro cuadrados amarillo claro, diez en total</title><rect x=\"0\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"64\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"128\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"192\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"256\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"320\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"384\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightyellow\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"448\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightyellow\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"512\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightyellow\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"576\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightyellow\" stroke=\"#333333\" stroke-width=\"2\"/></svg></p><p class=\"desc\"><b>Figura 1</b>: El número 6 (azul) y su complemento, 4 (amarillo). Juntos forman diez cuadrados.</p>",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -202,7 +202,7 @@
          ],
          "text": [
             {
-               "text": "#### Practicando\n\nUsa las flechas para cambiar el número que se suma a 6 y observa cuándo el resultado avanza al siguiente orden.\n\nPor debajo del complemento, el resultado se queda en el orden de las unidades. En el complemento o por encima, avanza al siguiente orden.",
+               "text": "#### Practicando\n\n¡Ahora te toca a ti! Empezamos con 6, y su complemento es 4. Toca las flechas para elegir el número que sumamos a 6.\n\n¿Qué pasa con menos de 4? ¿Y con exactamente 4? ¿Y con más de 4?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -239,7 +239,7 @@
          ],
          "text": [
             {
-               "text": "#### Pensando\n\nSi un valor es menor que el complemento de 10, ¿la columna se lleva un número?",
+               "text": "#### ¡Pensemos!\n\nTenemos 7, y su complemento es 3. Sumamos 2, que es menor que el complemento.\n\n¿Llevamos 1 al siguiente orden?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -276,7 +276,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn esta clase aprendimos que, antes de sumar otro número, debemos comprobar el complemento del primer número hasta 10.\n\nSuma menos que el complemento y la columna no se lleva nada. Suma el complemento o más y la columna lleva 1 al siguiente orden.\n\nEn la próxima clase, practicaremos todo lo aprendido.",
+               "text": "#### Conclusión\n\nEn esta clase, aprendimos que el complemento es cuánto falta para llegar a 10. Antes de sumar, mira el complemento del primer número:\n\n- Si sumas menos que el complemento, no llevas nada. Por ejemplo, 6 + 3 = 9.\n- Si sumas el complemento o más, llevas 1. Por ejemplo, 6 + 4 = 10 y 6 + 7 = 13.\n\nEn la próxima clase, practicaremos lo que aprendimos.",
                "source": [],
                "date_time": null,
                "isTable": false,

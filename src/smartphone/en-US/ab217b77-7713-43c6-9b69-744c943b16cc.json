@@ -22,7 +22,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### To Be or Not to Be\n\nWe tend to reduce situations to two scenarios: right and wrong, left and right, front and back, among others.\n\nTo reinforce these divisions, we say: if it doesn't match one side, then it must match the other.\n\nBut this oversimplification can hide many things.",
+               "text": "#### To Be or Not to Be\n\nIs it, or is it not? We often think there are only two answers: right or wrong, left or right, front or back.\n\nThen we say: if it is not one, it must be the other.\n\nBut it is not always that simple. When we think of only two answers, we can miss many things.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -59,7 +59,7 @@
          ],
          "text": [
             {
-               "text": "#### Thinking\n\nIf two objects are completely equal, can they have different colors?",
+               "text": "#### Thinking\n\nImagine two balls that are completely equal. This means that they are equal in everything.\n\nCan they have different colors?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -96,7 +96,7 @@
          ],
          "text": [
             {
-               "text": "#### They Must Be Equal\n\nWhen comparing objects, we conclude that two items are equal when there is no difference between them — like the circles below:",
+               "text": "#### They Must Be Equal\n\nTwo things are completely equal when there is no difference between them: they have the same shape, the same size, and the same color.\n\nLook at the two circles below. Try to find a difference. There is none!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -154,7 +154,7 @@
          ],
          "text": [
             {
-               "text": "#### Expanding\n\nTo compare on a broader level, we define objects by their main characteristics. For example, a circle is defined as:",
+               "text": "#### What Makes a Circle a Circle?\n\nWe do not always need to compare everything. We can look only at what is most important: what makes a thing be what it is.\n\nFor this, we use a **definition**: a sentence that explains what a thing is. This is the definition of a circle:",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -169,6 +169,15 @@
                "isTable": false,
                "imgdesc": "",
                "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "In other words: on a flat surface, such as a sheet of paper, every point of the circle is equally far from the center, which is the point in the middle.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
                "PostMention": ""
             }
          ],
@@ -187,7 +196,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### In General\n\nWith this broader definition, we can conclude that the circles below are the same figure, even with different colors.",
+               "text": "#### Different Colors, Same Figure\n\nRemember the definition: it says nothing about color!\n\nSo the two figures below are the same figure, even with different colors. Both are circles.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -220,7 +229,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusion\n\nIn this lesson, we saw that comparing is not just about saying whether something is equal or different. Often, we need to look at specific characteristics rather than the whole object.\n\nThis leads us to better define what it means to be equal — the topic of the next lesson.",
+               "text": "#### Conclusion\n\nComparing is more than saying \"equal\" or \"different\". We saw two ways to compare:\n\n- **Looking at everything:** two things are completely equal only when nothing is different.\n\n- **Looking at what is most important:** two circles are the same figure, even with different colors.\n\nIn the next lesson, we will learn more about things that are equal in everything.",
                "source": [],
                "date_time": null,
                "isTable": false,

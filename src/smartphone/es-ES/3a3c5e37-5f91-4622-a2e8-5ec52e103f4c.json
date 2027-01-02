@@ -22,7 +22,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### ¿Existe un número máximo?\n\nEn las lecciones anteriores, aprendimos que los números tuvieron su origen en nuestro cuerpo. Vimos también que, utilizando solo las manos y los pies, sería complicado contarlo todo.\n\nAprendimos que las personas comenzaron a representar partes de nuestro cuerpo como símbolos y que, a través de estos símbolos, podríamos contar grandes cantidades.\n\nPero todavía falta saber si existe un límite para estos conteos. Y esto lo estudiaremos en esta lección.",
+               "text": "#### ¿Existe un número máximo?\n\nPrimero, las personas contaban con las manos y los pies. Después, crearon símbolos para contar muchas más cosas.\n\nPero ¿existe un número que sea el mayor de todos? Vamos a descubrirlo en esta lección.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -46,7 +46,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nVimos que los números crecen cuando colocamos números a la izquierda. ¿Existe alguna ley que nos prohíba colocar aún más números a la izquierda?",
+               "text": "#### Pensando\n\nUn número crece cuando ponemos una cifra más a la izquierda. Mira: 1, 11, 111, 1.111...\n\n¿Existe alguna regla que nos impida poner más cifras?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -95,7 +95,7 @@
          ],
          "text": [
             {
-               "text": "#### Sin límites\n\nNuestra vida llega a un momento en que dejamos de crecer. Y, cuando colocamos líquidos en un recipiente, como en la imagen de abajo, no podemos colocar más de lo que el recipiente permite, para que no se derrame. Pero, cuando hablamos de números, el caso es bastante diferente.",
+               "text": "#### Sin límites\n\nMuchas cosas tienen un límite. Un día, dejamos de crecer. En un recipiente, solo cabe un poco de líquido. Si ponemos demasiado, se derrama.\n\nCon los números es diferente. ¡Siempre podemos sumar uno más!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -150,7 +150,7 @@
          ],
          "text": [
             {
-               "text": "#### Pensando\n\nCuando la humanidad comienza a desarrollar sus pensamientos, pasamos de un lugar sin conteos a marcadores que nos ayudan a contar. En otras palabras, pasamos de una situación hablada e imaginada a algo que podemos tocar.\n\n¿Sería posible imaginar un número tan grande que necesitemos un símbolo para representarlo?",
+               "text": "#### Pensando\n\nLos números nunca se acaban, así que nadie puede escribirlos todos.\n\n¿Podríamos crear un solo símbolo para mostrar algo que nunca se acaba?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -187,7 +187,7 @@
          ],
          "text": [
             {
-               "text": "#### Caminando en una dirección\n\nNada nos impide continuar añadiendo números. Ante este hecho, una persona podría pasar toda su vida nombrando números y todavía habría números por nombrar. Por lo tanto, también necesitamos hacer algo con ellos, tal como hicimos al crear símbolos para darles nombres.\n\nComo sabemos que los números crecen a medida que colocamos más valores a la izquierda, podemos decir que van en una dirección. O incluso, que tienden al infinito.\n\nCon esto, a medida que los números van creciendo mucho, ya no nombraremos un número; diremos que los números tienden al infinito, y lo representamos como ∞.",
+               "text": "#### Caminando en una dirección\n\nImagina un camino que nunca se acaba. En cada paso, dices el siguiente número: 1, 2, 3, 4... Podrías caminar toda la vida, y siempre habría un siguiente número.\n\nLlamamos a esta idea **infinito**. Su símbolo es ∞. Parece un 8 acostado.\n\nCuando los números crecen sin parar, decimos que **tienden al infinito**. Esto quiere decir que caminan en esa dirección, pero nunca llegan a un final.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -224,7 +224,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn esta lección, aprendimos que a nuestro alrededor tenemos cantidades pequeñas que pueden ser contadas con los números que ya aprendimos.\n\nTambién vimos que los números no tienen una regla para dejar de crecer; por lo tanto, necesitamos ir más allá para definir cantidades muy grandes.\n\nFinalmente, llegamos a la conclusión de que, a medida que las cosas crecen mucho, tienden al infinito (∞), que no es un número.",
+               "text": "#### Conclusión\n\nEn esta lección, aprendimos que no existe un número mayor que todos los demás. Siempre podemos sumar uno más.\n\nTambién conocimos el infinito (∞). No es un número. Es la idea de algo que nunca se acaba.",
                "source": [],
                "date_time": null,
                "isTable": false,

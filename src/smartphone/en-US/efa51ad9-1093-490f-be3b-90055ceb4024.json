@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Equal, Same Group, or Different?\n\nIn this game you will decide how two elements relate. The game shows two elements: numbers, figures (circles and squares), or images. Choose one of the three buttons:\n\n- **Equal** (light green button): the two elements are exactly the same.\n- **Same group** (light yellow button): the two elements are not exactly the same, but they belong to the same group.\n- **Neither** (light red button): the two elements are neither equal nor in the same group.\n\nThe game has seven levels. In the first three levels you compare numbers, so only two answers are possible: **Equal** or **Neither**. From the fourth level onward, figures and images appear, so all three answers are used.",
+               "text": "#### Equal, Same Group, or Different?\n\nThe game shows two things. Compare them and tap a button:\n\n- **Equal** (green): nothing is different. Example: two yellow circles.\n\n- **Same Group** (yellow): they are not equal, but they are the same kind of thing. Example: a circle and a square. Both are figures.\n\n- **Neither** (red): they are not equal and not the same kind of thing. Example: a number and a circle.\n\nThe game has seven levels. In the first three, you only need to see if the numbers are equal, so there are two buttons: **Equal** and **Neither**. Figures and pictures come after that.",
                "source": null,
                "date_time": null,
                "isTable": false,

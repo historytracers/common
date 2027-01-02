@@ -1,5 +1,5 @@
 {
-   "title": "Around the World (Addition)",
+   "title": "Ao redor do mundo (Adição)",
    "index": "Around the World",
    "sources": [
       "49bf2fba-e9f4-4650-ab96-4d4901795477"
@@ -48,7 +48,7 @@
          ],
          "text": [
             {
-               "text": "#### Somando ao redor do mundo\n\nA humanidade criou muitas ferramentas para contar: ossos, cordas com nós, barras e pontos, marcadores, contas e numerais escritos. Cada povo organizou os números do seu jeito, mas todos precisaram resolver o mesmo problema: **o que acontece quando chegamos a dez?**\n\nNesta aula vamos usar essas mesmas ferramentas para somar. Em cada ferramenta veremos como o grupo de dez se torna **1 transportado para a próxima ordem**.\n\n#### O Que Vamos Fazer\n\nPara cada região do mundo veremos uma explicação curta e depois praticaremos: somar dois números entre 1 e 9 cujo resultado é sempre 10 ou mais.",
+               "text": "#### Somando ao redor do mundo\n\nNa aula **Ao redor do mundo (Contando)**, conhecemos muitas ferramentas para mostrar números: ossos, cordas com nós, barras e pontos, marcadores, contas e números escritos.\n\nAgora vamos fazer a mesma viagem, na mesma ordem, para **somar**. Somar é juntar quantidades.\n\nEm cada parada, procure a resposta para uma pergunta: **o que acontece quando chegamos a dez?**\n\n#### O Que Vamos Fazer\n\nEm cada parada, há uma explicação curta e depois um jogo. Você vai somar dois números de 1 a 9. O resultado é sempre 10 ou mais.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -97,7 +97,7 @@
          ],
          "text": [
             {
-               "text": "#### O Complemento e o Transporte\n\nAntes de usar as ferramentas, vamos lembrar duas ideias que fazem a soma funcionar.\n\nO **complemento para 10** de um dígito é quanto ainda falta para chegar a dez. O complemento de 9 é 1, o complemento de 6 é 4 e o complemento de 5 é 5.\n\nQuando a soma chega a dez, agrupamos essas dez unidades em uma unidade da próxima ordem. Esse grupo é o **transporte**, também chamado de *avançar uma ordem*. O dígito que fica na coluna é o que sobra fora do grupo de dez.\n\n**Exemplo: 9 + 3.** O complemento de 9 é 1. Como 3 é maior ou igual a 1, a dezena pode ser completada: tiramos 1 do 3, transportamos 1 para a próxima ordem e sobram 2. Portanto, 9 + 3 = 12.",
+               "text": "#### O Complemento e o Vai-Um\n\nAntes da viagem, vamos lembrar duas ideias.\n\nO **complemento até 10** é quanto falta para chegar a dez. Para 9, falta 1. Para 6, faltam 4. Para 5, faltam 5.\n\nO **vai-um** é o 1 que vai para a próxima coluna. Quando chegamos a dez, esses dez viram 1 grupo, e esse grupo vai para a coluna das dezenas.\n\n**Exemplo: 9 + 3.** O 9 precisa de 1 para chegar a dez. Tiramos esse 1 do 3, e sobram 2. Então temos 1 grupo de dez e 2 unidades: 9 + 3 = 12. Veja os quadrados:",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -146,7 +146,7 @@
          ],
          "text": [
             {
-               "text": "#### Na África: Somando com Ossos\n\nAs primeiras marcas de contagem que conhecemos foram feitas em ossos. Para somar, as pessoas não precisavam de uma nova ferramenta: simplesmente continuavam marcando. Milhares de anos atrás ainda não se usava o transporte. Faziam marcas contínuas em uma fileira ao longo do osso: para somar 9 + 3, faziam 12 marcas, uma após a outra, em vez de transformar dez marcas em uma dezena da próxima ordem.\n\n#### O Jogo\n\nSome os dois números e coloque no osso o total de marcas. Conte uma marca para cada unidade do resultado.",
+               "text": "#### Na África: Somando com Ossos\n\nAs primeiras marcas de contagem que conhecemos foram feitas em ossos.\n\nComo as pessoas somavam com elas? Era só fazer mais marcas! Para somar 9 + 3, faziam 9 marcas e depois mais 3, uma após a outra: 12 marcas ao todo.\n\nMilhares de anos atrás, as pessoas ainda não usavam o vai-um. Dez marcas continuavam sendo dez marcas: não viravam um grupo.\n\n#### O Jogo\n\nFaça uma marca no osso para cada unidade do resultado.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -195,7 +195,7 @@
          ],
          "text": [
             {
-               "text": "#### Somando com Ossos\n\nSome os dois números e represente a soma com marcas no osso. Use as setas para adicionar ou remover marcas.",
+               "text": "#### Somando com Ossos\n\nFaça as marcas do primeiro número e depois as do segundo. Toque na seta verde para somar uma marca e na seta azul para tirar uma.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -244,7 +244,7 @@
          ],
          "text": [
             {
-               "text": "#### Na América: Somando com Quipus\n\nO quipu registra números com nós em uma corda pendurada: as unidades ficam embaixo e as dezenas são empilhadas acima. Um nó na ordem das unidades vale 1; quando essa ordem chega a dez nós, esses dez são removidos e um nó é colocado na ordem das dezenas acima. O resultado aparece como um nó na ordem das dezenas e os nós restantes na ordem das unidades.\n\n#### O Jogo\n\nSome os dois números. Coloque nós na ordem das **Unidades**, na parte de baixo da corda; quando essa ordem chegar a dez nós, o jogo os remove e adiciona um nó à ordem das **Dezenas** acima.",
+               "text": "#### Na América: Somando com Quipus\n\nO **quipu** é uma ferramenta feita de cordas, e os nós mostram números. O lugar do nó é importante:\n\n- Na parte de baixo da corda ficam as **unidades**: cada nó vale 1.\n- Acima delas ficam as **dezenas**: cada nó vale 10.\n\nO que acontece quando há dez nós nas unidades? Nós os tiramos e fazemos só 1 nó nas dezenas. Ele vale o mesmo!\n\n#### O Jogo\n\nSome os nós um por um. Quando chegar a dez, veja os nós mudarem de lugar.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -293,7 +293,7 @@
          ],
          "text": [
             {
-               "text": "#### Somando com Quipus\n\nSome os dois números e represente a soma com nós. Observe os dez nós das unidades se transformarem em um nó nas dezenas.",
+               "text": "#### Somando com Quipus\n\nToque na seta verde para somar um nó. Veja o que acontece depois de 9 nós!",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -342,7 +342,7 @@
          ],
          "text": [
             {
-               "text": "#### Na América: Somando com Números Mesoamericanos\n\nNo sistema mesoamericano, um ponto vale 1 e uma barra vale 5. Para somar, escreva o resultado com barras e pontos: as barras são sempre horizontais e os pontos ficam acima delas. Duas barras valem 10.\n\n#### O Jogo\n\nSome os dois números e represente o resultado com pontos e barras. Por exemplo, 9 + 3 = 12 é escrito com duas barras horizontais e dois pontos acima delas.",
+               "text": "#### Na América: Somando com Números Mesoamericanos\n\nEsses números usam dois sinais: um **ponto** vale 1 e uma **barra** vale 5.\n\nPara somar, escrevemos o resultado com eles. As barras ficam deitadas embaixo, e os pontos ficam em cima delas.\n\nVamos ver 9 + 3 = 12. Duas barras valem 10, porque 5 + 5 = 10. Ainda faltam 2, então desenhamos dois pontos em cima das barras.\n\n#### O Jogo\n\nMostre o resultado com pontos e barras. Cinco pontos sempre viram uma barra!",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -391,7 +391,7 @@
          ],
          "text": [
             {
-               "text": "#### Somando com Pontos e Barras\n\nSome os dois números e represente a soma com pontos e barras. Use as setas para mudar o valor.",
+               "text": "#### Somando com Pontos e Barras\n\nUm ponto vale 1 e uma barra vale 5. Toque nas setas até o desenho mostrar o resultado.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -440,7 +440,7 @@
          ],
          "text": [
             {
-               "text": "#### Na Europa: Somando com Calculi\n\nOs *calculi* organizam a contagem por valor de posição. Somar nos *calculi* significa colocar o total nas colunas corretas: um marcador abaixo da barra vale 1 e um marcador acima da barra vale 5.\n\n#### O Jogo\n\nSome os dois números e siga os passos: comece escrevendo o primeiro número, depois adicione o segundo número e transporte 1 para a coluna das dezenas. Lembre-se de que as unidades estão à direita e as dezenas à esquerda delas.",
+               "text": "#### Na Europa: Somando com Calculi\n\nOs **calculi** têm colunas. A primeira coluna da direita é a das unidades. A seguinte, à esquerda dela, é a das dezenas.\n\nNa coluna das unidades, um marcador abaixo da barra vale 1, e o marcador acima dela vale 5. Então a coluna mostra no máximo 9!\n\nE se precisarmos de mais que 9? Vai 1 para a coluna das dezenas.\n\n#### O Jogo\n\nSão dois passos: primeiro mostre um número e depois some o outro. O jogo ajuda você com o vai-um.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -489,7 +489,7 @@
          ],
          "text": [
             {
-               "text": "#### Somando com Calculi\n\nSome os dois números nos calculi. As unidades estão à direita e as dezenas à esquerda; quando as unidades chegarem a dez, transporte 1 para a coluna das dezenas.",
+               "text": "#### Somando com Calculi\n\nAs unidades ficam na coluna **I**, e as dezenas, na coluna **X**. Toque nos marcadores para levá-los até a barra.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -538,7 +538,7 @@
          ],
          "text": [
             {
-               "text": "#### Na Ásia (Índia): Somando com Numerais Hindu-Árabes\n\nOs numerais hindu-árabes nos permitem escrever o resultado de uma soma com apenas dez símbolos. Quando uma soma chega a dez, o transporte vai para a próxima casa e o dígito que fica é escrito na casa atual.\n\n#### O Jogo\n\nSome os dois números e escreva o resultado na soma vertical. Digite o dígito que fica na coluna das unidades na linha do resultado e digite 1 na caixa de transporte acima da coluna das dezenas.",
+               "text": "#### Na Ásia (Índia): Somando com Numerais Indo-Arábicos\n\nEstes são os números que usamos todos os dias. Com só dez símbolos, de 0 a 9, podemos escrever qualquer resultado.\n\nEm cada coluna só cabe um símbolo. Quando a soma chega a dez, escrevemos na coluna das unidades o dígito que fica, e vai 1 para a coluna das dezenas.\n\nPor exemplo, 9 + 3 = 12: o 2 fica nas unidades, e o 1 vai para as dezenas.\n\n#### O Jogo\n\nEscreva o dígito que fica nas unidades. Depois escreva 1 na caixinha acima da coluna das dezenas.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -587,7 +587,7 @@
          ],
          "text": [
             {
-               "text": "#### Somando com Numerais Escritos",
+               "text": "#### Somando com Números Escritos\n\nEscreva o dígito das unidades embaixo da linha e escreva 1 na caixinha de cima.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -636,7 +636,7 @@
          ],
          "text": [
             {
-               "text": "#### Na Ásia (China): Somando com o Suanpan\n\nNo suanpan, cada coluna representa um valor de posição. Para somar, mova as contas até que as colunas mostrem o total, transportando uma conta para a próxima coluna quando uma coluna chegar a dez.\n\n#### O Jogo\n\nSome os dois números e mova as contas: comece escrevendo o primeiro número, depois adicione o segundo número e transporte 1 para a coluna das dezenas. O suanpan tem duas contas acima da barra e cinco abaixo dela em cada coluna.",
+               "text": "#### Na Ásia (China): Somando com o Suanpan\n\nO **suanpan** é o ábaco chinês. Cada coluna tem 2 contas acima da barra e 5 contas abaixo dela.\n\nNa coluna das unidades, cada conta abaixo da barra vale 1, e cada conta acima dela vale 5. Na coluna das dezenas, elas valem dez vezes mais: 10 e 50.\n\nQuando as unidades chegam a dez, vai 1: movemos uma conta na coluna das dezenas.\n\n#### O Jogo\n\nSão dois passos: primeiro mostre um número e depois some o outro.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -685,7 +685,7 @@
          ],
          "text": [
             {
-               "text": "#### Somando com o Suanpan\n\nSome os dois números no suanpan. Duas contas ficam acima da barra e cinco abaixo dela em cada coluna; transporte 1 para a coluna das dezenas quando as unidades chegarem a dez.",
+               "text": "#### Somando com o Suanpan\n\nToque nas contas para levá-las até a barra. Abaixo da barra, cada conta vale 1. Acima dela, cada conta vale 5.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -734,7 +734,7 @@
          ],
          "text": [
             {
-               "text": "#### Na América: Somando com a Yupana\n\nA yupana, usada junto com os quipus, coloca sementes em uma grade onde cada linha é um valor de posição. Nesta aula usamos o método *Tawa Pukllay*: o primeiro número é marcado em uma cor, o segundo em outra e o resultado em verde; quando uma linha chega a dez, um marcador se move para a linha acima.\n\n#### O Jogo\n\nSome os dois números com a yupana. Marque a linha das unidades até chegar a dez; então a dezena se torna um marcador na linha das dezenas acima.",
+               "text": "#### Na América: Somando com a Yupana\n\nA **yupana** é um tabuleiro com células onde colocamos sementes. Ela era usada junto com os quipus. Cada linha tem o seu lugar: as unidades ficam na linha de baixo, e as dezenas, na linha de cima.\n\nAqui usamos um método chamado *Tawa Pukllay*. Cada cor tem uma função:\n\n- Vermelho: o primeiro número.\n- Azul: o segundo número.\n- Verde: o resultado.\n\nQuando as unidades chegam a dez, vai 1 para a linha de cima.\n\n#### O Jogo\n\nSão três passos, um para cada cor.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -783,7 +783,7 @@
          ],
          "text": [
             {
-               "text": "#### Somando com a Yupana",
+               "text": "#### Somando com a Yupana\n\nNa linha de baixo, as células valem 5, 3, 2 e 1. Use o menor número delas: por exemplo, 4 é 3 + 1.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -832,7 +832,7 @@
          ],
          "text": [
             {
-               "text": "#### Na Ásia (Japão): Somando com o Soroban\n\nO soroban chegou ao Japão vindo da China e segue a mesma ideia: cada coluna é um valor de posição e as contas representam os dígitos do resultado.\n\n#### O Jogo\n\nSome os dois números e mova as contas: comece escrevendo o primeiro número, depois adicione o segundo número e transporte 1 para a coluna das dezenas. O soroban tem uma conta acima da barra e quatro abaixo dela em cada coluna.",
+               "text": "#### Na Ásia (Japão): Somando com o Soroban\n\nO **soroban** chegou ao Japão vindo da China. Ele funciona como o suanpan, mas tem menos contas: 1 conta acima da barra e 4 contas abaixo dela.\n\nEntão cada coluna mostra no máximo 9: 5 + 4 = 9. Isso lembra os calculi?\n\nQuando as unidades passam de 9, vai 1: movemos uma conta na coluna das dezenas.\n\n#### O Jogo\n\nSão dois passos: primeiro mostre um número e depois some o outro.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -881,7 +881,7 @@
          ],
          "text": [
             {
-               "text": "#### Somando com o Soroban\n\nSome os dois números no soroban. Uma conta fica acima da barra e quatro abaixo dela em cada coluna; transporte 1 para a coluna das dezenas quando as unidades chegarem a dez.",
+               "text": "#### Somando com o Soroban\n\nToque nas contas para levá-las até a barra. Abaixo da barra, cada conta vale 1. Acima dela, a conta vale 5.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -930,7 +930,7 @@
          ],
          "text": [
             {
-               "text": "#### Na Rússia: Somando com o Schyoty\n\nO schyoty é um ábaco vertical no qual cada linha é um valor de posição. Para somar, mova as contas até que as linhas mostrem o total.\n\n#### O Jogo\n\nSome os dois números e mova as contas: comece escrevendo o primeiro número, depois adicione o segundo número e transporte 1 para a linha das dezenas. O schyoty é vertical: cada linha é um valor de posição e as contas deslizam horizontalmente pelos fios.",
+               "text": "#### Na Rússia: Somando com o Schyoty\n\nO **schyoty** é diferente: tem linhas, e não colunas, e não tem barra. As contas deslizam para os lados em fios.\n\nCada linha tem o seu lugar. Na linha das unidades, cada conta vale 1. Na linha logo acima, a das dezenas, cada conta vale 10.\n\nSó valem as contas que estão à esquerda. Quando as unidades chegam a dez, vai 1: levamos uma conta da linha das dezenas para a esquerda.\n\n#### O Jogo\n\nSão dois passos: primeiro mostre um número e depois some o outro.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -979,7 +979,7 @@
          ],
          "text": [
             {
-               "text": "#### Somando com o Schyoty\n\nSome os dois números no schyoty. Cada linha é um valor de posição: quando a linha das unidades chegar a dez, transporte 1 para a linha das dezenas acima.",
+               "text": "#### Somando com o Schyoty\n\nToque nas contas para levá-las para a esquerda. As unidades ficam na linha de baixo, e as dezenas, na linha logo acima.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -1028,7 +1028,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusão\n\nNesta aula revisamos diferentes formas de somar com ferramentas criadas por culturas de todo o mundo, reforçando como elas transportavam 1 quando a soma chegava a dez ou mais.",
+               "text": "#### Conclusão\n\nDemos a volta ao mundo outra vez, e agora somando!\n\n- Com os **ossos**, as pessoas só faziam mais marcas.\n- Com os **pontos e barras**, cinco pontos viram uma barra.\n- Com o **quipu**, os **números escritos**, a **yupana** e os **ábacos**, dez unidades viram 1 nas dezenas. É o vai-um!\n\nAs ferramentas são diferentes, mas o resultado é sempre o mesmo: 9 + 3 é 12 com qualquer uma delas.\n\nDe qual ferramenta você mais gostou? Você pode voltar e somar com ela de novo!",
                "source": null,
                "date_time": null,
                "isTable": false,

@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Calculi\n\nPrimeiro, leia o número proposto. Os marcadores abaixo da barra valem 1 e os de acima valem 5. Depois, mova os marcadores em direção à barra para representar o número no ábaco Calculi.",
+               "text": "#### Calculi\n\nForme no ábaco Calculi o número mostrado.\n\nCada marcador abaixo da barra vale 1. Cada marcador acima da barra vale 5. Mova os marcadores na direção da barra.",
                "source": null,
                "date_time": null,
                "isTable": false,

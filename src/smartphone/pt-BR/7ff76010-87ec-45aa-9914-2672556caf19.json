@@ -48,7 +48,7 @@
          ],
          "text": [
             {
-               "text": "#### Introdução\n\nSun Tzu (孙子) foi um estrategista chinês. Em *A Arte da Guerra*, ele apresenta cinco fatores para considerar antes de agir: a lei da moral, o paraíso, a terra, o comandante e o método e a disciplina.\n\nNesta aula, você usará esses cinco fatores como estratégia para aprender a soma. Cada fator tem sua própria tela.",
+               "text": "#### Introdução\n\nSun Tzu (孙子) foi um estrategista chinês: uma pessoa que pensa e faz um plano antes de agir. No livro *A Arte da Guerra*, ele apresenta cinco coisas em que devemos pensar primeiro:\n\n1. A lei da moral\n2. O paraíso\n3. A terra\n4. O comandante\n5. O método e a disciplina\n\nNão se preocupe, aqui não há guerra! Vamos usar essas cinco ideias como um plano para aprender a soma. Cada uma tem a sua página.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -97,7 +97,7 @@
          ],
          "text": [
             {
-               "text": "#### A lei da moral\n\nNão pare após um único exercício. Para reforçar o que você aprendeu, pratique até se sentir mais confortável e distribua a prática por vários dias.",
+               "text": "#### A lei da moral\n\nAqui, moral é a vontade de continuar.\n\nUm exercício é só o começo. Faça mais um, e depois outro, até a soma ficar mais fácil para você.\n\nNão é preciso fazer tudo hoje! Pratique um pouco hoje, um pouco amanhã e um pouco nos outros dias.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -146,7 +146,7 @@
          ],
          "text": [
             {
-               "text": "#### Paraíso\n\nUse o seu corpo como ferramenta natural de contagem. Toda vez que somar um número a outro, verifique se o resultado cabe nos seus dedos ou se vai além deles.\n\nDepois, procure a mesma soma em outros lugares: a mesma ideia aparece em toda parte.",
+               "text": "#### Paraíso\n\nVocê sempre tem com você uma ferramenta de contar: o seu próprio corpo!\n\nCada vez que somar dois números, veja: o resultado cabe nos seus dez dedos ou passa deles? Por exemplo, 4 + 3 cabe, mas 8 + 5 passa.\n\nDepois, procure somas ao seu redor: brinquedos, frutas, os degraus de uma escada. A mesma ideia aparece em toda parte!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -195,7 +195,7 @@
          ],
          "text": [
             {
-               "text": "#### Terra\n\nEm toda soma, os quadrados representam os dígitos. Quando uma coluna transporta 1, surgem quadrados extras fora do grupo de dez.\n\nAntes de somar dois dígitos, pergunte-se: o segundo dígito é igual ou maior que o complemento do primeiro?\n\n- Sim: a coluna transporta 1.\n- Não: a soma fica abaixo de dez.",
+               "text": "#### Terra\n\nA terra é o lugar onde agimos. Aqui, é a própria soma, desenhada com quadrados: cada quadrado vale 1.\n\nDez quadrados formam um grupo, e esse grupo vira o 1 que vai para a próxima coluna. Os quadrados extras ficam fora do grupo.\n\nAntes de somar, pense no **complemento** do primeiro dígito: quanto falta para chegar a 10. O segundo dígito é igual ou maior que ele?\n\n- Sim: vai 1 para a próxima coluna. Em 7 + 5, faltam 3, e 5 é maior que 3.\n- Não: a soma fica abaixo de dez. Em 7 + 2, faltam 3, e 2 é menor que 3.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -244,7 +244,7 @@
          ],
          "text": [
             {
-               "text": "#### O comandante\n\nComo comandante do seu aprendizado:\n\n- Seja benevolente: ajude-se a si mesmo e ajude quem ainda não entendeu a soma.\n- Seja honesto: não deixe que a confiança faça você subestimar ou superestimar a tarefa.\n- Respeite-se: a matemática pode ser entendida de diferentes maneiras. Encontre a que funciona para você e siga-a — nós ajudaremos você a encontrar o seu caminho.\n- Use a sua sabedoria: identifique as suas fraquezas, treine-as e transforme-as em forças.\n- Use a sua sinceridade: veja onde você precisa melhorar e não crie barreiras por causa das dificuldades.",
+               "text": "#### O comandante\n\nUm comandante guia os outros. Aqui, quem comanda é você, e você guia o seu próprio aprendizado:\n\n- **Tenha bondade**: ajude a si e ajude quem ainda não entendeu a soma.\n- **Tenha honestidade**: antes de começar, não pense que a tarefa é mais fácil ou mais difícil do que é.\n- **Tenha respeito por si**: há jeitos diferentes de entender a matemática. Encontre o seu, e nós vamos ajudar.\n- **Tenha sabedoria**: perceba o que ainda é difícil para você e pratique até fazer bem.\n- **Tenha sinceridade**: veja onde pode melhorar e não desista quando for difícil.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -293,7 +293,7 @@
          ],
          "text": [
             {
-               "text": "#### Método e disciplina\n\nReserve um tempo para treinar todos os dias e respeite o seu descanso.",
+               "text": "#### Método e disciplina\n\n**Método** é ter um jeito de fazer as coisas. **Disciplina** é seguir esse jeito, mesmo nos dias em que não temos vontade.\n\nEscolha uma hora para praticar todos os dias. Pode ser pouco tempo!\n\nE respeite o seu descanso: descansar também faz parte do plano.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -342,7 +342,7 @@
          ],
          "text": [
             {
-               "text": "#### O que vem a seguir\n\nVocê aprendeu os cinco fatores de Sun Tzu: a lei da moral, o paraíso, a terra, o comandante e o método e a disciplina.\n\nNas próximas aulas, você usará esses fatores como estratégia para aprender a soma e outras operações matemáticas.",
+               "text": "#### O que vem a seguir\n\nAgora você conhece as cinco ideias de Sun Tzu e sabe como cada uma ajuda você a aprender:\n\n- **A lei da moral**: continue praticando.\n- **O paraíso**: use os dedos e olhe ao seu redor.\n- **A terra**: pense no complemento antes de somar.\n- **O comandante**: guie o seu próprio aprendizado.\n- **O método e a disciplina**: pratique todos os dias e descanse.\n\nNas próximas aulas, você vai usá-las para aprender a soma e outras contas.",
                "source": [],
                "date_time": null,
                "isTable": false,

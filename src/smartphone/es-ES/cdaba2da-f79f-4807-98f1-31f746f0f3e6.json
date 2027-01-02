@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Escribiendo en el Suanpan\n\nEste es el primero de una serie de textos sobre cómo usar el Suanpan (算盤). Aquí representaremos números del 0 al 9; en los próximos textos lo usaremos de forma más amplia. Por ahora, solo trabajamos con la primera columna de la derecha.\n\nLos marcadores superiores (rojo) valen 5 cada uno; los inferiores (azul) valen 1 cada uno. Coloca los valores que se piden en el cuadro amarillo, cerca del cuadro \"Valor\".",
+               "text": "#### Escribiendo en el Suanpan\n\nVamos a escribir los números del 0 al 9 en el Suanpan (算盤). Usa solo la primera columna de la derecha.\n\nCada marcador rojo, encima de la barra, vale 5. Cada marcador azul, debajo de la barra, vale 1.\n\nForma el número que aparece en el cuadro amarillo.",
                "source": null,
                "date_time": null,
                "isTable": false,

@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### El Llevar en la Adición\n\nImagina que estás contando con los dedos. Levantas un dedo a la vez: 1, 2, 3... hasta 9. Pero ¿qué pasa cuando necesitas contar uno más? ¡No te quedan dedos en esa mano!\n\nEn el sistema decimal, ocurre lo mismo. Contamos hasta el nueve (9)—el dígito más alto. Luego volvemos al cero (0) y sumamos uno al dígito de la izquierda. Esta es la idea básica del **llevar**.",
+               "text": "#### El Llevar en la Adición\n\nPara escribir los números, usamos solo diez símbolos: 0, 1, 2, 3, 4, 5, 6, 7, 8 y 9. Se llaman **dígitos**.\n\nCuenta conmigo: 6, 7, 8, 9... ¿y ahora? ¡Se acabaron los dígitos! Entonces volvemos al 0 y escribimos un 1 a su izquierda: **10**. Ese 1 quiere decir un grupo de diez.\n\nEsta manera de escribir los números se llama **sistema decimal**. Y pasar el 1 a la izquierda se llama **llevar**. ¡Veamos cómo funciona!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -85,7 +85,7 @@
          ],
          "text": [
             {
-               "text": "#### Sumando 1 a 9\n\nVeamos qué pasa cuando sumamos 1 a 9 usando el formato vertical:\n\n```\n   1 \n    9\n+   1\n_____\n   10\n```\n\nEl resultado es 10. Pero miremos con atención—el número 1 parece que solo \"baja\" al resultado. ¿Será que eso fue lo que realmente pasó? Miremos más de cerca.",
+               "text": "#### Sumando 1 a 9\n\nVamos a sumar 9 + 1. Escribimos un número debajo del otro, y el resultado va debajo de la línea:\n\n```\n   1 \n    9\n+   1\n_____\n   10\n```\n\nEl resultado es 10. Ahora mira la columna de la izquierda. Los números que sumamos, 9 y 1, no tienen nada ahí, pero el resultado tiene un 1.\n\n¿De dónde vino ese 1? Miremos más de cerca.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -134,7 +134,7 @@
          ],
          "text": [
             {
-               "text": "#### El Cero Oculto\n\nAquí va un secreto: todo número tiene ceros invisibles a su izquierda. El número 9 es en realidad 09, y 1 es en realidad 01. Solo que no los escribimos porque no cambian el valor.\n\nReescribamos el cálculo con los ceros ocultos mostrados:\n\n```\n   1 \n   09\n+  01\n_____\n   10\n```\n\n¡Ahora podemos ver lo que realmente ocurre! Cuando sumamos 9 + 1, el resultado es 10. Como cada posición solo puede tener un dígito (del 0 al 9), el valor extra no cabe en la columna de las unidades. Así que **pasa a la siguiente columna a la izquierda**—la columna de las decenas. ¡Esa es la acción del llevar!",
+               "text": "#### El Cero Oculto\n\nAquí va un secreto: todo número tiene ceros ocultos a su izquierda. 9 es lo mismo que 09, y 1 es lo mismo que 01. No escribimos esos ceros porque no cambian el valor.\n\nEsta vez, vamos a escribirlos:\n\n```\n   1 \n   09\n+  01\n_____\n   10\n```\n\nLa columna de la derecha es la de las **unidades**: lo que contamos de uno en uno. La columna de la izquierda es la de las **decenas**: los grupos de diez.\n\n9 + 1 son diez unidades. ¡Pero en cada columna solo cabe un dígito! Entonces las diez unidades se convierten en 1 grupo de diez, y ese 1 **pasa a la columna de la izquierda**. ¡Eso es llevar!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -158,7 +158,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nCuando sumamos 9 + 1 y obtenemos 10, ¿el valor extra pasa a la siguiente columna a la izquierda?",
+               "text": "#### Pensando\n\nCuando sumamos 9 + 1, tenemos diez unidades, y se convierten en 1 grupo de diez.\n\n¿Ese 1 pasa a la columna de la izquierda?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -219,7 +219,7 @@
          ],
          "text": [
             {
-               "text": "#### La Identidad Aditiva\n\nEn el cálculo anterior, usamos una regla matemática importante sin decir su nombre. Detengámonos a mirarla más de cerca.\n\nUn **axioma** es una regla básica que aceptamos como verdadera sin necesidad de demostración. Aquí está uno de los axiomas más fundamentales de la adición:\n\n*Existe un número, el cero (0), que al sumarlo a cualquier número **a**, el resultado es **a**: a + 0 = a*\n\nEsto se llama **identidad aditiva**. Piénsalo así: si tienes 5 manzanas y alguien te da 0 manzanas, sigues teniendo 5 manzanas. El cero no cambia nada cuando sumamos.",
+               "text": "#### La Identidad Aditiva\n\nEn la columna de las decenas, sumamos ceros:\n\n**1 + 0 + 0 = 1**\n\n¡Los ceros no cambiaron nada! Esto siempre ocurre, y esta regla tiene un nombre.\n\nUn **axioma** es una regla básica que aceptamos como verdadera sin tener que demostrarla. Este es un axioma de la adición: cuando sumamos cero a cualquier número, el resultado es ese mismo número.\n\n**a + 0 = a**\n\nLa letra **a** puede ser cualquier número. Esta regla se llama **identidad aditiva**.\n\nPor ejemplo: tienes 5 manzanas y alguien te da 0 manzanas. ¡Sigues teniendo 5 manzanas!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -256,7 +256,7 @@
          ],
          "text": [
             {
-               "text": "#### Cero en Nuestras Manos\n\nPodemos mostrar la identidad aditiva con las manos. La mano izquierda tiene todos los dedos abajo—ese es nuestro cero. La mano derecha muestra los números del 1 al 5 en cada dedo. Cuando sumamos cero (mano izquierda) a cualquier número (mano derecha), el resultado es solo el número en la mano derecha.",
+               "text": "#### Cero en Nuestras Manos\n\nVeamos la identidad aditiva con las manos. La mano izquierda no tiene números: es nuestro cero. La mano derecha tiene los números del 1 al 5, uno en cada dedo.\n\nElige un número de la mano derecha y suma el cero de la mano izquierda. ¿Qué cambió? ¡Nada! El resultado es el número que elegiste.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -302,7 +302,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn esta clase, descubrimos cómo funciona el llevar en la adición. Cuando 9 + 1 = 10, el valor extra no desaparece—pasa a la siguiente columna. ¡Esa es la acción del llevar!\n\nTambién aprendimos sobre la **identidad aditiva**: cualquier número sumado a cero es igual a sí mismo. Esta regla simple es uno de los bloques de construcción de todas las matemáticas.\n\nAl igual que aprender a caminar, hemos dado nuestros primeros pasos para entender cómo se conectan los números. Cada +1 es un pequeño paso adelante. En la próxima clase, seguiremos dando pasos más grandes.",
+               "text": "#### Conclusión\n\nEn esta clase, aprendimos dos cosas:\n\n- **Llevar**: cuando una columna llega a diez, esos diez se convierten en 1 grupo, y ese 1 pasa a la columna de la izquierda. Por eso 9 + 1 = 10.\n- **Identidad aditiva**: cualquier número más cero es ese mismo número. Por ejemplo, 5 + 0 = 5.\n\n¡Estas dos ideas te ayudarán en todas las sumas, incluso en las grandes!\n\nEn la próxima clase, descubriremos si el orden de los números cambia el resultado.",
                "source": [],
                "date_time": null,
                "isTable": false,

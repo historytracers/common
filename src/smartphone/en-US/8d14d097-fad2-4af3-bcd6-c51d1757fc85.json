@@ -1,5 +1,5 @@
 {
-   "title": "Number Family (Part 1)",
+   "title": "Family (Part 1)",
    "index": "FirstStepsScreen",
    "sources": [
       "8d14d097-fad2-4af3-bcd6-c51d1757fc85"
@@ -22,7 +22,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Families and Numbers\n\nWhen we talk about our families, we might think that numbers are only used to count people in them. But this is not the only way we can use numbers with families.\n\nIn this lesson, we will learn how families can be used to help us understand numbers.",
+               "text": "#### Families and Numbers\n\nWe can use numbers to count the people in our family. But families can also help us understand numbers.\n\nIn this lesson, we will see how.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -58,7 +58,7 @@
          ],
          "text": [
             {
-               "text": "#### Thinking\n\nThe first relationship between families and numbers is found in the order of numbers.\n\nIs it possible for a child to be born before their parents?",
+               "text": "#### Thinking\n\nIn a family, there is an order: some people are born before others.\n\nCan a child be born before their parents?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -72,7 +72,7 @@
          "prev": "",
          "jumpTo": "",
          "answer": "no",
-         "score": 1
+         "score": 2
       },
       {
          "id": "d50b202e-78b9-4c78-8cfa-ea64eafebf2a",
@@ -106,7 +106,7 @@
          ],
          "text": [
             {
-               "text": "#### Always in Order\n\nJust as a mother is born before a child, numbers also follow an order. When counting, each order goes from zero to nine (0, 1, 2, 3, 4, 5, 6, 7, 8, 9).\n\nThis is not the only relationship between families and numbers. Let us look at the figure below:",
+               "text": "#### Always in Order\n\nParents are always born before their children. Numbers also follow an order. When we count, we go from zero to nine: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.\n\nThe picture below shows a very old stone altar. On it, there are kings from a city, one after another, in order.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -172,7 +172,7 @@
          ],
          "text": [
             {
-               "text": "#### Reading the Altar\n\nThe Copán altar contains generations of a family that ruled the city of Copán, Honduras. In this altar, the generations are placed side by side, that is, in sequence.\n\nNumbers are also handled in sequence and are connected like a family. Let us see:\n\nFrom the time a baby is born until becoming a parent, they have the first part of their life, which corresponds to the numbers from zero to nine. This period is also known as the period of units, when they are not responsible for others.\n\nFrom the moment we become parents (father or mother), we are no longer alone. We start having responsibility toward someone, which means we have one more generation - or numerical order, the tens - while our baby becomes the unit we once were.",
+               "text": "#### Reading the Altar\n\nThe altar is in Copán, Honduras. The kings are side by side, from the first to the last.\n\nNumbers are also organized like a family, with children and parents:\n- The **units** are like the children. They go from 0 to 9.\n- The **tens** are like the parents. One ten is a group of ten units.\n\nIn the number 25, the 2 shows the tens and the 5 shows the units.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -195,7 +195,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Continuity\n\nWhen we have a new generation, our counting is the same as when we were only units, that is, from 0 to 9. But, because we went through the zero phase when we were only units, once we have a child, we already start from 1.\n\nThis is not the only change. From now on, we see the child's units phase differently. In this way, each time a child changes from one number to another, as parents, it is as if we had gone through all the numbers from 0 to 9.",
+               "text": "#### Continuity\n\nWhat happens after 9? There is no other digit to use. So we make a group of ten: the tens start with 1, and the units go back to 0. This is the number 10.\n\nThen the units grow again: 11, 12, 13... up to 19. After that, the tens change to 2, and we have 20.\n\nEach time the tens grow by one, the units go through all the digits from 0 to 9.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -231,7 +231,7 @@
          ],
          "text": [
             {
-               "text": "#### Stages\n\nIn other words, our life can be understood as the following table:",
+               "text": "#### Stages\n\nThis table shows the numbers from 0 to 99. In each row, the ten stays the same, and the units go from 0 to 9.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -276,7 +276,7 @@
          ],
          "text": [
             {
-               "text": "#### Rule\n\nNote that, on the previous screen, we never moved to the next stage of life before the units reached 9.\n\nTherefore, we can conclude that it is only possible to move to the next ten - the parents' stages of life - when the units reach the number 9.",
+               "text": "#### Rule\n\nOn the previous screen, we only moved to the next row after the units reached 9.\n\nThis is the rule: after 9, the units go back to 0, and the tens grow by one. For example, after 29 comes 30.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -299,7 +299,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusion\n\nIn this lesson, we learned how numbers and families are connected to each other and follow an order.\n\nFurthermore, we explored the relationship between parents and children by seeing that parents understand their children's lives better than children understand their own lives.\n\nAnd all of this is just the beginning. We will continue to explore our understanding of life and numbers in the coming lessons.",
+               "text": "#### Conclusion\n\nIn this lesson, we learned that numbers follow an order, like families. The units are like the children, and the tens are like the parents.\n\nThis is just the beginning. In the next lessons, we will meet more members of this family!",
                "source": [],
                "date_time": null,
                "isTable": false,

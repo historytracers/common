@@ -1,5 +1,5 @@
 {
-   "title": "História do Ábaco",
+   "title": "História dos Ábacos",
    "index": "AbacusScreen",
    "sources": [
       "716d6fe5-78cc-4fef-85da-11daff12399d",
@@ -26,7 +26,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Introdução\n\nExistem ferramentas criadas por um povo e depois adaptadas por outros. Nesses casos, a relação entre elas fica clara quando as comparamos.\n\nExistem também ferramentas muito parecidas, mas não temos certeza de que uma tenha inspirado a outra.\n\nPor fim, há o caso de povos distantes que chegam à mesma conclusão, de forma independente.\n\nEsses três cenários se aplicam ao ábaco, que começamos a estudar nesta aula.",
+               "text": "#### Introdução\n\nUm **ábaco** é uma ferramenta para contar. Ele tem pequenas peças, chamadas marcadores, que movemos para mostrar os números.\n\nÀs vezes, um povo aprendeu sobre o ábaco com outro. Outras vezes, povos que viviam longe podem ter tido ideias parecidas.\n\nNesta aula, vamos conhecer alguns desses ábacos.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -75,7 +75,7 @@
          ],
          "text": [
             {
-               "text": "#### Suanpan (算盤)\n\nDa China (Zhōngguó, 中國) vem o primeiro ábaco que vamos estudar, o Suanpan (算盤).\n\nEle tem dois marcadores na parte de cima, que representam o valor 5. Essa região do ábaco também é chamada de Céu.\n\nNa parte de baixo, outros cinco marcadores representam o valor 1. Essa região é chamada de Terra.\n\nPara representar um número, movemos os marcadores na direção da barra.",
+               "text": "#### Suanpan (算盤)\n\nO Suanpan (算盤) é um ábaco da China. Uma barra o divide em duas partes:\n- Acima da barra, no Céu, cada coluna tem 2 marcadores. Cada um vale 5.\n- Abaixo da barra, na Terra, cada coluna tem 5 marcadores. Cada um vale 1.\n\nPara mostrar um número, movemos os marcadores na direção da barra.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -133,7 +133,7 @@
          ],
          "text": [
             {
-               "text": "#### Soroban (算盤)\n\nDo Japão (Nippon-koku ou Nihon-koku, 日本国) vem o Soroban (算盤), que chegou ao país vindo da China (Zhōngguó, 中國).\n\nEle tem pequenas diferenças em relação ao Suanpan (算盤): apenas um marcador na parte de cima e quatro na parte de baixo. Ainda assim, representamos os números da mesma forma: movendo os marcadores na direção da barra.",
+               "text": "#### Soroban (算盤)\n\nO Soroban (算盤) é um ábaco do Japão. Ele veio do ábaco chinês, mas tem menos marcadores:\n- Acima da barra, 1 marcador que vale 5.\n- Abaixo da barra, 4 marcadores que valem 1 cada.\n\nTambém mostramos os números movendo os marcadores na direção da barra.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -179,7 +179,7 @@
          ],
          "text": [
             {
-               "text": "#### Pensando\n\nO Suanpan (算盤) e o Soroban (算盤) usam os mesmos caracteres com sons diferentes?",
+               "text": "#### Pensando\n\nVeja os dois nomes: Suanpan (算盤) e Soroban (算盤).\n\nEles são escritos com os mesmos caracteres, mas falados com sons diferentes?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -203,7 +203,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### A Mesma Ideia, Marcadores Diferentes\n\nAs duas ferramentas seguem a mesma lógica de movimentos e usam os mesmos caracteres (算盤).\n\nA diferença básica entre elas é o número de marcadores.",
+               "text": "#### A Mesma Ideia, Marcadores Diferentes\n\nSim! A escrita japonesa usa muitos caracteres que vieram da China. Por isso, 算盤 é falado de dois jeitos.\n\nOs dois ábacos também funcionam do mesmo jeito. O que muda é o número de marcadores.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -239,6 +239,18 @@
             },
             {
                "type": 1,
+               "uuid": "f96b12ad-f25e-555d-b7cb-21f6d6af20c1",
+               "text": "Sokolov, V. et al. (2022)",
+               "page": "https://doi.org/10.1177/10323732221132005",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2022",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "1aad8822-1ace-45fd-954e-833799836d1a",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=1aad8822-1ace-45fd-954e-833799836d1a",
@@ -252,7 +264,7 @@
          ],
          "text": [
             {
-               "text": "#### Schyoty (счёты)\n\nExiste um terceiro tipo de ábaco na Ásia, desenvolvido na Rússia. Seu nome é Schyoty (счёты).\n\nEsse ábaco segue a mesma lógica dos outros: um número é representado pelo movimento das contas. Porém, nada separa as contas e todas valem 1.\n\nEle pode ter sido inspirado nos vizinhos do país, mas não é possível afirmar com certeza.",
+               "text": "#### Schyoty (счёты)\n\nO Schyoty (счёты) é um ábaco da Rússia, criado no século 16. Ele não tem barra. Em cada linha, todas as contas têm o mesmo valor.\n\nMostramos um número movendo as contas para a esquerda. Os pesquisadores ainda discutem se a ideia veio de outros povos.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -297,6 +309,18 @@
             },
             {
                "type": 1,
+               "uuid": "8c58222d-5486-58ce-a468-0af972e4897f",
+               "text": "Dasen, V., & Gavin, J. (2022)",
+               "page": "https://doi.org/10.2478/bgs-2022-0009",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2022",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "1aacf33a-fb94-4535-a66f-3997087fa404",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=1aacf33a-fb94-4535-a66f-3997087fa404",
@@ -310,7 +334,7 @@
          ],
          "text": [
             {
-               "text": "#### E a Europa?\n\nNa Europa, provavelmente de forma totalmente independente da Ásia, primeiro os gregos e depois os romanos usaram uma ferramenta que hoje chamamos de Calculi. Ela lembra muito o Soroban (算盤) que aprendemos no Japão (Nippon-koku ou Nihon-koku, 日本国).\n\nA forma de trabalhar com o Calculi é análoga à do Soroban (算盤), mas representamos os números de maneira diferente:",
+               "text": "#### E a Europa?\n\nOs antigos gregos e, depois, os romanos também usavam ábacos. Aqui, chamamos o ábaco romano de **Calculi**, que quer dizer \"pedrinhas\" em latim, a língua dos romanos.\n\nEle se parece com o Soroban (算盤). O marcador acima da barra vale 5, e cada marcador abaixo dela vale 1.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -343,7 +367,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusão\n\nNesta aula, aprendemos sobre ferramentas numéricas criadas na Europa e na Ásia. O fato de não mencionarmos outros continentes não significa que seus povos não tenham criado as próprias ferramentas. Elas não aparecem aqui porque não são exatamente ábacos como os que estudamos.\n\nNas próximas aulas, vamos aprender a usar esses ábacos.",
+               "text": "#### Conclusão\n\nNesta aula, conhecemos ábacos da China, do Japão, da Rússia e de Roma. Outros povos criaram outras ferramentas para contar, como o quipu e a Yupana.\n\nNas próximas aulas, vamos aprender a usar esses ábacos.",
                "source": [],
                "date_time": null,
                "isTable": false,

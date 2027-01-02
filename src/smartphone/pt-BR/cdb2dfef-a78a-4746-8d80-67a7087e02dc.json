@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introdução\n\nAté agora, sempre usamos o mesmo grupo de números. Por isso, podemos pensar que a nossa forma de contar é a única que existe e que a humanidade nunca criou outro tipo de sistema numérico.\n\nNesta aula, vamos começar a estudar outros sistemas de contagem criados pela humanidade que já não são usados hoje.",
+               "text": "#### Introdução\n\nNós sempre usamos os mesmos números: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. Mas as pessoas criaram outros jeitos de contar ao redor do mundo.\n\nNesta aula, vamos começar a conhecer alguns deles.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -97,7 +97,7 @@
          ],
          "text": [
             {
-               "text": "#### Um dos Primeiros\n\nAo escavar o sítio arqueológico de Caral, no Peru, os pesquisadores encontraram o que pode ser um dos mais antigos sistemas de contagem criados pela humanidade: os quipus.",
+               "text": "#### Um dos Primeiros\n\nCaral é uma cidade muito antiga no Peru. Quando os pesquisadores escavaram lá, encontraram o que pode ser uma das ferramentas mais antigas para registrar números: o **quipu**, feito de cordões e nós.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -163,11 +163,23 @@
                   "month": "05",
                   "day": "08"
                }
+            },
+            {
+               "type": 1,
+               "uuid": "12635d57-a14e-5330-8eaf-761c6b1fbd0f",
+               "text": "Urton, G., & Brezine, C. J. (2005)",
+               "page": "https://doi.org/10.1126/science.1113426",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2005",
+                  "month": "",
+                  "day": ""
+               }
             }
          ],
          "text": [
             {
-               "text": "#### Como Funciona?\n\nUm quipu tem um cordão horizontal principal. Dele pendem cordões verticais com nós que representam números.\n\nAlém dos números, os quipus também usavam cores. Isso permitia que os quipucamayocs registrassem informações ainda mais precisas.\n\nEm nossas aulas, vamos representar os nós dos quipus com círculos.",
+               "text": "#### Como Funciona?\n\nUm quipu tem um cordão principal. Outros cordões ficam pendurados nele, e os nós mostram os números. As cores dos cordões também registravam informações.\n\nAs pessoas que faziam e liam os quipus se chamavam **quipucamayocs**.\n\nEm nossas aulas, desenhamos cada nó como um círculo.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -225,7 +237,7 @@
          ],
          "text": [
             {
-               "text": "#### Números Pequenos\n\nPara números entre 1 e 9, basta contar quantos nós há no cordão. Cada nó representa uma unidade.\n\nQuando um cordão não tem nós, ele representa o número zero.",
+               "text": "#### Números Pequenos\n\nPara os números de 1 a 9, basta contar os nós do cordão. Cada nó vale um.\n\nUm cordão sem nós mostra que não há nada para contar.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -295,7 +307,7 @@
          ],
          "text": [
             {
-               "text": "#### Números Grandes\n\nPara números maiores, os quipucamayocs usavam níveis de nós. Nos dois quipus abaixo, representamos os números 12 e 21.\n\nObserve que os quipus estão alinhados: as unidades são sempre os nós de baixo, e as dezenas são o próximo grupo acima.",
+               "text": "#### Números Grandes\n\nPara números maiores, os nós ficam em grupos. O grupo de baixo mostra as unidades. O grupo acima dele mostra as dezenas.\n\nVeja os dois quipus abaixo. Eles mostram 12 e 21.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -328,7 +340,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nUm quipu registra números usando nós colocados em ordens diferentes.\n\n**Um quipu pode representar qualquer número?**",
+               "text": "#### Pensando\n\nEm um quipu, sempre podemos colocar mais um grupo de nós acima: unidades, dezenas, centenas, milhares...\n\n**Um quipu pode mostrar números muito grandes?**",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -389,7 +401,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusão\n\nNesta aula, aprendemos sobre o quipu, um sistema numérico decimal que foi usado nos Andes, possivelmente por milhares de anos.\n\nAssim como os números que usamos todos os dias, um quipu pode representar qualquer número. Mas, em vez de acrescentar dígitos à esquerda, os quipucamayocs continuavam acrescentando nós para cima.",
+               "text": "#### Conclusão\n\nNesta aula, aprendemos que o quipu mostra números com nós. Ele foi usado nos Andes, as grandes montanhas da América do Sul, talvez por milhares de anos.\n\nQuando os nossos números crescem, colocamos algarismos à esquerda. No quipu, colocamos nós mais acima.",
                "source": null,
                "date_time": null,
                "isTable": false,
