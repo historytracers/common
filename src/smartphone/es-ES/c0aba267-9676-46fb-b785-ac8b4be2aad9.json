@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Ejercicio de práctica\n\nLeer sobre la suma ayuda, pero practicar es esencial para comprenderla de verdad. A continuación hay una suma escrita en vertical, columna por columna, desde las unidades hasta las centenas.\n\nLos valores se comprueban a medida que escribes. Si un dígito es incorrecto, los cuadrados se colorean según el número escrito, y una pista te recuerda el complemento. Si la suma acarrea, se colorean los cuadrados más allá del grupo de diez, mostrando el dígito que queda en la columna. Cuando los dos valores son correctos, los cuadrados se llenan, aparece una felicitación y se muestra el botón que pasa a la siguiente columna.\n\nAntes de escribir, observa el complemento del valor que ya está en la columna: el complemento indica cuántos cuadrados faltan para llegar a diez. Si el dígito inferior es al menos el complemento, la suma llega a diez y se acarrea 1 al siguiente orden; los cuadrados que quedan fuera del grupo de diez son el dígito que queda en la columna.\n\nAl terminar el cálculo, podrás pasar al siguiente problema haciendo clic en el botón de abajo.",
+               "text": "#### Practicando Suma con Valores Escritos\n\n¡Ahora tú escribes los números! Suma una columna a la vez, empezando por las unidades, y escribe debajo de la línea el dígito que se queda en la columna. Si la suma llega a diez, escribe también 1 en la casilla de arriba: es el 1 que llevamos a la siguiente columna.\n\nMira un ejemplo: 7 + 5. El complemento de 7 es 3, porque faltan 3 para llegar a diez. Tenemos 5, así que llegamos a diez y sobran 2. Escribimos 2 y llevamos 1: 7 + 5 = 12.\n\nLa aplicación comprueba cada número mientras escribes. Los cuadrados de abajo muestran la suma con colores. Si algo está mal, aparece una pista y puedes intentarlo otra vez. Cuando todo está bien, aparece el botón para la siguiente columna.\n\nAl final de cada suma, puedes intentar otra.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### Practicando Suma con Valores Escritos\n\nEn cada columna, suma el dígito inferior del segundo número al valor que ya está en la columna. Escribe en la fila del resultado el dígito que queda en la columna y, si la suma llega a diez, escribe 1 en la casilla del acarreo sobre la siguiente orden. Antes de escribir, observa el complemento del valor que ya está en la columna: si el dígito inferior es al menos el complemento, la suma llega a diez y se acarrea 1 al siguiente orden; los cuadrados que quedan fuera del grupo de diez son el dígito que queda en la columna.",
+               "text": "#### Practicando Suma con Valores Escritos\n\nSuma una columna a la vez, empezando por las unidades. Escribe debajo de la línea el dígito que se queda en la columna. Si la suma llega a diez, escribe también 1 en la casilla de arriba: es el 1 que llevamos a la siguiente columna.",
                "source": [],
                "date_time": null,
                "isTable": false,

@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Vai um ou não vai?\n\nEm cada nível, a pergunta é a mesma: esta coluna leva 1 para a ordem seguinte? O jogo avança sempre coluna por coluna, começando pelas unidades.\n\nPara responder, siga três passos:\n\n1. **O valor que a coluna já tem.** Some o dígito do número de cima com o 1 que veio da coluna da direita, se houver. O jogo mostra esse total.\n2. **O complemento até 10.** Veja quanto falta para chegar a 10. Essa quantidade é o complemento.\n3. **O dígito que estamos somando.** Se for menor que o complemento, o total fica abaixo de 10 e a coluna não leva nada. Se for igual ou maior que o complemento, o total alcança 10 e a coluna leva 1 para a coluna seguinte.",
+               "text": "#### Vai um ou não vai?\n\nNeste jogo, você verá somas de dois números, um embaixo do outro. Resolvemos uma coluna de cada vez, começando pelas unidades, à direita. Em cada coluna, a pergunta é a mesma: vai 1 para a próxima coluna?\n\nTrês passos para achar a resposta:\n\n1. **Olhe o dígito de cima.** Se veio 1 da coluna da direita, some-o também. Por exemplo, 6 e o 1 que veio são 7.\n2. **Ache o complemento até 10.** Quanto falta para chegar a 10? Para 7, faltam 3: o complemento é 3.\n3. **Compare com o dígito de baixo.** Se o dígito de baixo for menor que o complemento, a soma fica abaixo de 10: não vai 1. Se for igual ou maior, a soma chega a 10: vai 1.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### O Jogo\n\nEscolha **Vai um** ou **Não vai um** na coluna destacada. O jogo explica o motivo e mostra o complemento até 10.",
+               "text": "#### Vai um ou não vai?\n\nOlhe a coluna amarela e some os dígitos dela. Se a soma for 10 ou mais, toque em **Vai um**. Se for 9 ou menos, toque em **Não vai um**.",
                "source": [],
                "date_time": null,
                "isTable": false,

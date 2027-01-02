@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Ejercicio de práctica\n\nLeer sobre la suma ayuda, pero la práctica es esencial para una comprensión real. A continuación se muestra una suma escrita en vertical, columna por columna, desde las unidades hasta las centenas. En cada columna:\n\n1. Los cuadrados azul claro muestran el dígito que ya está en la columna.\n2. Usa el botón hacia arriba para añadir un cuadrado y el botón hacia abajo para quitar uno, hasta que los cuadrados amarillo claro coincidan con el dígito inferior del segundo número.\n3. Cuando la cuenta llegue a diez cuadrados, esos diez se agrupan y se convierten en el 1 que se acarrea al siguiente orden.\n\nAntes de hacer clic en los botones, observa el complemento del valor que ya está en la columna: el complemento indica cuántos cuadrados faltan para llegar a diez. Después, asocia los cuadrados con el resultado — el grupo de diez se convierte en el 1 que se acarrea al siguiente orden, y los cuadrados que quedan fuera del grupo son el dígito que permanece en la columna.\n\nAl terminar el cálculo, recibirás una medalla (🥇) y podrás pasar al siguiente problema haciendo clic en el botón de abajo.",
+               "text": "#### Practicando Suma\n\nLeer ayuda, ¡pero aprendemos de verdad practicando! Vas a sumar dos números, una columna a la vez: primero las unidades, después las decenas, después las centenas. En cada columna:\n\n1. Los cuadrados azul claro muestran el dígito de arriba, más el 1 que vino de la columna de la derecha, si lo hay.\n2. ¡Los cuadrados amarillo claro son tuyos! Toca la flecha hacia arriba para sumar uno y la flecha hacia abajo para quitar uno, hasta tener tantos como el dígito de abajo.\n3. Cuando hay diez cuadrados, se convierten en un grupo: es el 1 que llevamos a la siguiente columna. Los cuadrados fuera del grupo se quedan en la columna.\n\nConsejo: antes de tocar, piensa en el complemento. ¿Cuántos cuadrados faltan para llegar a diez?\n\nAl final de cada suma, ¡ganas una medalla (🥇) y puedes intentar otra!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### Practicando Suma\n\nResuelve la suma columna por columna, empezando por las unidades. En cada columna, usa los botones para sumar o quitar cuadrados hasta que los cuadrados amarillo claro coincidan con el dígito inferior del segundo número. Cuando la cuenta llegue a diez cuadrados, esos diez se convierten en el 1 que se acarrea al siguiente orden.",
+               "text": "#### Practicando Suma\n\nSuma una columna a la vez, empezando por las unidades. Toca las flechas para sumar o quitar cuadrados amarillo claro, hasta tener tantos como el dígito de abajo. Diez cuadrados se convierten en un grupo: es el 1 que llevamos a la siguiente columna.",
                "source": [],
                "date_time": null,
                "isTable": false,

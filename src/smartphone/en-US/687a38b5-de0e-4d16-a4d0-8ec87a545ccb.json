@@ -60,7 +60,7 @@
              ],
              "text": [
                 {
-                   "text": "#### The Order of Addition\n\nIn the previous lesson, we learned to **walk** among the numbers. Each step added 1, and we discovered that any number added to 0 stays the same: that is the **Additive Identity**.\n\nIn this text, we will explore in more depth the order in which we perform the addition of two numbers.",
+                   "text": "#### The Order of Addition\n\nWe have already learned to **walk** among the numbers: each step adds 1. We also learned the **additive identity**: adding 0 does not change anything.\n\nNow think about getting dressed. First the socks, then the shoes. If you change the order, it goes wrong! Sometimes, the order matters.\n\nAnd in an addition? If we change the order of the numbers, does the result change? That is what we will find out in this class.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -109,7 +109,7 @@
          ],
          "text": [
             {
-               "text": "#### Where Do We Stand?\n\nThink of the number axis as a road with signs from 0 to 9. A person standing on the number 5 has taken five steps to the right of the origin (0).\n\nNow, what happens if we add 0? Nothing changes: **5 + 0 = 5**. Zero is like a magic number that adds no extra steps at all!",
+               "text": "#### Where Do We Stand?\n\nLook at the axis below, our road of numbers. Start at 0 and take five steps to the right. Where are you now? At number 5!\n\nNow add 0. This means taking no steps, so you stay in the same place:\n\n**5 + 0 = 5**",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -118,7 +118,7 @@
                "PostMention": ""
             },
             {
-               "text": "<p class=\"desc\"><svg width=\"450\" height=\"100\"  fill=\"none\" stroke=\"black\"> <defs> <marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"> <path d=\"M 0 0 L 10 5 L 0 10 z\" /></marker> </defs> <line x1=\"2\" y1=\"15\" x2=\"400\" y2=\"15\" stroke=\"black\" stroke-width=\"3\" marker-end=\"url(#arrow)\" /> <text x=\"0\" y=\"40\" font-size=\"1.5em\">0</text> <text x=\"40\" y=\"40\" font-size=\"1.5em\">1</text> <text x=\"80\" y=\"40\" font-size=\"1.5em\">2</text> <text x=\"120\" y=\"40\" font-size=\"1.5em\">3</text> <text x=\"160\" y=\"40\" font-size=\"1.5em\">4</text> <text x=\"200\" y=\"40\" font-size=\"1.5em\">5</text> <text x=\"240\" y=\"40\" font-size=\"1.5em\">6</text> <text x=\"280\" y=\"40\" font-size=\"1.5em\">7</text> <text x=\"320\" y=\"40\" font-size=\"1.5em\">8</text> <text x=\"360\" y=\"40\" font-size=\"1.5em\">9</text> <line x1=\"5\" y1=\"15\" x2=\"5\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"45\" y1=\"15\" x2=\"45\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"85\" y1=\"15\" x2=\"85\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"125\" y1=\"15\" x2=\"125\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"165\" y1=\"15\" x2=\"165\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"205\" y1=\"15\" x2=\"205\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"245\" y1=\"15\" x2=\"245\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"285\" y1=\"15\" x2=\"285\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"325\" y1=\"15\" x2=\"325\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"365\" y1=\"15\" x2=\"365\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" />  </svg></p><p class=\"desc\"><b>Graphic 1</b>: Representation of an axis with numbers. The arrow shows the direction in which the numbers grow.</p>",
+               "text": "<p class=\"desc\"><svg width=\"450\" height=\"100\"  fill=\"none\" stroke=\"black\"> <defs> <marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"> <path d=\"M 0 0 L 10 5 L 0 10 z\" /></marker> </defs> <line x1=\"2\" y1=\"15\" x2=\"400\" y2=\"15\" stroke=\"black\" stroke-width=\"3\" marker-end=\"url(#arrow)\" /> <text x=\"0\" y=\"40\" font-size=\"1.5em\">0</text> <text x=\"40\" y=\"40\" font-size=\"1.5em\">1</text> <text x=\"80\" y=\"40\" font-size=\"1.5em\">2</text> <text x=\"120\" y=\"40\" font-size=\"1.5em\">3</text> <text x=\"160\" y=\"40\" font-size=\"1.5em\">4</text> <text x=\"200\" y=\"40\" font-size=\"1.5em\">5</text> <text x=\"240\" y=\"40\" font-size=\"1.5em\">6</text> <text x=\"280\" y=\"40\" font-size=\"1.5em\">7</text> <text x=\"320\" y=\"40\" font-size=\"1.5em\">8</text> <text x=\"360\" y=\"40\" font-size=\"1.5em\">9</text> <line x1=\"5\" y1=\"15\" x2=\"5\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"45\" y1=\"15\" x2=\"45\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"85\" y1=\"15\" x2=\"85\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"125\" y1=\"15\" x2=\"125\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"165\" y1=\"15\" x2=\"165\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"205\" y1=\"15\" x2=\"205\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"245\" y1=\"15\" x2=\"245\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"285\" y1=\"15\" x2=\"285\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"325\" y1=\"15\" x2=\"325\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" /> <line x1=\"365\" y1=\"15\" x2=\"365\" y2=\"25\" stroke=\"black\" stroke-width=\"3\" />  </svg></p><p class=\"desc\"><b>Graphic 1</b>: An axis with the numbers from 0 to 9. The arrow shows the way the numbers grow.</p>",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -167,7 +167,7 @@
          ],
          "text": [
             {
-               "text": "#### The Order Does Not Change Anything\n\nLet us play a trick with two calculations:\n\n4 + 1 = 5\n1 + 4 = 5\n\nBoth reach 5! On the axis, starting at 4 and taking 1 step arrives at 5. Starting at 1 and taking 4 steps also arrives at 5. The order of the numbers does not matter. This rule is the **Commutative Axiom**:\n\n**a + b = b + a**",
+               "text": "#### The Order Does Not Change Anything\n\nLet us take two walks on the road of numbers:\n\n- Start at 4 and take 1 step: 4 + 1 = 5\n- Start at 1 and take 4 steps: 1 + 4 = 5\n\nBoth walks end at 5! The order of the numbers does not change the result. This rule is called the **Commutative Axiom**:\n\n**a + b = b + a**\n\nThe letters **a** and **b** can be any numbers: they can swap places.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -200,7 +200,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Thinking\n\nBecause of the Commutative Axiom, does 3 + 2 give the same result as 2 + 3?",
+               "text": "#### Thinking\n\nOne child has 3 apples and gets 2 more. Another child has 2 apples and gets 3 more.\n\nRemember the Commutative Axiom: does 3 + 2 give the same result as 2 + 3?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -249,7 +249,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusion\n\nIn this lesson, we discovered two powerful rules. The **Additive Identity** tells us that adding 0 to any number leaves it unchanged: 5 + 0 = 5. And the **Commutative Axiom** tells us that the order of addition does not matter: 4 + 1 = 1 + 4.\n\nNow you are ready to keep moving among the numbers!",
+               "text": "#### Conclusion\n\nNow you know two rules of addition:\n\n- **Additive identity**: adding 0 does not change the number. For example, 5 + 0 = 5.\n- **Commutative Axiom**: the order of the numbers does not change the result. For example, 4 + 1 = 1 + 4.\n\nHere is a tip: to add 2 + 9, you can swap the numbers and do 9 + 2. You start at 9 and take only 2 steps!\n\nNow you are ready to keep moving among the numbers!",
                "source": [],
                "date_time": null,
                "isTable": false,

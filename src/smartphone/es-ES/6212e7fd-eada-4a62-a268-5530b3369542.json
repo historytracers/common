@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### ¿Se lleva o no se lleva?\n\nEn cada nivel, la pregunta es la misma: ¿esta columna lleva 1 al siguiente orden? El juego avanza siempre columna por columna, empezando por las unidades.\n\nPara responder, sigue tres pasos:\n\n1. **Valor que ya tiene la columna.** Toma el dígito del número de arriba y suma el 1 que se llevó de la columna de la derecha, si lo hay. El juego muestra ese total.\n2. **Complemento hasta 10.** Mira cuánto falta para llegar a 10. Esa cantidad es el complemento.\n3. **El dígito que sumamos.** Si es menor que el complemento, el total se queda por debajo de 10 y la columna no se lleva nada. Si es igual o mayor que el complemento, el total alcanza 10 y la columna se lleva 1 a la columna siguiente.",
+               "text": "#### ¿Se lleva o no se lleva?\n\nEn este juego, verás sumas de dos números, uno debajo del otro. Resolvemos una columna a la vez, empezando por las unidades, a la derecha. En cada columna, la pregunta es la misma: ¿lleva 1 a la siguiente columna?\n\nTres pasos para hallar la respuesta:\n\n1. **Mira el dígito de arriba.** Si vino 1 de la columna de la derecha, súmalo también. Por ejemplo, 6 y el 1 que vino son 7.\n2. **Halla el complemento hasta 10.** ¿Cuánto falta para llegar a 10? Para 7, faltan 3: el complemento es 3.\n3. **Compáralo con el dígito de abajo.** Si el dígito de abajo es menor que el complemento, la suma se queda por debajo de 10: no se lleva nada. Si es igual o mayor, la suma llega a 10: se lleva 1.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### El Juego\n\nElige **Se lleva** o **No se lleva** en la columna resaltada. El juego explica el motivo y muestra el complemento hasta 10.",
+               "text": "#### ¿Se lleva o no se lleva?\n\nMira la columna amarilla y suma sus dígitos. Si la suma es 10 o más, toca **Se lleva**. Si es 9 o menos, toca **No se lleva**.",
                "source": [],
                "date_time": null,
                "isTable": false,

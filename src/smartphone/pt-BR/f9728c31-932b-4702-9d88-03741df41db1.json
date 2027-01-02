@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Praticando Adição com Números Escolhidos\n\nEscolha os números e clique em Começar. Depois, em cada coluna, digite na linha do resultado o dígito que fica e, quando a soma chegar a dez, digite 1 na caixa de transporte acima da próxima ordem.\n\nDigite dois números entre 0 e 99999.",
+               "text": "#### Praticando Adição com Números Escolhidos\n\nAqui, você escolhe os números! Depois, some uma coluna de cada vez, começando pelas unidades. Escreva embaixo da linha o dígito que fica na coluna. Se a soma chegar a dez, escreva também 1 na caixinha de cima.\n\nEscreva dois números de 0 a 99999.",
                "source": [],
                "date_time": null,
                "isTable": false,
