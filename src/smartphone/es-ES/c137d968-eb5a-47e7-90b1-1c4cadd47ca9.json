@@ -133,24 +133,24 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "c137d968-eb5a-47e7-90b1-1c4cadd47ca9",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=c137d968-eb5a-47e7-90b1-1c4cadd47ca9",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "ad0cdae3-2260-4462-86a7-0987c6ffc82b",
                "text": "Font Awesome",
                "page": "https://fontawesome.com/",
                "date_time": {
                   "type": "gregory",
                   "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "c137d968-eb5a-47e7-90b1-1c4cadd47ca9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=c137d968-eb5a-47e7-90b1-1c4cadd47ca9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -213,24 +213,24 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "c137d968-eb5a-47e7-90b1-1c4cadd47ca9",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=c137d968-eb5a-47e7-90b1-1c4cadd47ca9",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "0cb685b3-30b9-4c4b-8b8a-cb777c51208a",
                "text": "Weisstein, Eric W.",
                "page": "https://mathworld.wolfram.com/Plane.html",
                "date_time": {
                   "type": "gregory",
                   "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "c137d968-eb5a-47e7-90b1-1c4cadd47ca9",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=c137d968-eb5a-47e7-90b1-1c4cadd47ca9",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }

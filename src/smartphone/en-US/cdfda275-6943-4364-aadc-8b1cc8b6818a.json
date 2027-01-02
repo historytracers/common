@@ -61,9 +61,9 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "f15f6887-65b2-4622-a7d7-8d789fc8e2a1",
-               "text": "Original Text",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=f15f6887-65b2-4622-a7d7-8d789fc8e2a1",
+               "uuid": "c4a9e7b3-5d1f-4a82-9c6e-7b3d0f2a5c94",
+               "text": "Weisstein, Eric W.",
+               "page": "https://mathworld.wolfram.com/Nonagon.html",
                "date_time": {
                   "type": "gregory",
                   "year": "2026",
@@ -73,9 +73,9 @@
             },
             {
                "type": 1,
-               "uuid": "c4a9e7b3-5d1f-4a82-9c6e-7b3d0f2a5c94",
-               "text": "Weisstein, Eric W.",
-               "page": "https://mathworld.wolfram.com/Nonagon.html",
+               "uuid": "f15f6887-65b2-4622-a7d7-8d789fc8e2a1",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=f15f6887-65b2-4622-a7d7-8d789fc8e2a1",
                "date_time": {
                   "type": "gregory",
                   "year": "2026",

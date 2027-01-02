@@ -23,9 +23,9 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "58da6d75-ce8a-45f5-b57f-1f0763ee3568",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=58da6d75-ce8a-45f5-b57f-1f0763ee3568",
+               "uuid": "7cc05340-732f-4c3d-b260-5437670fbc99",
+               "text": "Equipo History Tracers — Origen Compartido",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=7cc05340-732f-4c3d-b260-5437670fbc99",
                "date_time": {
                   "type": "gregory",
                   "year": "2026",
@@ -35,9 +35,9 @@
             },
             {
                "type": 1,
-               "uuid": "7cc05340-732f-4c3d-b260-5437670fbc99",
-               "text": "Equipo History Tracers — Origen Compartido",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=7cc05340-732f-4c3d-b260-5437670fbc99",
+               "uuid": "58da6d75-ce8a-45f5-b57f-1f0763ee3568",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=58da6d75-ce8a-45f5-b57f-1f0763ee3568",
                "date_time": {
                   "type": "gregory",
                   "year": "2026",
@@ -72,18 +72,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "58da6d75-ce8a-45f5-b57f-1f0763ee3568",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=58da6d75-ce8a-45f5-b57f-1f0763ee3568",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "3874d1e8-0f76-4432-9ee2-d8c8c9dccf53",
                "text": "Equipo History Tracers — Contando",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=3874d1e8-0f76-4432-9ee2-d8c8c9dccf53",
@@ -99,6 +87,18 @@
                "uuid": "7cc05340-732f-4c3d-b260-5437670fbc99",
                "text": "Equipo History Tracers — Origen Compartido",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=7cc05340-732f-4c3d-b260-5437670fbc99",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "58da6d75-ce8a-45f5-b57f-1f0763ee3568",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=58da6d75-ce8a-45f5-b57f-1f0763ee3568",
                "date_time": {
                   "type": "gregory",
                   "year": "2026",
@@ -142,18 +142,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "58da6d75-ce8a-45f5-b57f-1f0763ee3568",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=58da6d75-ce8a-45f5-b57f-1f0763ee3568",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "68227419-2430-4359-b902-f6cf87b8941d",
                "text": "Holmes, F. L.",
                "page": "https://books.google.com.br/books?hl=en&lr=&id=MLY-x9a393QC",
@@ -172,6 +160,18 @@
                "date_time": {
                   "type": "gregory",
                   "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "58da6d75-ce8a-45f5-b57f-1f0763ee3568",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=58da6d75-ce8a-45f5-b57f-1f0763ee3568",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -212,18 +212,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "58da6d75-ce8a-45f5-b57f-1f0763ee3568",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=58da6d75-ce8a-45f5-b57f-1f0763ee3568",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "b6428e19-afcf-4d3b-916d-46e5a332ef53",
                "text": "Entendiendo la Tabla de Multiplicación (0 y 1)",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=b6428e19-afcf-4d3b-916d-46e5a332ef53",
@@ -242,6 +230,18 @@
                "date_time": {
                   "type": "gregory",
                   "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "58da6d75-ce8a-45f5-b57f-1f0763ee3568",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=58da6d75-ce8a-45f5-b57f-1f0763ee3568",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -306,18 +306,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "58da6d75-ce8a-45f5-b57f-1f0763ee3568",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=58da6d75-ce8a-45f5-b57f-1f0763ee3568",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "7cc05340-732f-4c3d-b260-5437670fbc99",
                "text": "Equipo History Tracers — Origen Compartido",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=7cc05340-732f-4c3d-b260-5437670fbc99",
@@ -336,6 +324,18 @@
                "date_time": {
                   "type": "gregory",
                   "year": "2024",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "58da6d75-ce8a-45f5-b57f-1f0763ee3568",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=58da6d75-ce8a-45f5-b57f-1f0763ee3568",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }

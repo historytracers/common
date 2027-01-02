@@ -23,18 +23,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "d603e3a0-cf2a-497d-9fc3-cfed73743515",
-               "text": "Original Text",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "7be50fd2-2ce2-4d2d-b123-22d6bae50e23",
                "text": "Keyser, P. (1988)",
                "page": "https://www.researchgate.net/publication/263273727_The_Origin_of_the_Latin_Numerals_1_to_1000",
@@ -53,6 +41,18 @@
                "date_time": {
                   "type": "gregory",
                   "year": "2005",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -84,18 +84,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "d603e3a0-cf2a-497d-9fc3-cfed73743515",
-               "text": "Original Text",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "7be50fd2-2ce2-4d2d-b123-22d6bae50e23",
                "text": "Keyser, P. (1988)",
                "page": "https://www.researchgate.net/publication/263273727_The_Origin_of_the_Latin_Numerals_1_to_1000",
@@ -114,6 +102,18 @@
                "date_time": {
                   "type": "gregory",
                   "year": "2005",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -145,18 +145,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "d603e3a0-cf2a-497d-9fc3-cfed73743515",
-               "text": "Original Text",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "7be50fd2-2ce2-4d2d-b123-22d6bae50e23",
                "text": "Keyser, P. (1988)",
                "page": "https://www.researchgate.net/publication/263273727_The_Origin_of_the_Latin_Numerals_1_to_1000",
@@ -175,6 +163,18 @@
                "date_time": {
                   "type": "gregory",
                   "year": "2005",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -215,18 +215,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "d603e3a0-cf2a-497d-9fc3-cfed73743515",
-               "text": "Original Text",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "7be50fd2-2ce2-4d2d-b123-22d6bae50e23",
                "text": "Keyser, P. (1988)",
                "page": "https://www.researchgate.net/publication/263273727_The_Origin_of_the_Latin_Numerals_1_to_1000",
@@ -245,6 +233,18 @@
                "date_time": {
                   "type": "gregory",
                   "year": "2005",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -309,18 +309,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "d603e3a0-cf2a-497d-9fc3-cfed73743515",
-               "text": "Original Text",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "7be50fd2-2ce2-4d2d-b123-22d6bae50e23",
                "text": "Keyser, P. (1988)",
                "page": "https://www.researchgate.net/publication/263273727_The_Origin_of_the_Latin_Numerals_1_to_1000",
@@ -339,6 +327,18 @@
                "date_time": {
                   "type": "gregory",
                   "year": "2005",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -379,18 +379,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "d603e3a0-cf2a-497d-9fc3-cfed73743515",
-               "text": "Original Text",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "7be50fd2-2ce2-4d2d-b123-22d6bae50e23",
                "text": "Keyser, P. (1988)",
                "page": "https://www.researchgate.net/publication/263273727_The_Origin_of_the_Latin_Numerals_1_to_1000",
@@ -409,6 +397,18 @@
                "date_time": {
                   "type": "gregory",
                   "year": "2005",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }

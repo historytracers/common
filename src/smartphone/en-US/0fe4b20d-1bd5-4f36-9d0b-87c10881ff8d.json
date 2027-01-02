@@ -115,24 +115,24 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "0fe4b20d-1bd5-4f36-9d0b-87c10881ff8d",
-               "text": "Original Text",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=0fe4b20d-1bd5-4f36-9d0b-87c10881ff8d",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "c47a586f-6053-4b8e-8f9b-828cd6220110",
                "text": "Weisstein, Eric W.",
                "page": "https://mathworld.wolfram.com/Greater.html",
                "date_time": {
                   "type": "gregory",
                   "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "0fe4b20d-1bd5-4f36-9d0b-87c10881ff8d",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=0fe4b20d-1bd5-4f36-9d0b-87c10881ff8d",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -164,24 +164,24 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "0fe4b20d-1bd5-4f36-9d0b-87c10881ff8d",
-               "text": "Original Text",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=0fe4b20d-1bd5-4f36-9d0b-87c10881ff8d",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "4e3c3945-0bf4-4040-9735-546541b27a50",
                "text": "Weisstein, Eric W.",
                "page": "https://mathworld.wolfram.com/Less.html",
                "date_time": {
                   "type": "gregory",
                   "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "0fe4b20d-1bd5-4f36-9d0b-87c10881ff8d",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=0fe4b20d-1bd5-4f36-9d0b-87c10881ff8d",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -237,24 +237,24 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "0fe4b20d-1bd5-4f36-9d0b-87c10881ff8d",
-               "text": "Original Text",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=0fe4b20d-1bd5-4f36-9d0b-87c10881ff8d",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "c47a586f-6053-4b8e-8f9b-828cd6220110",
                "text": "Weisstein, Eric W.",
                "page": "https://mathworld.wolfram.com/Greater.html",
                "date_time": {
                   "type": "gregory",
                   "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "0fe4b20d-1bd5-4f36-9d0b-87c10881ff8d",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=0fe4b20d-1bd5-4f36-9d0b-87c10881ff8d",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -286,18 +286,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "0fe4b20d-1bd5-4f36-9d0b-87c10881ff8d",
-               "text": "Original Text",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=0fe4b20d-1bd5-4f36-9d0b-87c10881ff8d",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "c47a586f-6053-4b8e-8f9b-828cd6220110",
                "text": "Weisstein, Eric W.",
                "page": "https://mathworld.wolfram.com/Greater.html",
@@ -316,6 +304,18 @@
                "date_time": {
                   "type": "gregory",
                   "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "0fe4b20d-1bd5-4f36-9d0b-87c10881ff8d",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=0fe4b20d-1bd5-4f36-9d0b-87c10881ff8d",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }

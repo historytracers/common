@@ -60,18 +60,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "7cc05340-732f-4c3d-b260-5437670fbc99",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=7cc05340-732f-4c3d-b260-5437670fbc99",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "490bc885-d393-4e26-a2c2-1ae2474b25f1",
                "text": "U.S. Geological Survey",
                "page": "https://www.usgs.gov/media/images/water-cycle-png",
@@ -80,6 +68,18 @@
                   "year": "2024",
                   "month": "12",
                   "day": "30"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "7cc05340-732f-4c3d-b260-5437670fbc99",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=7cc05340-732f-4c3d-b260-5437670fbc99",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
                }
             }
          ],
@@ -118,18 +118,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "7cc05340-732f-4c3d-b260-5437670fbc99",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=7cc05340-732f-4c3d-b260-5437670fbc99",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "68227419-2430-4359-b902-f6cf87b8941d",
                "text": "Holmes, F. L.",
                "page": "https://books.google.com.br/books?hl=en&lr=&id=MLY-x9a393QC",
@@ -148,6 +136,18 @@
                "date_time": {
                   "type": "gregory",
                   "year": "2011",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "7cc05340-732f-4c3d-b260-5437670fbc99",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=7cc05340-732f-4c3d-b260-5437670fbc99",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -210,18 +210,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "7cc05340-732f-4c3d-b260-5437670fbc99",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=7cc05340-732f-4c3d-b260-5437670fbc99",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "c315085d-d6ae-4a6c-9b51-85ff5b083e29",
                "text": "Einstein, A.",
                "page": "https://www.fourmilab.ch/etexts/einstein/E_mc2/e_mc2.pdf",
@@ -240,6 +228,18 @@
                "date_time": {
                   "type": "gregory",
                   "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "7cc05340-732f-4c3d-b260-5437670fbc99",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=7cc05340-732f-4c3d-b260-5437670fbc99",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -278,18 +278,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "7cc05340-732f-4c3d-b260-5437670fbc99",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=7cc05340-732f-4c3d-b260-5437670fbc99",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "587cdba4-cefb-4df9-8514-2e50ccf88739",
                "text": "Penzias, A. A., & Wilson, R. W.",
                "page": "https://doi.org/10.1086/148307",
@@ -320,6 +308,18 @@
                "date_time": {
                   "type": "gregory",
                   "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "7cc05340-732f-4c3d-b260-5437670fbc99",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=7cc05340-732f-4c3d-b260-5437670fbc99",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -363,18 +363,6 @@
          "smile": "party",
          "source_menu": [
             {
-               "type": 1,
-               "uuid": "7cc05340-732f-4c3d-b260-5437670fbc99",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=7cc05340-732f-4c3d-b260-5437670fbc99",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
                "type": 0,
                "uuid": "a1a7c478-9061-4160-ba43-301c081733e9",
                "text": "ESA",
@@ -384,6 +372,18 @@
                   "year": "2025",
                   "month": "09",
                   "day": "17"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "7cc05340-732f-4c3d-b260-5437670fbc99",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=7cc05340-732f-4c3d-b260-5437670fbc99",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
                }
             }
          ],

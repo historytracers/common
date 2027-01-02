@@ -60,9 +60,9 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "f15f6887-65b2-4622-a7d7-8d789fc8e2a1",
-               "text": "Original Text",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=f15f6887-65b2-4622-a7d7-8d789fc8e2a1",
+               "uuid": "b7f0c5a2-3e64-4c1d-9a8b-2f6d5e7c9a10",
+               "text": "Weisstein, Eric W.",
+               "page": "https://mathworld.wolfram.com/Polygon.html",
                "date_time": {
                   "type": "gregory",
                   "year": "2026",
@@ -72,9 +72,9 @@
             },
             {
                "type": 1,
-               "uuid": "b7f0c5a2-3e64-4c1d-9a8b-2f6d5e7c9a10",
-               "text": "Weisstein, Eric W.",
-               "page": "https://mathworld.wolfram.com/Polygon.html",
+               "uuid": "f15f6887-65b2-4622-a7d7-8d789fc8e2a1",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=f15f6887-65b2-4622-a7d7-8d789fc8e2a1",
                "date_time": {
                   "type": "gregory",
                   "year": "2026",

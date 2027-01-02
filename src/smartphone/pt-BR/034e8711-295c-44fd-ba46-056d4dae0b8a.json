@@ -23,24 +23,24 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "9b0e87f9-e372-49d4-979e-4ba9742f70e1",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=9b0e87f9-e372-49d4-979e-4ba9742f70e1",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "20b14681-88c0-438a-a273-a0902ae5db38",
                "text": "Equipe History Tracers — Nossos Lados São Iguais",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=20b14681-88c0-438a-a273-a0902ae5db38",
                "date_time": {
                   "type": "gregory",
                   "year": "2023",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "9b0e87f9-e372-49d4-979e-4ba9742f70e1",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=9b0e87f9-e372-49d4-979e-4ba9742f70e1",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -72,18 +72,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "9b0e87f9-e372-49d4-979e-4ba9742f70e1",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=9b0e87f9-e372-49d4-979e-4ba9742f70e1",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "20b14681-88c0-438a-a273-a0902ae5db38",
                "text": "Equipe History Tracers — Nossos Lados São Iguais",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=20b14681-88c0-438a-a273-a0902ae5db38",
@@ -102,6 +90,18 @@
                "date_time": {
                   "type": "gregory",
                   "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "9b0e87f9-e372-49d4-979e-4ba9742f70e1",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=9b0e87f9-e372-49d4-979e-4ba9742f70e1",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -142,24 +142,24 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "9b0e87f9-e372-49d4-979e-4ba9742f70e1",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=9b0e87f9-e372-49d4-979e-4ba9742f70e1",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "3f68de7c-d729-4b62-9bb1-36c6f518fea4",
                "text": "Equipe History Tracers — Simplicidade vs. Complexidade",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=3f68de7c-d729-4b62-9bb1-36c6f518fea4",
                "date_time": {
                   "type": "gregory",
                   "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "9b0e87f9-e372-49d4-979e-4ba9742f70e1",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=9b0e87f9-e372-49d4-979e-4ba9742f70e1",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -200,24 +200,24 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "9b0e87f9-e372-49d4-979e-4ba9742f70e1",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=9b0e87f9-e372-49d4-979e-4ba9742f70e1",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "0836cb37-3574-4ca8-9efa-d3fd158b0805",
                "text": "Weisstein, Eric W.",
                "page": "https://mathworld.wolfram.com/Fraction.html",
                "date_time": {
                   "type": "gregory",
                   "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "9b0e87f9-e372-49d4-979e-4ba9742f70e1",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=9b0e87f9-e372-49d4-979e-4ba9742f70e1",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -258,18 +258,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "9b0e87f9-e372-49d4-979e-4ba9742f70e1",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=9b0e87f9-e372-49d4-979e-4ba9742f70e1",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "7a9c733b-ca13-40f5-8849-19012540b028",
                "text": "Ernst, Dana.",
                "page": "https://math.libretexts.org/Bookshelves/Mathematical_Logic_and_Proof/An_Introduction_to_Proof_via_Inquiry-Based_Learning_(Ernst)/05%3A_New_Page/5.01%3A_New_Page",
@@ -288,6 +276,18 @@
                "date_time": {
                   "type": "gregory",
                   "year": "1985",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "9b0e87f9-e372-49d4-979e-4ba9742f70e1",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=9b0e87f9-e372-49d4-979e-4ba9742f70e1",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -328,24 +328,24 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "9b0e87f9-e372-49d4-979e-4ba9742f70e1",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=9b0e87f9-e372-49d4-979e-4ba9742f70e1",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "68227419-2430-4359-b902-f6cf87b8941d",
                "text": "Holmes, F. L.",
                "page": "https://books.google.com.br/books?hl=en&lr=&id=MLY-x9a393QC",
                "date_time": {
                   "type": "gregory",
                   "year": "1985",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "9b0e87f9-e372-49d4-979e-4ba9742f70e1",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=9b0e87f9-e372-49d4-979e-4ba9742f70e1",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -410,18 +410,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "9b0e87f9-e372-49d4-979e-4ba9742f70e1",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=9b0e87f9-e372-49d4-979e-4ba9742f70e1",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "b16d461d-eb7a-484b-a78b-b12336edf3c0",
                "text": "Weisstein, Eric W.",
                "page": "https://mathworld.wolfram.com/Multiple.html",
@@ -440,6 +428,18 @@
                "date_time": {
                   "type": "gregory",
                   "year": "2025",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "9b0e87f9-e372-49d4-979e-4ba9742f70e1",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=9b0e87f9-e372-49d4-979e-4ba9742f70e1",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -480,24 +480,24 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "9b0e87f9-e372-49d4-979e-4ba9742f70e1",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=9b0e87f9-e372-49d4-979e-4ba9742f70e1",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "0836cb37-3574-4ca8-9efa-d3fd158b0805",
                "text": "Weisstein, Eric W.",
                "page": "https://mathworld.wolfram.com/Fraction.html",
                "date_time": {
                   "type": "gregory",
                   "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "9b0e87f9-e372-49d4-979e-4ba9742f70e1",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=9b0e87f9-e372-49d4-979e-4ba9742f70e1",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -538,24 +538,24 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "9b0e87f9-e372-49d4-979e-4ba9742f70e1",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=9b0e87f9-e372-49d4-979e-4ba9742f70e1",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "20b14681-88c0-438a-a273-a0902ae5db38",
                "text": "Equipe History Tracers — Nossos Lados São Iguais",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=20b14681-88c0-438a-a273-a0902ae5db38",
                "date_time": {
                   "type": "gregory",
                   "year": "2023",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "9b0e87f9-e372-49d4-979e-4ba9742f70e1",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=9b0e87f9-e372-49d4-979e-4ba9742f70e1",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }

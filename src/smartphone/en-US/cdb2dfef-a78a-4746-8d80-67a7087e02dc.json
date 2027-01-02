@@ -60,18 +60,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
-               "text": "Original Text",
-               "page": "index.html?page=class_content&arg=7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "720f6dfd-4b86-4e07-a887-1010e1041a4d",
                "text": "Ruta Caral",
                "page": "https://www.zonacaral.gob.pe/ruta-caral/ciudad-sagrada-de-caral.html",
@@ -92,6 +80,18 @@
                   "year": "2014",
                   "month": "05",
                   "day": "08"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
+               "text": "Original Text",
+               "page": "index.html?page=class_content&arg=7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
                }
             }
          ],
@@ -130,18 +130,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
-               "text": "Original Text",
-               "page": "index.html?page=class_content&arg=7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "4f8542c9-f060-4d3c-8a67-971b6d63e1ff",
                "text": "Ascher, M., & Ascher, R.",
                "page": "https://books.google.com.uy/books?hl=en&lr=&id=h169R-sN0toC",
@@ -172,6 +160,18 @@
                "date_time": {
                   "type": "gregory",
                   "year": "2005",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
+               "text": "Original Text",
+               "page": "index.html?page=class_content&arg=7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -212,24 +212,24 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
-               "text": "Original Text",
-               "page": "index.html?page=class_content&arg=7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "4f8542c9-f060-4d3c-8a67-971b6d63e1ff",
                "text": "Ascher, M., & Ascher, R.",
                "page": "https://books.google.com.uy/books?hl=en&lr=&id=h169R-sN0toC",
                "date_time": {
                   "type": "gregory",
                   "year": "2013",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
+               "text": "Original Text",
+               "page": "index.html?page=class_content&arg=7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }
@@ -270,18 +270,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
-               "text": "Original Text",
-               "page": "index.html?page=class_content&arg=7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "4f8542c9-f060-4d3c-8a67-971b6d63e1ff",
                "text": "Ascher, M., & Ascher, R.",
                "page": "https://books.google.com.uy/books?hl=en&lr=&id=h169R-sN0toC",
@@ -302,6 +290,18 @@
                   "year": "2016",
                   "month": "08",
                   "day": "04"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
+               "text": "Original Text",
+               "page": "index.html?page=class_content&arg=7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
                }
             }
          ],
@@ -364,18 +364,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
-               "text": "Original Text",
-               "page": "index.html?page=class_content&arg=7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "4f8542c9-f060-4d3c-8a67-971b6d63e1ff",
                "text": "Ascher, M., & Ascher, R.",
                "page": "https://books.google.com.uy/books?hl=en&lr=&id=h169R-sN0toC",
@@ -396,6 +384,18 @@
                   "year": "2014",
                   "month": "05",
                   "day": "08"
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
+               "text": "Original Text",
+               "page": "index.html?page=class_content&arg=7aec6487-c20c-490d-a9af-21e0b8bcc7f7",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
                }
             }
          ],

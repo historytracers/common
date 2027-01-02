@@ -22,18 +22,6 @@
          "smile": "nerd",
          "source_menu": [
             {
-               "type": 1,
-               "uuid": "57091b10-84a4-468c-b81a-56bccfa2cd4a",
-               "text": "Original Text",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=57091b10-84a4-468c-b81a-56bccfa2cd4a",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
                "type": 0,
                "uuid": "a1a7c478-9061-4160-ba43-301c081733e9",
                "text": "ESA — Planck history of the Universe",
@@ -41,6 +29,18 @@
                "date_time": {
                   "type": "gregory",
                   "year": "",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "57091b10-84a4-468c-b81a-56bccfa2cd4a",
+               "text": "Original Text",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=57091b10-84a4-468c-b81a-56bccfa2cd4a",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
                   "month": "",
                   "day": ""
                }

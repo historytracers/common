@@ -23,18 +23,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "23404456-5202-4933-928e-e07cbeea282b",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=23404456-5202-4933-928e-e07cbeea282b",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "a372974f-4cea-4702-852d-40e70e155583",
                "text": "Wheelock, F. (ed. R. LaFleur)",
                "page": "https://www.csun.edu/~hcfll004/latin-numbers.html",
@@ -62,6 +50,18 @@
                "uuid": "5fc193f7-7226-4852-82d1-706a44de71ec",
                "text": "Los Números Que Faltan",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "23404456-5202-4933-928e-e07cbeea282b",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=23404456-5202-4933-928e-e07cbeea282b",
                "date_time": {
                   "type": "gregory",
                   "year": "2026",
@@ -96,18 +96,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "23404456-5202-4933-928e-e07cbeea282b",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=23404456-5202-4933-928e-e07cbeea282b",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "a372974f-4cea-4702-852d-40e70e155583",
                "text": "Wheelock, F. (ed. R. LaFleur)",
                "page": "https://www.csun.edu/~hcfll004/latin-numbers.html",
@@ -135,6 +123,18 @@
                "uuid": "5fc193f7-7226-4852-82d1-706a44de71ec",
                "text": "Los Números Que Faltan",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "23404456-5202-4933-928e-e07cbeea282b",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=23404456-5202-4933-928e-e07cbeea282b",
                "date_time": {
                   "type": "gregory",
                   "year": "2026",
@@ -187,18 +187,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "23404456-5202-4933-928e-e07cbeea282b",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=23404456-5202-4933-928e-e07cbeea282b",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "a372974f-4cea-4702-852d-40e70e155583",
                "text": "Wheelock, F. (ed. R. LaFleur)",
                "page": "https://www.csun.edu/~hcfll004/latin-numbers.html",
@@ -226,6 +214,18 @@
                "uuid": "5fc193f7-7226-4852-82d1-706a44de71ec",
                "text": "Los Números Que Faltan",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "23404456-5202-4933-928e-e07cbeea282b",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=23404456-5202-4933-928e-e07cbeea282b",
                "date_time": {
                   "type": "gregory",
                   "year": "2026",
@@ -278,18 +278,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "23404456-5202-4933-928e-e07cbeea282b",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=23404456-5202-4933-928e-e07cbeea282b",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "a372974f-4cea-4702-852d-40e70e155583",
                "text": "Wheelock, F. (ed. R. LaFleur)",
                "page": "https://www.csun.edu/~hcfll004/latin-numbers.html",
@@ -317,6 +305,18 @@
                "uuid": "5fc193f7-7226-4852-82d1-706a44de71ec",
                "text": "Los Números Que Faltan",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "23404456-5202-4933-928e-e07cbeea282b",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=23404456-5202-4933-928e-e07cbeea282b",
                "date_time": {
                   "type": "gregory",
                   "year": "2026",
@@ -393,18 +393,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "23404456-5202-4933-928e-e07cbeea282b",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=23404456-5202-4933-928e-e07cbeea282b",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "a372974f-4cea-4702-852d-40e70e155583",
                "text": "Wheelock, F. (ed. R. LaFleur)",
                "page": "https://www.csun.edu/~hcfll004/latin-numbers.html",
@@ -432,6 +420,18 @@
                "uuid": "5fc193f7-7226-4852-82d1-706a44de71ec",
                "text": "Los Números Que Faltan",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "23404456-5202-4933-928e-e07cbeea282b",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=23404456-5202-4933-928e-e07cbeea282b",
                "date_time": {
                   "type": "gregory",
                   "year": "2026",
@@ -484,18 +484,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "23404456-5202-4933-928e-e07cbeea282b",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=23404456-5202-4933-928e-e07cbeea282b",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "a372974f-4cea-4702-852d-40e70e155583",
                "text": "Wheelock, F. (ed. R. LaFleur)",
                "page": "https://www.csun.edu/~hcfll004/latin-numbers.html",
@@ -523,6 +511,18 @@
                "uuid": "5fc193f7-7226-4852-82d1-706a44de71ec",
                "text": "Los Números Que Faltan",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "23404456-5202-4933-928e-e07cbeea282b",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=23404456-5202-4933-928e-e07cbeea282b",
                "date_time": {
                   "type": "gregory",
                   "year": "2026",
@@ -575,18 +575,6 @@
          "source_menu": [
             {
                "type": 1,
-               "uuid": "23404456-5202-4933-928e-e07cbeea282b",
-               "text": "Texto Original",
-               "page": "https://www.historytracers.org/index.html?page=class_content&arg=23404456-5202-4933-928e-e07cbeea282b",
-               "date_time": {
-                  "type": "gregory",
-                  "year": "2026",
-                  "month": "",
-                  "day": ""
-               }
-            },
-            {
-               "type": 1,
                "uuid": "a372974f-4cea-4702-852d-40e70e155583",
                "text": "Wheelock, F. (ed. R. LaFleur)",
                "page": "https://www.csun.edu/~hcfll004/latin-numbers.html",
@@ -614,6 +602,18 @@
                "uuid": "5fc193f7-7226-4852-82d1-706a44de71ec",
                "text": "Los Números Que Faltan",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=d603e3a0-cf2a-497d-9fc3-cfed73743515",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2026",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "23404456-5202-4933-928e-e07cbeea282b",
+               "text": "Texto Original",
+               "page": "https://www.historytracers.org/index.html?page=class_content&arg=23404456-5202-4933-928e-e07cbeea282b",
                "date_time": {
                   "type": "gregory",
                   "year": "2026",
