@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introducción\n\nEn los sistemas decimales, los números van del 10 al 99, luego del 100 al 999, y así sucesivamente.\n\nLos números mesoamericanos son diferentes: no siguen un sistema puramente vigesimal, sino un sistema de calendario.",
+               "text": "#### Introducción\n\nNuestros números tienen órdenes: unidades, decenas, centenas... Un nuevo orden empieza después del 9.\n\nLos números mesoamericanos también tienen órdenes. Pero el segundo orden empieza solo después del 19.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -97,7 +97,7 @@
          ],
          "text": [
             {
-               "text": "#### El Primer Valor\n\nComo nos detuvimos en el símbolo 19 en el primer orden, el siguiente número, el 20, inicia un nuevo orden en lugar de una nueva línea. Esto ocurre porque los números mesoamericanos siempre crecen hacia arriba.\n\nPara lograrlo, reiniciamos el primer orden a 0 y escribimos un 1 en el orden siguiente.",
+               "text": "#### El Primer Valor\n\nDespués del 19, empezamos un nuevo orden, encima del primero. Así escribimos 20:\n- Arriba, escribimos 1. Vale un grupo de 20.\n- Abajo, escribimos 0, porque no hay unidades.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -154,6 +154,18 @@
             },
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "1a5c6dc9-a609-4fce-b360-54738e823cfc",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=1a5c6dc9-a609-4fce-b360-54738e823cfc",
@@ -167,7 +179,7 @@
          ],
          "text": [
             {
-               "text": "#### El Último Valor\n\nNo aumentamos el segundo orden hasta 19. Si lo hiciéramos, el conteo superaría 360.\n\nPara coincidir con el calendario, el valor máximo es 359: 17 en el orden superior y 19 en el orden inferior.",
+               "text": "#### El Último Valor\n\nEl segundo orden cuenta grupos de 20. En el calendario, normalmente solo llega hasta 17. ¿Por qué? Porque 18 grupos de 20 son 360, casi el número de días de un año.\n\nPor eso, en esta forma de contar, el número más grande con dos órdenes es 359: 17 grupos de 20, más 19.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -200,6 +212,18 @@
          "source_menu": [
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "1a5c6dc9-a609-4fce-b360-54738e823cfc",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=1a5c6dc9-a609-4fce-b360-54738e823cfc",
@@ -213,7 +237,7 @@
          ],
          "text": [
             {
-               "text": "#### Calendario Antiguo\n\nLos pueblos mesoamericanos crearon calendarios con sus números:\n\n- El Tzolkin duraba 260 días.\n- El Haab duraba 365 días, como nuestro año.\n- Ambos calendarios coincidían solo cada 52 años.\n- La Cuenta Larga contaba los días en una línea continua.",
+               "text": "#### Calendario Antiguo\n\nLos pueblos de Mesoamérica usaban estos números en sus calendarios:\n\n- El Tzolkin tenía 260 días.\n- El Haab tenía 365 días, como nuestro año.\n- Los dos calendarios volvían a empezar juntos cada 52 años.\n- La Cuenta Larga contaba todos los días, uno después de otro, desde una fecha muy lejana.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -250,7 +274,7 @@
          ],
          "text": [
             {
-               "text": "#### Diferente No Es Incorrecto\n\nEl sistema numérico del calendario maya funciona de forma distinta a los demás, pero diferente no significa incorrecto.\n\nEs un sistema preciso, y exploraremos más detalles en otras clases.",
+               "text": "#### Diferente No Es Incorrecto\n\nPuede parecer extraño cambiar la regla en el 360. Pero esto ayudaba a los mayas a contar los días con mucho cuidado.\n\nUna forma diferente de contar no es incorrecta. Es otra buena respuesta al mismo problema.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -298,6 +322,18 @@
             },
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "1a5c6dc9-a609-4fce-b360-54738e823cfc",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=1a5c6dc9-a609-4fce-b360-54738e823cfc",
@@ -311,7 +347,7 @@
          ],
          "text": [
             {
-               "text": "#### Próximos Órdenes\n\nAquí tienes una tabla que compara los números indoárabes con los mesoamericanos.",
+               "text": "#### Próximos Órdenes\n\nLa tabla compara los órdenes de nuestros números, llamados indoarábigos, con los mesoamericanos.\n\nEn los nuestros, cada orden vale 10 veces el anterior. En los mesoamericanos, casi siempre vale 20 veces.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -344,7 +380,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nLos órdenes indoárabes tienen valores distintos a los mesoamericanos. ¿Significa esto que los números mesoamericanos pueden representar números más grandes?",
+               "text": "#### Pensando\n\nEn la tabla, los órdenes mesoamericanos valen más que los nuestros.\n\n¿Esto quiere decir que pueden escribir números que nosotros no podemos escribir?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -381,7 +417,7 @@
          ],
          "text": [
             {
-               "text": "#### No Es Así\n\nLos órdenes mesoamericanos admiten más valores antes de cambiar. Esto solo significa que los números indoárabes a veces necesitan más órdenes para alcanzar el mismo valor.\n\nAl final, ambos sistemas representan exactamente los mismos números.",
+               "text": "#### No Es Así\n\nLos dos sistemas pueden escribir los mismos números. Lo que cambia es cuántos órdenes necesita cada uno.\n\nPor ejemplo, escribimos 359 con tres cifras. Los números mesoamericanos usan solo dos órdenes.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -418,7 +454,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusión\n\nAprendimos que el sistema mesoamericano es un sistema de calendario, no vigesimal. Proviene de una cultura que usaba varios calendarios a la vez.\n\nLo más importante: sus números son equivalentes a los indoárabes y a los decimales.",
+               "text": "#### Conclusión\n\nEn esta lección, aprendimos que los números mesoamericanos cuentan en grupos de 20, con un cambio para seguir el calendario.\n\nTambién aprendimos que dos sistemas diferentes pueden mostrar exactamente los mismos números.",
                "source": null,
                "date_time": null,
                "isTable": false,

@@ -22,7 +22,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Ser o no ser\n\nSolemos reducir situaciones a dos escenarios: correcto e incorrecto, izquierda y derecha, anverso y reverso, entre otros.\n\nPara reforzar estas divisiones, decimos: si no coincide con un lado, entonces solo puede ser el otro.\n\nPero esta simplificación excesiva puede ocultar muchas cosas.",
+               "text": "#### Ser o no ser\n\n¿Es o no es? Muchas veces pensamos que solo hay dos respuestas: correcto o incorrecto, izquierda o derecha, delante o detrás.\n\nEntonces decimos: si no es una, tiene que ser la otra.\n\nPero no siempre es tan simple. Cuando pensamos en solo dos respuestas, podemos dejar de ver muchas cosas.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -59,7 +59,7 @@
          ],
          "text": [
             {
-               "text": "#### Pensando\n\nSi dos objetos son completamente iguales, ¿pueden tener un color diferente?",
+               "text": "#### Pensando\n\nImagina dos pelotas completamente iguales. Eso quiere decir que son iguales en todo.\n\n¿Pueden tener colores diferentes?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -96,7 +96,7 @@
          ],
          "text": [
             {
-               "text": "#### Tiene que ser\n\nAl comparar objetos, llegamos a la conclusión de que dos elementos son iguales cuando no existe ninguna diferencia entre ellos — como los círculos a continuación:",
+               "text": "#### Tiene que ser igual\n\nDos cosas son completamente iguales cuando no hay ninguna diferencia entre ellas: tienen la misma forma, el mismo tamaño y el mismo color.\n\nMira los dos círculos de abajo. Intenta encontrar una diferencia. ¡No hay ninguna!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -154,7 +154,7 @@
          ],
          "text": [
             {
-               "text": "#### Ampliando\n\nPara comparar de forma más amplia, definimos objetos por sus principales características. Por ejemplo, un círculo se define como:",
+               "text": "#### ¿Qué hace que un círculo sea un círculo?\n\nNo siempre necesitamos comparar todo. Podemos mirar solo lo más importante: aquello que hace que una cosa sea lo que es.\n\nPara eso usamos una **definición**: una frase que explica qué es una cosa. Esta es la definición de círculo:",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -169,6 +169,15 @@
                "isTable": false,
                "imgdesc": "",
                "format": "html",
+               "PostMention": ""
+            },
+            {
+               "text": "En otras palabras: en una superficie plana, como una hoja de papel, todos los puntos del círculo están a la misma distancia del centro, que es el punto del medio.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
                "PostMention": ""
             }
          ],
@@ -187,7 +196,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### En general\n\nCon esta definición más amplia, podemos concluir que los círculos a continuación son la misma figura, aunque tengan colores diferentes.",
+               "text": "#### Colores diferentes, misma figura\n\nRecuerda la definición: ¡no dice nada sobre el color!\n\nPor eso, los dos dibujos de abajo son la misma figura, aunque tengan colores diferentes. Los dos son círculos.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -220,7 +229,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn esta clase vimos que comparar no es solo decir si algo es igual o diferente. A menudo, necesitamos observar características específicas en lugar del objeto completo.\n\nEsto nos lleva a definir mejor lo que significa ser igual — tema de la próxima clase.",
+               "text": "#### Conclusión\n\nComparar es más que decir \"igual\" o \"diferente\". Vimos dos maneras de comparar:\n\n- **Mirar todo:** dos cosas son completamente iguales solo cuando nada es diferente.\n\n- **Mirar lo más importante:** dos círculos son la misma figura, aunque tengan colores diferentes.\n\nEn la próxima clase, aprenderemos más sobre cosas que son iguales en todo.",
                "source": [],
                "date_time": null,
                "isTable": false,

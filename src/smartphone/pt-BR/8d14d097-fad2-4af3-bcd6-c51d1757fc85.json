@@ -1,5 +1,5 @@
 {
-   "title": "Família Numérica (Parte 1)",
+   "title": "Família (Parte 1)",
    "index": "FirstStepsScreen",
    "sources": [
       "8d14d097-fad2-4af3-bcd6-c51d1757fc85"
@@ -22,7 +22,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Famílias e números\n\nAo falarmos sobre nossas famílias, é possível pensar que os números podem ser utilizados com elas para contar as pessoas. Mas esta não é a única maneira como podemos utilizar os números com as famílias.\n\nNesta aula, iremos aprender como as famílias podem ser utilizadas para entendermos os números.",
+               "text": "#### Famílias e números\n\nPodemos usar os números para contar as pessoas da nossa família. Mas as famílias também podem nos ajudar a entender os números.\n\nNesta aula, vamos ver como.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -58,7 +58,7 @@
          ],
          "text": [
             {
-               "text": "#### Pensando\n\nA primeira relação das famílias com os números está na ordem dos números.\n\nÉ possível um filho nascer antes dos pais?",
+               "text": "#### Pensando\n\nEm uma família, existe uma ordem: algumas pessoas nascem antes de outras.\n\nUm filho pode nascer antes dos pais?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -72,7 +72,7 @@
          "prev": "",
          "jumpTo": "",
          "answer": "no",
-         "score": 1
+         "score": 2
       },
       {
          "id": "d50b202e-78b9-4c78-8cfa-ea64eafebf2a",
@@ -106,7 +106,7 @@
          ],
          "text": [
             {
-               "text": "#### Sempre em ordem\n\nDa mesma maneira que uma mãe nasce antes de um filho, os números também seguem uma ordem. Ao contarmos, sempre começamos do zero ao nove (0, 1, 2, 3, 4, 5, 6, 7, 8, 9).\n\nEsta não é a única relação entre famílias e números. Vejamos a figura abaixo:",
+               "text": "#### Sempre em ordem\n\nOs pais sempre nascem antes dos filhos. Os números também seguem uma ordem. Quando contamos, vamos do zero ao nove: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.\n\nA figura abaixo mostra um altar de pedra muito antigo. Nele, há reis de uma cidade, um depois do outro, em ordem.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -172,7 +172,7 @@
          ],
          "text": [
             {
-               "text": "#### Lendo o altar\n\nO altar de Copán possui gerações de uma família que governou a cidade de Copán, Honduras. Neste altar, as gerações são colocadas uma ao lado da outra, ou seja, em sequência.\n\nOs números também são tratados em sequência e estão ligados como uma família. Vejamos:\n\nDesde que um bebê nasce até se tornar pai, ele vive a primeira parte da sua vida, representada pelos números de zero a nove. Este período também é conhecido como o período das unidades, quando ele não é responsável por outros.\n\nA partir do momento em que nos tornamos pais (pai ou mãe), não estamos mais sozinhos. Passamos a ter responsabilidade por alguém, indicando que temos mais uma geração - ou ordem numérica, as dezenas, enquanto nosso bebê se torna a unidade que um dia fomos.",
+               "text": "#### Lendo o altar\n\nO altar fica em Copán, Honduras. Os reis estão lado a lado, do primeiro ao último.\n\nOs números também são organizados como uma família, com filhos e pais:\n- As **unidades** são como os filhos. Elas vão de 0 a 9.\n- As **dezenas** são como os pais. Uma dezena é um grupo de dez unidades.\n\nNo número 25, o 2 mostra as dezenas e o 5 mostra as unidades.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -195,7 +195,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Continuidade\n\nQuando temos uma nova geração, nossa contagem é igual à de quando éramos apenas unidades, ou seja, de 0 a 9. Mas, por termos passado pela fase do zero quando éramos apenas unidades, quando temos uma criança, já começamos a partir do 1.\n\nEsta não é a única mudança. A partir de agora, vemos a fase das unidades da criança de forma diferente. Dessa forma, a cada vez que uma criança avança de um número para o seguinte, como pais, é como se tivéssemos passado por todos os números de 0 a 9.",
+               "text": "#### Continuidade\n\nO que acontece depois do 9? Não há outro algarismo para usar. Então fazemos um grupo de dez: as dezenas começam com 1, e as unidades voltam a 0. Esse é o número 10.\n\nDepois as unidades crescem de novo: 11, 12, 13... até 19. Em seguida, as dezenas mudam para 2, e temos 20.\n\nCada vez que as dezenas aumentam um, as unidades passam por todos os algarismos de 0 a 9.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -231,7 +231,7 @@
          ],
          "text": [
             {
-               "text": "#### Etapas\n\nEm outras palavras, nossa vida pode ser entendida como a seguinte tabela:",
+               "text": "#### Etapas\n\nEsta tabela mostra os números de 0 a 99. Em cada linha, a dezena é a mesma, e as unidades vão de 0 a 9.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -276,7 +276,7 @@
          ],
          "text": [
             {
-               "text": "#### Regra\n\nObserve que, na tela anterior, nós nunca mudamos para a próxima etapa da vida antes que as unidades chegassem ao 9.\n\nDiante disso, podemos concluir que só é possível passar para a próxima dezena - as etapas da vida dos pais - quando as unidades atingem o número 9.",
+               "text": "#### Regra\n\nNa tela anterior, só passamos para a próxima linha depois que as unidades chegaram ao 9.\n\nEsta é a regra: depois do 9, as unidades voltam a 0, e as dezenas aumentam um. Por exemplo, depois do 29 vem o 30.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -299,7 +299,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusão\n\nNesta aula, aprendemos como os números e as famílias estão ligados entre si e seguem uma ordem.\n\nAlém disso, aprofundamos a relação entre pais e filhos vendo que o entendimento dos pais sobre a vida dos filhos é maior do que aquele que tínhamos sobre a nossa própria vida quando éramos mais jovens.\n\nE isso tudo é só o começo. Nosso entendimento da vida e dos números será estudado cada vez mais nas próximas aulas.",
+               "text": "#### Conclusão\n\nNesta aula, aprendemos que os números seguem uma ordem, como as famílias. As unidades são como os filhos, e as dezenas são como os pais.\n\nIsso é só o começo. Nas próximas aulas, vamos conhecer mais membros dessa família!",
                "source": [],
                "date_time": null,
                "isTable": false,

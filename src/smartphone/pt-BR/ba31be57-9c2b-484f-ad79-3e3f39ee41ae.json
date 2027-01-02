@@ -1,5 +1,5 @@
 {
-   "title": "Igualdade Histórica (Metates)",
+   "title": "Igualdade Histórica",
    "index": "Equality",
    "sources": [
       "ba31be57-9c2b-484f-ad79-3e3f39ee41ae"
@@ -22,7 +22,7 @@
          "source_menu": [],
          "text": [
             {
-                "text": "#### Igualdade Histórica\n\nComparar não é só matemática. Fazemos isso o tempo todo — para decidir ou para entender o passado.\n\nVamos ver um exemplo e aprender a comparar provas históricas.",
+               "text": "#### Igualdade Histórica\n\nNão comparamos só na matemática. Comparamos o tempo todo: para escolher uma fruta na feira, por exemplo, ou para entender o passado.\n\nQuando comparamos coisas que as pessoas fizeram há muito tempo, queremos saber: elas são mesmo iguais? Quem as fez?\n\nVamos aprender como fazer isso com um exemplo.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -71,7 +71,7 @@
          ],
          "text": [
             {
-                "text": "#### Mapeando\n\nExiste uma região que hoje abrange vários países. No passado, seus limites eram outros, mas os povos compartilhavam vários traços culturais.\n\nEla se chama Mesoamérica. Veja no mapa:",
+               "text": "#### Uma região no mapa\n\nNosso exemplo vem de uma região chamada **Mesoamérica**. Hoje, existem vários países nela.\n\nNo passado, as fronteiras eram outras. Mas os povos que viviam ali tinham muitas coisas em comum na sua cultura, ou seja, no seu modo de viver.\n\nEncontre essa região no mapa:",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -80,7 +80,7 @@
                "PostMention": ""
             },
             {
-               "text": "<p class=\"desc\"><img id=\"imgGeo14\" onclick=\"htImageZoom('imgGeo14', '0%')\" src=\"\" class=\"imgcenter\"/><b>Figura 1</b>: Neste mapa, o continente está destacado © Mapswire (<htcite0>)</p>",
+               "text": "<p class=\"desc\"><img id=\"imgGeo14\" onclick=\"htImageZoom('imgGeo14', '0%')\" src=\"\" class=\"imgcenter\"/><b>Figura 1</b>: A Mesoamérica aparece em verde © Mapswire (<htcite0>)</p>",
                "source": [
                   {
                      "type": 1,
@@ -142,7 +142,7 @@
          ],
          "text": [
             {
-                "text": "#### Objetos\n\nNessa região, há metates como o da foto em vários museus. São pedras usadas para moer milho.",
+               "text": "#### Uma pedra para moer milho\n\nIsto é um **metate**: uma pedra usada para moer milho, ou seja, para amassar o milho até virar pó.\n\nEste metate parece um jaguar, que também chamamos de onça-pintada. Você consegue achar a cabeça e o rabo? Vários museus da região têm metates como este.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -191,7 +191,7 @@
          "source_menu": [],
          "text": [
             {
-                "text": "#### Pensando\n\nEsses objetos podem ter sido feitos por um único povo e levados a outras regiões, em vez de criados separadamente por povos diferentes.\n\n**Podemos descobrir qual é o caso?**",
+               "text": "#### Pensando\n\nEncontramos metates parecidos em lugares diferentes. Como isso aconteceu? Há duas ideias:\n\n- Um só povo fez os metates, e depois eles foram levados para outros lugares.\n\n- Povos diferentes fizeram os metates, cada um no seu lugar.\n\n**Podemos descobrir qual ideia está certa?**",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -240,7 +240,7 @@
          ],
          "text": [
             {
-                "text": "#### Além das aparências\n\nSó comparar altura e largura não basta. Precisamos verificar também a idade do objeto — ou de outros objetos encontrados no mesmo local.\n\nNo caso dos metates, outras provas mostram que foram feitos na Costa Rica, onde está a maioria dos exemplares.",
+               "text": "#### Procurando pistas\n\nPara descobrir, trabalhamos como detetives: procuramos pistas.\n\nComparar a altura e a largura não basta. Também precisamos saber a idade do objeto, ou a idade de outros objetos encontrados no mesmo lugar.\n\nNo caso destes metates, as pistas mostram que eles foram feitos na Costa Rica. É lá que está a maioria deles.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -258,28 +258,28 @@
          "position": ""
       },
       {
-        "id": "1304d59e-9777-418e-a4d6-ddd3d57e34d5",
-        "audio": "",
-        "smile": "party",
-        "source_menu": [],
-        "text": [
-          {
-            "text": "#### Conclusão\n\nPara saber se duas coisas são iguais, não basta olhar a aparência. É preciso analisar o contexto — o que está ao redor.\n\nVimos isso na prática com um metate da Mesoamérica.",
-            "source": [],
-            "date_time": null,
-            "isTable": false,
-            "imgdesc": "",
-            "format": "markdown",
-            "PostMention": ""
-          }
-        ],
-        "desc": null,
-        "next": "",
-        "prev": "",
-        "jumpTo": "",
-        "answer": null,
-        "score": 1,
-        "position": ""
+         "id": "1304d59e-9777-418e-a4d6-ddd3d57e34d5",
+         "audio": "",
+         "smile": "party",
+         "source_menu": [],
+         "text": [
+            {
+               "text": "#### Conclusão\n\nDuas coisas podem ser parecidas, mas só olhar não basta para saber se são iguais.\n\nTambém precisamos estudar o **contexto**, ou seja, o que está ao redor delas: onde foram encontradas, que idade têm e o que estava por perto.\n\nFoi assim que descobrimos de onde vieram os metates.",
+               "source": [],
+               "date_time": null,
+               "isTable": false,
+               "imgdesc": "",
+               "format": "markdown",
+               "PostMention": ""
+            }
+         ],
+         "desc": null,
+         "next": "",
+         "prev": "",
+         "jumpTo": "",
+         "answer": null,
+         "score": 1,
+         "position": ""
       }
    ]
 }

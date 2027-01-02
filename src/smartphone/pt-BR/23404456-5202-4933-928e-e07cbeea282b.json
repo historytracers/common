@@ -1,5 +1,5 @@
 {
-   "title": "Etruscan-Roman Tens",
+   "title": "Dezenas Etrusco-Romanas",
    "index": "Another Way to Count",
    "sources": [
       "23404456-5202-4933-928e-e07cbeea282b"
@@ -72,7 +72,7 @@
          ],
          "text": [
             {
-               "text": "#### Introdução\n\nEm aulas anteriores, aprendemos a contar até 10 com três símbolos etrusco-romanos: I, V e X. Mas esses não são os únicos símbolos numéricos que eles usam.\n\nNesta aula, vamos aprender a usar os símbolos do 50 (L) e do 100 (C) e a escrever os números entre eles.",
+               "text": "#### Introdução\n\nJá sabemos escrever até 10 com três símbolos: I, V e X.\n\nNesta aula, vamos conhecer mais dois: L (50) e C (100). Com eles, podemos escrever todos os números até 100!",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -145,7 +145,7 @@
          ],
          "text": [
             {
-               "text": "#### Como Antes\n\nQuando estudamos os números etrusco-romanos entre 1 (I) e 10 (X), vimos que, no meio do caminho, havia o número 5 (V).\n\nAgora faremos o mesmo com os números entre 10 (X) e 100 (C): no meio do caminho está o número 50 (L).\n\nObserve as duas linhas abaixo. A primeira mostra o caminho de 1 a 10; a segunda mostra o de 10 a 100:",
+               "text": "#### Como Antes\n\nNo meio do caminho entre 1 (I) e 10 (X), está o 5 (V). No meio do caminho entre 10 (X) e 100 (C), está o 50 (L).\n\nVeja os dois caminhos:",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -236,7 +236,7 @@
          ],
          "text": [
             {
-               "text": "#### Entre X e XX\n\nA lógica que usamos entre 1 (I) e 10 (X) também funciona entre 10 (X) e 20 (XX). A principal diferença é que agora mantemos o X à frente dos outros símbolos para mostrar que estamos contando dezenas.\n\nVeja os números de 10 a 20:",
+               "text": "#### Entre X e XX\n\nDe 11 a 19, escrevemos primeiro o X. Depois, escrevemos os números que já conhecemos: XI é 10 + 1, e XV é 10 + 5.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -327,7 +327,7 @@
          ],
          "text": [
             {
-               "text": "#### Nada Muda, Exceto...\n\nUsamos a mesma lógica para os números entre as outras dezenas, mas precisamos prestar atenção a um detalhe. Primeiro, veja a tabela abaixo:",
+               "text": "#### Nada Muda, Exceto...\n\nPara cada dezena, escrevemos um X: X, XX, XXX. Mas olhe com atenção o número 40:",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -369,7 +369,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nNa tela anterior, escrevemos 40 como XL em vez de IL.\n\nEssa é a forma correta de representar 40?",
+               "text": "#### Pensando\n\nNa tela anterior, escrevemos 40 como XL, que é 10 antes de 50.\n\nEsse é o jeito certo de escrever 40?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -442,7 +442,7 @@
          ],
          "text": [
             {
-               "text": "#### É 10, Não 1\n\nPara escrever 40 como XL, devemos usar X (10) em vez de I (1), porque o X fica 10 unidades antes do 50 (L).\n\nO símbolo colocado antes sempre representa a categoria que estamos contando: nas dezenas, ele vale 10, e não 1.\n\nVeja os números entre 40 (XL) e 50 (L):",
+               "text": "#### É 10, Não 1\n\nSim! Para chegar a 40, tiramos 10 de 50. Por isso, escrevemos X antes do L, e não I.\n\nVeja os números de 40 a 50:",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -533,7 +533,7 @@
          ],
          "text": [
             {
-               "text": "#### E Agora...\n\nCom tudo o que aprendemos até aqui, podemos completar a tabela das dezenas. Veja os números de 50 (L) a 100 (C):",
+               "text": "#### E Agora...\n\nDepois do 50, escrevemos as dezenas à direita do L: LX é 60. E 90 é XC, que é 10 antes de 100.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -624,7 +624,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusão\n\nNesta aula, aprendemos a escrever os números entre 10 e 99 — as dezenas. Preencher o espaço entre duas dezenas (X...XX, XX...XXX, ..., XC...C) segue a mesma ideia de uma aula anterior. A diferença é que agora usamos mais símbolos.\n\nQuando um símbolo fica antes de outro maior, subtraímos 10; caso contrário, somamos 10.",
+               "text": "#### Conclusão\n\nNesta aula, aprendemos a escrever os números de 10 a 100. Esta é a regra:\n- Um símbolo menor **depois** de um maior: somamos. XI é 10 + 1.\n- Um símbolo menor **antes** de um maior: subtraímos. IX é 10 − 1, e XC é 100 − 10.",
                "source": null,
                "date_time": null,
                "isTable": false,

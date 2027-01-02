@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introducción\n\nEn la clase anterior medimos la longitud de un objeto en una sola dirección: a lo largo de la regla horizontal.\n\nPero los objetos, las personas y las plantas no son líneas. También tienen altura.\n\nEn esta clase vamos a medir en dos direcciones: horizontal y vertical.",
+               "text": "#### Introducción\n\nEn la clase anterior, medimos en una dirección: de un lado al otro.\n\nPero las personas, las plantas y las puertas también tienen **altura**: cuánto miden de abajo hacia arriba.\n\nEn esta clase, mediremos en **dos direcciones**:\n\n- **Horizontal:** de un lado al otro, como una persona acostada.\n\n- **Vertical:** de abajo hacia arriba, como una persona de pie.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### Paso a Paso\n\nYa conoces el método. Medir con una regla en vertical sigue los mismos tres pasos:\n\n- Coloca la regla junto al borde del objeto, con un extremo en la marca 0.\n- Mantén el objeto recto, sin inclinarlo.\n- Lee la marca del otro extremo: ese número es la altura.",
+               "text": "#### Paso a Paso\n\nPara medir la altura, ponemos la regla de pie. Los pasos son los mismos que ya conoces:\n\n- **Paso 1:** coloca la regla al lado del objeto, con el 0 abajo, donde empieza el objeto.\n\n- **Paso 2:** mantén el objeto recto, sin inclinarlo.\n\n- **Paso 3:** mira la parte más alta del objeto. ¡El número que está allí es la altura!",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -110,7 +110,7 @@
          ],
          "text": [
             {
-               "text": "#### Ejemplo\n\nObserva el cuadrado junto a la regla vertical: empieza en 0 y llega hasta la marca 5, así que su altura es 5.\n\nLa regla va de 0 a 10, y el cuadrado ocupa las 5 primeras marcas, de abajo hacia arriba.",
+               "text": "#### Ejemplo\n\nAhora la regla está de pie. El cuadrado azul empieza en el 0, abajo, y su parte más alta llega al 5.\n\nEntonces, la altura del cuadrado es **5**.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -134,7 +134,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nUna sola dirección cuenta solo una parte de la historia.\n\n¿Podemos medir en ambas direcciones, horizontal y vertical, para comparar mejor dos objetos?",
+               "text": "#### Pensando\n\nImagina dos cajas con la misma altura. Una es estrecha, y la otra es muy ancha. Solo la altura no nos cuenta todo.\n\nSi medimos en las dos direcciones, horizontal y vertical, ¿podemos comparar mejor las cajas?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -171,7 +171,7 @@
          ],
          "text": [
             {
-               "text": "#### Comparando\n\nDos rectángulos son exactamente iguales solo cuando tienen el mismo ancho y la misma altura.\n\nLas reglas de arriba y de abajo muestran el ancho. La regla al lado de cada rectángulo muestra la altura.\n\nEn la próxima pantalla lo probarás con la aplicación.",
+               "text": "#### Comparando\n\nVamos a comparar **rectángulos**: figuras con cuatro lados y esquinas rectas, como una puerta o una hoja de papel. Necesitamos dos medidas:\n\n- **Ancho:** cuánto mide de un lado al otro.\n\n- **Altura:** cuánto mide de abajo hacia arriba.\n\nDos rectángulos tienen el mismo tamaño solo cuando las dos medidas son iguales. ¡En la próxima pantalla lo probarás!",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -208,7 +208,7 @@
          ],
          "text": [
             {
-               "text": "#### Práctica\n\nPulsa los botones de más y menos para cambiar el ancho y la altura de cada rectángulo.\n\nLee la oración de abajo. Después, intenta que el rectángulo 1 sea igual al rectángulo 2.",
+               "text": "#### Práctica\n\nToca **+** y **−** para cambiar el ancho y la altura. ¿Puedes hacer que los dos rectángulos sean iguales?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -245,7 +245,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn esta clase medimos con una regla en dos direcciones: horizontal y vertical. Esto nos ayuda a ver si dos objetos tienen el mismo ancho y la misma altura.\n\nLa comparación aún no está completa: dos objetos pueden tener las dos medidas iguales y aun así diferir en otros aspectos, como el color o la forma.",
+               "text": "#### Conclusión\n\nAhora sabemos medir en dos direcciones:\n\n- **Ancho:** de un lado al otro.\n\n- **Altura:** de abajo hacia arriba.\n\nCon dos medidas, comparamos mejor los objetos. Pero recuerda: dos objetos pueden tener el mismo ancho y la misma altura y aun así ser diferentes en otras cosas, como el color o la forma.",
                "source": null,
                "date_time": null,
                "isTable": false,

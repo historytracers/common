@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Practice Exercise\n\nReading about addition helps, but practice is essential for real understanding. Below is an addition written vertically, column by column, from the units to the hundreds. In each column:\n\n1. The light blue squares show the digit already in the column.\n2. Use the up button to add one square and the down button to remove one square, until the light yellow squares match the bottom digit of the second number.\n3. When the count reaches ten squares, those ten are grouped and become the 1 carried to the next order.\n\nBefore clicking the buttons, look at the complement of the value already in the column: the complement tells you how many squares are still missing to reach ten. Then associate the squares with the result — the group of ten becomes the 1 carried to the next order, and the squares left outside the group are the digit that stays in the column.\n\nWhen you finish the calculation, you will receive a medal (🥇) and you can move on to the next problem by clicking the button below.",
+               "text": "#### Practicing Addition\n\nReading helps, but we really learn by practicing! You will add two numbers, one column at a time: first the units, then the tens, then the hundreds. In each column:\n\n1. The light blue squares show the digit at the top, plus the 1 that came from the column on the right, if there is one.\n2. The light yellow squares are yours! Tap the up arrow to add one and the down arrow to remove one, until you have as many as the digit at the bottom.\n3. When there are ten squares, they become a group: it is the 1 that we carry to the next column. The squares outside the group stay in the column.\n\nTip: before tapping, think of the complement. How many squares are missing to reach ten?\n\nAt the end of each addition, you win a medal (🥇) and can try another one!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### Practicing Addition\n\nSolve the addition column by column, starting from the units. In each column, use the buttons to add or remove squares until the light yellow squares match the bottom digit of the second number. When the count reaches ten, those ten become the 1 carried to the next order.",
+               "text": "#### Practicing Addition\n\nAdd one column at a time, starting with the units. Tap the arrows to add or remove light yellow squares, until you have as many as the digit at the bottom. Ten squares become a group: it is the 1 that we carry to the next column.",
                "source": [],
                "date_time": null,
                "isTable": false,

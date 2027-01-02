@@ -22,7 +22,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Number Families\n\nSo far, we have seen how we can relate the life of parents to their children through numbers with units and tens.\n\nBut in life, we need to count much more than 99 quantities.\n\nIn this lesson, we will expand on this knowledge.",
+               "text": "#### Number Families\n\nIn Part 1, we saw that the units are like the children and the tens are like the parents. With them, we can count up to 99.\n\nBut in life, we need to count many more than 99 things!\n\nIn this lesson, we will see how the family of numbers grows.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -46,7 +46,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Thinking\n\nTo use numbers greater than 99, would it be enough to start a new number family — order — starting at 100 and going up to 199, then 200 to 299, and so on?",
+               "text": "#### Thinking\n\nFamilies have children, parents, and grandparents. After 99, we have no more digits to use in the units and in the tens.\n\nTo write 100, do we need a new member in the family of numbers?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -70,7 +70,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Logic\n\nThe change from one number family to the next — order — always happens the same way when we work with numbers. Whenever all the previous orders reach 9, the next digit increases by one and the previous ones go back to zero.\n\nLet us see some examples:\n\n- After 99 we have 100\n- After 999 we have 1000\n- After 9,999 we have 10,000\n\nAnd so on.",
+               "text": "#### Logic\n\nThe rule is always the same. When all the digits are 9, they go back to 0, and a 1 appears in front of them.\n\nLet us see some examples:\n\n- After 99 comes 100\n- After 999 comes 1,000\n- After 9,999 comes 10,000\n\nAnd so on.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -94,7 +94,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Do Orders Have Names?\n\nWe have already said that numbers have their generations — orders — which we call units and tens. Do the other orders also have names?",
+               "text": "#### Do Orders Have Names?\n\nEach member of the family of numbers is called an **order**. The order shows the place of a digit in the number.\n\nWe already know two orders: the units and the tens. Do the others also have names?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -155,7 +155,7 @@
          ],
          "text": [
             {
-               "text": "#### My Name Is\n\nIn the same way that we have a name, our parents have theirs, and our grandparents had theirs, as happens on Altar Q of Copán, Honduras.",
+               "text": "#### My Name Is\n\nWe have a name. Our parents and grandparents have names too. The kings on Altar Q, in Copán, Honduras, also had theirs.\n\nIt is the same with the orders: each one has its own name.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -210,7 +210,7 @@
          ],
          "text": [
             {
-               "text": "#### Naming Numbers\n\nEvery number has its name, but here we will only deal with number families, or orders.\n\nThese number families follow a pattern shown below:",
+               "text": "#### Naming Numbers\n\nThe table shows the name of each order, with its first and last number. Each new order has one more digit than the one before it.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -219,7 +219,7 @@
                "PostMention": ""
             },
             {
-               "text": "|Family / Order|First number|Last number|\n|-----|-----|------|\n|Unit|0|9|\n|Ten|10|99|\n|Hundred|100|999|\n|Thousand|1,000|9,999|\n|Ten thousand|10,000|99,999|\n|Hundred thousand|100,000|999,999|\n|Million|1,000,000|9,999,999|\n|Ten million|10,000,000|99,999,999|\n|Hundred million|100,000,000|999,999,999|\n|Billion|1,000,000,000|9,999,999,999|",
+               "text": "|Order|First number|Last number|\n|-----|-----|------|\n|Unit|0|9|\n|Ten|10|99|\n|Hundred|100|999|\n|Thousand|1,000|9,999|\n|Ten thousand|10,000|99,999|\n|Hundred thousand|100,000|999,999|\n|Million|1,000,000|9,999,999|\n|Ten million|10,000,000|99,999,999|\n|Hundred million|100,000,000|999,999,999|\n|Billion|1,000,000,000|9,999,999,999|",
                "source": [],
                "date_time": [],
                "isTable": true,
@@ -243,7 +243,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Thinking\n\nOn the previous screen, we listed numbers up to almost ten billion. Are there more numbers?",
+               "text": "#### Thinking\n\nThe last number in the table was 9,999,999,999. It is almost ten billion! Are there numbers bigger than this one?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -267,7 +267,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusion\n\nIn this lesson, we saw that numbers are grouped into families. Each family ends when all its orders reach the value 9. When that happens, we move to the next family.\n\nAlthough we have only listed a few number families, this is not the end.\n\nIn the next lessons, we will continue studying other numbers.",
+               "text": "#### Conclusion\n\nIn this lesson, we learned that numbers are organized in orders: units, tens, hundreds, thousands, and many others. When all the digits reach 9, a new order begins.\n\nWe saw only some of the orders. The family of numbers does not end here!\n\nIn the next lessons, we will keep studying numbers.",
                "source": [],
                "date_time": null,
                "isTable": false,

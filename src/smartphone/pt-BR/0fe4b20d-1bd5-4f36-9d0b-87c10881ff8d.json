@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introdução\n\nJá conhecemos uma comparação: a igualdade (=). Duas coisas são iguais quando uma mudança em um lado é compensada pela mesma mudança no outro.\n\nAgora acrescentamos duas mais: maior e menor.",
+               "text": "#### Introdução\n\nEm uma aula anterior, aprendemos o sinal de igual (=). Ele mostra que dois lados são iguais.\n\nMas muitas coisas não são iguais! Uma árvore pode ser mais alta que outra, e uma sacola pode ter mais laranjas que outra.\n\nNesta aula, vamos aprender dois sinais novos: um quer dizer **maior** e o outro quer dizer **menor**.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,11 +73,11 @@
          ],
          "text": [
             {
-               "text": "#### Uma Régua\n\nUma régua é uma tira com marcas. As marcas longas mostram 0, 10, 20 … até 100. As marcas curtas mostram os valores intermediários.\n\nObserve: cada marca está sempre na mesma distância da seguinte.",
+               "text": "#### Uma Régua\n\nUma **régua** é uma tira com marcas. Leia os números dela da esquerda para a direita: 0, 10, 20 e assim por diante, até 100.\n\nAs marcas longas têm um número. As marcas curtas entre elas são dos outros números, como 1, 2 e 3.\n\nOlhe com atenção: cada marca está sempre à mesma distância da seguinte.",
                "source": null,
                "date_time": null,
                "isTable": false,
-               "imgdesc": "Uma escala centesimal, ou seja, uma régua com marcas de 0 a 100.",
+               "imgdesc": "Uma régua com marcas de 0 a 100.",
                "format": "markdown",
                "PostMention": ""
             },
@@ -86,12 +86,12 @@
                "source": null,
                "date_time": null,
                "isTable": false,
-               "imgdesc": "Uma escala centesimal, ou seja, uma régua com marcas de 0 a 100.",
+               "imgdesc": "Uma régua com marcas de 0 a 100.",
                "format": "html",
                "PostMention": ""
             },
             {
-               "text": "*Figura 1: Uma escala centesimal. As marcas longas indicam as dezenas, e as marcas menores representam os valores intermediários.*",
+               "text": "*Figura 1: Uma régua com marcas de 0 a 100.*",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -140,7 +140,7 @@
          ],
          "text": [
             {
-               "text": "#### Um Número Que Vem Depois É Maior\n\nNa régua, um número que vem depois de outro é maior. Usamos o símbolo (>), então **21 > 20** significa “21 é maior que 20”.",
+               "text": "#### Um Número Que Vem Depois É Maior\n\nImagine que você caminha sobre a régua. Você começa no 0 e vai para a direita. Os números ficam cada vez maiores!\n\nEntão, um número que vem **depois** de outro é **maior**. Por exemplo, o 21 vem depois do 20. Escrevemos:\n\n**21 > 20**\n\nLemos assim: \"21 é maior que 20\".",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -189,7 +189,7 @@
          ],
          "text": [
             {
-               "text": "#### Um Número Que Vem Antes É Menor\n\nNa régua, um número que vem antes de outro é menor. Usamos o símbolo (<), então **20 < 21** significa “20 é menor que 21”.",
+               "text": "#### Um Número Que Vem Antes É Menor\n\nAgora caminhe de volta, em direção ao 0. Os números ficam cada vez menores.\n\nEntão, um número que vem **antes** de outro é **menor**. Por exemplo, o 20 vem antes do 21. Escrevemos:\n\n**20 < 21**\n\nLemos assim: \"20 é menor que 21\".\n\nVocê percebeu? É o mesmo desenho do outro sinal, virado para o outro lado.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -213,7 +213,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nNa régua, o 100 vem depois do 20.\n\nIsso significa que 100 é maior que 20?",
+               "text": "#### Pensando\n\nLembre-se da caminhada sobre a régua. Passamos primeiro pelo 20 e só muito depois chegamos ao 100.\n\nO 100 é maior que o 20?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -262,7 +262,7 @@
          ],
          "text": [
             {
-               "text": "#### A Mesma Lógica\n\nUm número depois de outro é sempre maior; um número antes de outro é sempre menor — não importa a distância.\n\nQuando a diferença é enorme, a matemática oferece um atalho: ≫ lê-se “muito maior que”, como em **1000000 ≫ 20**, e ≪ lê-se “muito menor que”, como em **20 ≪ 1000000**.",
+               "text": "#### A Mesma Lógica\n\nNão importa se dois números estão perto ou longe um do outro. O que vem depois é sempre maior, e o que vem antes é sempre menor.\n\nQuando os números estão muito longe um do outro, podemos usar sinais duplos:\n\n- **≫** quer dizer \"muito maior que\": **1.000.000 ≫ 20**\n\n- **≪** quer dizer \"muito menor que\": **20 ≪ 1.000.000**",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -323,7 +323,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusão\n\nEm uma régua, as marcas estão igualmente espaçadas. Um número depois de outro é maior; um número antes de outro é menor.\n\n**Dica:** o lado aberto de > ou < sempre aponta para o número maior. Em **21 > 20**, a abertura aponta para 21.",
+               "text": "#### Conclusão\n\nA régua nos ajudou a comparar números:\n\n- O número que vem depois é maior: **21 > 20**\n\n- O número que vem antes é menor: **20 < 21**\n\n**Dica:** o lado aberto do sinal é como uma boca que quer comer o número maior. Olhe os dois exemplos: a boca está sempre aberta para o 21!",
                "source": null,
                "date_time": null,
                "isTable": false,

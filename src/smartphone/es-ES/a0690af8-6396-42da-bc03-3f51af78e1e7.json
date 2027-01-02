@@ -35,7 +35,7 @@
          ],
          "text": [
             {
-               "text": "#### Somos humanos, pero diferentes\n\nNo existen dos personas iguales. Ni siquiera los hermanos gemelos son completamente iguales.\n\nPara aumentar nuestros conocimientos, necesitamos entender quiénes somos y cómo aprendemos.\n\nEn esta lección, vamos a conocernos mejor.",
+               "text": "#### Somos humanos, pero diferentes\n\nNo existen dos personas iguales. Ni siquiera los hermanos gemelos son completamente iguales.\n\nPara aprender más, necesitamos entender quiénes somos y cómo aprendemos.\n\nEn esta lección, vamos a conocernos mejor.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -71,7 +71,7 @@
          ],
          "text": [
             {
-               "text": "#### Comparaciones\n\nA veces simplificamos las cosas para hacerlas más fáciles. Pero esto puede llevarnos a errores.\n\nUn ejemplo es el modo en que entendemos la **inteligencia**.\n\nAlgunas personas dicen que una persona es más inteligente que otra. Tenemos que pensar en esto.",
+               "text": "#### Comparaciones\n\nA veces simplificamos las cosas para entenderlas mejor. Pero esto puede llevarnos a errores.\n\nUn ejemplo es el modo en que vemos la **inteligencia**, que es nuestra capacidad de aprender, pensar y resolver problemas.\n\nAlgunas personas dicen que una persona es más inteligente que otra. Vamos a pensar en esto.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -142,7 +142,7 @@
          ],
          "text": [
             {
-               "text": "#### Ampliando el horizonte\n\nDurante mucho tiempo, las personas no entendían bien la **inteligencia**. Por eso, creíamos que solo existía un tipo de inteligencia.\n\nEsto causó comparaciones injustas. Tampoco creábamos herramientas que ayudaran a todos a aprender.\n\nPero investigaciones de científicos como Howard Gardner nos mostraron que existen diferentes tipos de inteligencia.",
+               "text": "#### Viendo más lejos\n\nDurante mucho tiempo, muchas personas creyeron que solo existía un tipo de **inteligencia**.\n\nEsto causó comparaciones injustas. También hizo más difícil crear herramientas que ayudan a todos a aprender.\n\nEntonces un científico llamado Howard Gardner tuvo una idea diferente: existen varios tipos de inteligencia.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -177,6 +177,18 @@
             },
             {
                "type": 1,
+               "uuid": "15193f0f-e1b5-551c-b305-0b1402dd1efc",
+               "text": "Waterhouse, L. (2006)",
+               "page": "https://doi.org/10.1207/s15326985ep4104_1",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2006",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "81e9393b-d5b6-4b04-91bd-417e943d3e97",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5",
@@ -190,7 +202,7 @@
          ],
          "text": [
             {
-               "text": "#### Tipos de inteligencia\n\nHoward Gardner mostró que la inteligencia no es una única habilidad. Identificó nueve tipos de inteligencia, que se muestran en el gráfico a continuación.",
+               "text": "#### Tipos de inteligencia\n\nHoward Gardner describió primero siete tipos. Después, añadió el tipo naturalista y pensó en uno más: el existencial.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -199,7 +211,7 @@
                "PostMention": ""
             },
             {
-               "text": "- Lingüístico-verbal\n- Lógico-matemática\n- Visual-espacial\n- Musical\n- Corporal-cinestésica\n- Intrapersonal\n- Interpersonal\n- Naturalista\n- Existencial",
+               "text": "- Lingüístico-verbal: usar las palabras\n- Lógico-matemática: números y lógica\n- Visual-espacial: imágenes y espacios\n- Musical: sonidos y ritmos\n- Corporal-cinestésica: usar el cuerpo\n- Intrapersonal: conocerse a uno mismo\n- Interpersonal: entender a los demás\n- Naturalista: entender la naturaleza\n- Existencial: preguntar por qué existimos",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -219,10 +231,23 @@
          "id": "e37d3d2d-a7c8-47d6-9940-f40ce3573b17",
          "audio": "",
          "smile": "happy",
-         "source_menu": [],
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "15193f0f-e1b5-551c-b305-0b1402dd1efc",
+               "text": "Waterhouse, L. (2006)",
+               "page": "https://doi.org/10.1207/s15326985ep4104_1",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2006",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
          "text": [
             {
-               "text": "#### Entendiendo el gráfico\n\nNuestros diferentes tipos de inteligencia influyen en cómo aprendemos mejor. Algunas personas aprenden mejor leyendo. Otras aprenden mejor dibujando. Otras aprenden mejor bailando.\n\nAlgunas personas necesitan a alguien cerca. Otras pueden aprender solas.\n\nPor eso, esta app tomó una decisión...",
+               "text": "#### Entendiendo el gráfico\n\nCada color es un tipo de inteligencia. Todos tenemos un poco de cada uno.\n\nA algunas personas les gusta leer. A otras les gusta dibujar o bailar. Algunas prefieren aprender en compañía, y otras prefieren aprender solas.\n\nLos científicos todavía discuten la idea de Gardner. Pero ver lo mismo de formas diferentes puede ayudarnos a todos a aprender.\n\nPor eso, esta app tomó una decisión...",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -245,7 +270,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Decisión\n\nA partir de la próxima lección, estudiaremos cómo los humanos descubrieron el conocimiento que tenemos hoy. Para ello, crearemos herramientas diferentes. Estas herramientas ayudarán a personas con diferentes tipos de inteligencia a entender cómo crecimos en la vida y en el conocimiento.",
+               "text": "#### Decisión\n\nEn nuestras lecciones, usaremos herramientas diferentes, como textos, figuras y juegos. Así, cada persona puede encontrar buenas formas de aprender.\n\nEn la próxima lección, conoceremos a Sun Tzu, que escribió sobre hacer planes. Después, veremos cómo los humanos descubrieron muchas de las cosas que sabemos hoy.",
                "source": [],
                "date_time": null,
                "isTable": false,

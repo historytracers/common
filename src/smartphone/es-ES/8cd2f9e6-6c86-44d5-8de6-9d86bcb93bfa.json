@@ -1,5 +1,5 @@
 {
-   "title": "Manos en Yupana",
+   "title": "Manos en la Yupana",
    "index": "Another Way to Count",
    "sources": [
       "c742c649-bf12-4d3f-ba8c-52f91455fc95"
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Manos en Yupana\n\nEn la región de Tawantinsuyu resaltada en el mapa, los Incas crearon un sistema numérico ligado a las manos. Haz clic en \"Dibujar para Contar\" para ver cómo representaban los números.",
+               "text": "#### Manos en la Yupana\n\nEl mapa muestra Tawantinsuyu, la tierra de los incas. Ellos usaban la Yupana para contar de una forma que recuerda a nuestras manos.\n\nToca \"Dibujar para Contar\" para aprender cómo.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### Dibujar para Contar\n\nEn esta pantalla vas a aprender cómo se representan los números en la Yupana. Primero, usa las flechas de abajo y observa cómo crecen los números de derecha a izquierda. Luego, observa que los puntos de la pantalla equivalen a las puntas de los dedos. Por último, fíjate en que cada línea de la Yupana no admite números mayores que 9.",
+               "text": "#### Dibujar para Contar\n\nUsa las flechas para cambiar el número y mira cómo los puntos crecen de derecha a izquierda.\n\nCompara los puntos con las puntas de tus dedos. Cada fila de la Yupana muestra 9 como máximo.",
                "source": null,
                "date_time": null,
                "isTable": false,

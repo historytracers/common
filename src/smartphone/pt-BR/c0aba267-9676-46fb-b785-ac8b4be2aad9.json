@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Exercício de prática\n\nLer sobre a soma ajuda, mas praticar é essencial para compreendê-la de verdade. Abaixo há uma soma escrita na vertical, coluna por coluna, das unidades às centenas.\n\nOs valores são verificados à medida que você digita. Se um dígito estiver incorreto, os quadrados são coloridos de acordo com o número digitado, e uma dica lembra o complemento. Quando a soma transporta, os quadrados além do grupo de dez são coloridos, mostrando o dígito que fica na coluna. Quando os dois valores estão corretos, os quadrados são preenchidos, aparece um parabéns e é mostrado o botão que passa para a próxima coluna.\n\nAntes de digitar, observe o complemento do valor que já está na coluna: o complemento diz quantos quadrados ainda faltam para chegar a dez. Se o dígito de baixo for pelo menos o complemento, a soma chega a dez e o 1 é transportado para a próxima ordem; os quadrados que ficam fora do grupo de dez são o dígito que fica na coluna.\n\nAo terminar o cálculo, você poderá passar para o próximo problema clicando no botão abaixo.",
+               "text": "#### Praticando Adição com Valores Digitados\n\nAgora é você quem escreve os números! Some uma coluna de cada vez, começando pelas unidades, e escreva embaixo da linha o dígito que fica na coluna. Se a soma chegar a dez, escreva também 1 na caixinha de cima: é o 1 que vai para a próxima coluna.\n\nVeja um exemplo: 7 + 5. O complemento de 7 é 3, porque faltam 3 para chegar a dez. Temos 5, então chegamos a dez e sobram 2. Escrevemos 2, e vai 1: 7 + 5 = 12.\n\nO aplicativo confere cada número enquanto você escreve. Os quadrados embaixo mostram a soma com cores. Se algo estiver errado, aparece uma dica, e você pode tentar de novo. Quando tudo estiver certo, aparece o botão para a próxima coluna.\n\nNo fim de cada soma, você pode tentar outra.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### Praticando Adição com Valores Digitados\n\nEm cada coluna, some o dígito de baixo do segundo número ao valor que já está na coluna. Digite na linha do resultado o dígito que fica na coluna e, quando a soma chegar a dez, digite 1 na caixa de transporte acima da próxima ordem. Antes de digitar, observe o complemento do valor que já está na coluna: se o dígito de baixo for pelo menos o complemento, a soma chega a dez e o 1 é transportado para a próxima ordem; os quadrados que ficam fora do grupo de dez são o dígito que fica na coluna.",
+               "text": "#### Praticando Adição com Valores Digitados\n\nSome uma coluna de cada vez, começando pelas unidades. Escreva embaixo da linha o dígito que fica na coluna. Se a soma chegar a dez, escreva também 1 na caixinha de cima: é o 1 que vai para a próxima coluna.",
                "source": [],
                "date_time": null,
                "isTable": false,

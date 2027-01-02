@@ -1,5 +1,5 @@
 {
-   "title": "History of the Abacus",
+   "title": "History of Abacuses",
    "index": "AbacusScreen",
    "sources": [
       "716d6fe5-78cc-4fef-85da-11daff12399d",
@@ -26,7 +26,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Introduction\n\nSome tools are created by one people and then adapted by another. When we compare them, the relationship becomes clear.\n\nOther tools look very much alike, but we cannot be sure that one inspired the other.\n\nStill others may be independent inventions: people far apart reaching the same solution.\n\nAll these scenarios appear in the abacuses we start studying in this class.",
+               "text": "#### Introduction\n\nAn **abacus** is a tool for counting. It has small pieces, called markers, that we move to show numbers.\n\nSometimes, one people learned about the abacus from another. Other times, people who lived far apart may have had similar ideas.\n\nIn this lesson, we will meet some of these abacuses.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -75,7 +75,7 @@
          ],
          "text": [
             {
-               "text": "#### Suanpan (算盤)\n\nFrom China (Zhōngguó, 中國) comes the first abacus we are going to study: the Suanpan (算盤). It has two markers on top that represent the value 5. This region of the abacus is also known as Heaven.\n\nBelow, five more markers represent the value 1, in a region named Earth.\n\nWe show a number on this abacus by moving the markers toward the bar.",
+               "text": "#### Suanpan (算盤)\n\nThe Suanpan (算盤) is an abacus from China. A bar divides it into two parts:\n- Above the bar, called Heaven, each column has 2 markers. Each one is worth 5.\n- Below the bar, called Earth, each column has 5 markers. Each one is worth 1.\n\nTo show a number, we move the markers toward the bar.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -133,7 +133,7 @@
          ],
          "text": [
             {
-               "text": "#### Soroban (算盤)\n\nFrom Japan (Nippon-koku or Nihon-koku, 日本国) comes the Soroban (算盤), which arrived there from China (Zhōngguó, 中國).\n\nIt differs slightly from the Suanpan (算盤): only one marker on top and four below. Still, we represent numbers in the same way — by moving the markers toward the bar.",
+               "text": "#### Soroban (算盤)\n\nThe Soroban (算盤) is an abacus from Japan. It came from the Chinese abacus, but it has fewer markers:\n- Above the bar, 1 marker worth 5.\n- Below the bar, 4 markers worth 1 each.\n\nWe also show numbers by moving the markers toward the bar.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -179,7 +179,7 @@
          ],
          "text": [
             {
-               "text": "#### Thinking\n\nDo the Suanpan (算盤) and the Soroban (算盤) use the same characters with different sounds?",
+               "text": "#### Thinking\n\nLook at the two names: Suanpan (算盤) and Soroban (算盤).\n\nAre they written with the same characters but spoken with different sounds?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -203,7 +203,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Same Idea, Different Markers\n\nBoth tools share the same idea behind the movements, and both use the same characters (算盤). Their basic difference is the markers.",
+               "text": "#### Same Idea, Different Markers\n\nYes! Japanese writing uses many characters that came from China. That is why 算盤 is spoken in two ways.\n\nThe two abacuses also work in the same way. What changes is the number of markers.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -239,6 +239,18 @@
             },
             {
                "type": 1,
+               "uuid": "f96b12ad-f25e-555d-b7cb-21f6d6af20c1",
+               "text": "Sokolov, V. et al. (2022)",
+               "page": "https://doi.org/10.1177/10323732221132005",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2022",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "1aad8822-1ace-45fd-954e-833799836d1a",
                "text": "Original Text",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=1aad8822-1ace-45fd-954e-833799836d1a",
@@ -252,7 +264,7 @@
          ],
          "text": [
             {
-               "text": "#### Schyoty (счёты)\n\nA third kind of abacus in Asia was developed in Russia. Its name is Schyoty (счёты).\n\nIt follows the same logic as the others for movements: a number is shown by moving the beads. But nothing separates the beads, and every bead has the value of one. It may have been inspired by its neighbors, but we cannot say for sure.",
+               "text": "#### Schyoty (счёты)\n\nThe Schyoty (счёты) is an abacus from Russia, created in the 16th century. It has no bar. In each row, all the beads have the same value.\n\nWe show a number by moving the beads to the left. Researchers still discuss whether the idea came from other peoples.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -297,6 +309,18 @@
             },
             {
                "type": 1,
+               "uuid": "8c58222d-5486-58ce-a468-0af972e4897f",
+               "text": "Dasen, V., & Gavin, J. (2022)",
+               "page": "https://doi.org/10.2478/bgs-2022-0009",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2022",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "1aacf33a-fb94-4535-a66f-3997087fa404",
                "text": "Original Text",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=1aacf33a-fb94-4535-a66f-3997087fa404",
@@ -310,7 +334,7 @@
          ],
          "text": [
             {
-               "text": "#### And Europe?\n\nIn Europe — probably independent of Asia — first the Greeks and then the Romans used a tool we know today as Calculi. It strongly resembles the Soroban (算盤) we learned about in Japan (Nippon-koku or Nihon-koku, 日本国).\n\nWorking with the Calculi is analogous to the Soroban (算盤), but we represent numbers in a different way:",
+               "text": "#### And Europe?\n\nThe ancient Greeks and, later, the Romans also used abacuses. Here, we call the Roman one **Calculi**, which means \"small stones\" in Latin, the language of the Romans.\n\nIt looks like the Soroban (算盤). The marker above the bar is worth 5, and each marker below it is worth 1.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -343,7 +367,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusion\n\nIn this class, we learned about numerical tools created in Europe and Asia. Other continents created their own tools too; we left them out because they are not abacuses like the ones we studied.\n\nIn the next classes, we are going to learn how to use these abacuses.",
+               "text": "#### Conclusion\n\nIn this lesson, we met abacuses from China, Japan, Russia, and Rome. Other peoples created other tools for counting, such as the quipu and the Yupana.\n\nIn the next lessons, we will learn to use these abacuses.",
                "source": [],
                "date_time": null,
                "isTable": false,

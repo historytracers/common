@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introduction\n\nIn the Yupana, numbers are represented like the Quipus: they grow **upwards**, row by row, instead of spreading out to the left as we add more digits.\n\nIn this class, we will see how to represent large numbers with the Yupana.",
+               "text": "#### Introduction\n\nWhen our numbers grow, we write more digits to the left. On the Yupana, as on the quipus, numbers grow **upwards**, row by row.\n\nIn this lesson, we will show large numbers on the Yupana.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### Remembering the Quipu\n\nThe quipu below shows the number 45. Notice that it has a specific line for the units and a specific line for the tens.",
+               "text": "#### Remembering the Quipu\n\nThe quipu below shows the number 45. At the bottom, 5 knots show the units. Above them, 4 knots show the tens.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -106,7 +106,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Thinking\n\nIn our life, we grow taller in the vertical direction. The quipus also grow their numbers in the vertical direction.\n\nDoes the Yupana follow the same pattern?",
+               "text": "#### Thinking\n\nChildren grow upwards, and the numbers on a quipu grow upwards too.\n\nDo the numbers on the Yupana also grow upwards?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -167,7 +167,7 @@
          ],
          "text": [
             {
-               "text": "#### Keeping the Pattern\n\nLike us and like the quipus, the Yupana also grows numbers in the vertical direction.\n\nIn this class, we use the **Yupana Inka Tawa Pukllay** method, developed and published by Dhavit Prem, to populate the Yupana.",
+               "text": "#### Keeping the Pattern\n\nYes! On the Yupana, the bottom row shows the units, and the next row up shows the tens.\n\nIn this lesson, we fill the Yupana with a method called **Yupana Inka Tawa Pukllay**, developed by Dhavit Prem.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -216,7 +216,7 @@
          ],
          "text": [
             {
-               "text": "#### The Yupana App\n\nNow you can try it yourself. Use the arrows to change the number, and watch how the Yupana fills from the bottom row to the top row.",
+               "text": "#### The Yupana App\n\nNow it is your turn. Use the arrows to change the number, and watch the Yupana fill from the bottom row to the top row.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -262,7 +262,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusion\n\nWe do not have to stop at two rows. We could keep adding more rows and represent even larger numbers with the Yupana — but for now, we will stop here.\n\nIn this class, we learned how to write numbers with the Yupana and how this way of counting is connected to our body.",
+               "text": "#### Conclusion\n\nIn this lesson, we learned to write numbers on the Yupana, with marks that remind us of our fingers.\n\nWe used two rows: units and tens. With more rows, we could show even larger numbers.",
                "source": null,
                "date_time": null,
                "isTable": false,

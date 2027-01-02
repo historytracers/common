@@ -36,7 +36,7 @@
         ],
         "text": [
             {
-                "text": "#### Carrying in Addition\n\nImagine you are counting on your fingers. You raise one finger at a time: 1, 2, 3... up to 9. But what happens when you need to count one more? You have no more fingers left on that hand!\n\nIn the decimal system, the same thing happens. We count up to nine (9)—the highest single digit. Then we go back to zero (0) and add one to the digit on the left. This is the basic idea behind **carrying**.",
+                "text": "#### Carrying in Addition\n\nTo write numbers, we use only ten symbols: 0, 1, 2, 3, 4, 5, 6, 7, 8 and 9. They are called **digits**.\n\nCount with me: 6, 7, 8, 9... and now? There are no more digits! So we go back to 0 and write a 1 on its left: **10**. This 1 means one group of ten.\n\nThis way of writing numbers is called the **decimal system**. And taking the 1 to the left is called **carrying**. Let us see how it works!",
 	       "source": [],
                "date_time": null,
                 "isTable": false,
@@ -85,7 +85,7 @@
         ],
         "text": [
             {
-                "text": "#### Adding 1 to 9\n\nLet us see what happens when we add 1 to 9 using the vertical format:\n\n```\n   1 \n    9\n+   1\n_____\n   10\n```\n\nThe result is 10. But look closely—the number 1 seems to just \"drop\" into the result. Is that really what happened? Let us take a closer look.",
+                "text": "#### Adding 1 to 9\n\nLet us add 9 + 1. We write one number below the other, and the result goes below the line:\n\n```\n   1 \n    9\n+   1\n_____\n   10\n```\n\nThe result is 10. Now look at the column on the left. The numbers that we added, 9 and 1, have nothing there, but the result has a 1.\n\nWhere did this 1 come from? Let us take a closer look.",
                 "source": [],
                 "date_time": null,
                 "isTable": false,
@@ -134,7 +134,7 @@
         ],
         "text": [
             {
-                "text": "#### The Hidden Zero\n\nHere is a secret: every number has invisible zeros on its left. The number 9 is really 09, and 1 is really 01. We just do not write them because they do not change the value.\n\nLet us rewrite the calculation with the hidden zeros shown:\n\n```\n   1 \n   09\n+  01\n_____\n   10\n```\n\nNow we can see what really happens! When we add 9 + 1, we get 10. Since each position can only hold one digit (0 through 9), the extra value has nowhere to go in the ones column. So it **moves to the next column on the left**—the tens column. That is the carrying action!",
+                "text": "#### The Hidden Zero\n\nHere is a secret: every number has hidden zeros on its left. 9 is the same as 09, and 1 is the same as 01. We do not write these zeros because they do not change the value.\n\nThis time, let us write them:\n\n```\n   1 \n   09\n+  01\n_____\n   10\n```\n\nThe column on the right is for the **units**: what we count one by one. The column on the left is for the **tens**: the groups of ten.\n\n9 + 1 makes ten units. But only one digit fits in each column! So the ten units become 1 group of ten, and this 1 **moves to the column on the left**. This is carrying!",
                 "source": [],
                 "date_time": null,
                 "isTable": false,
@@ -158,7 +158,7 @@
         "source_menu": [],
         "text": [
             {
-                "text": "#### Thinking\n\nWhen we add 9 + 1 and get 10, does the extra value move to the next column on the left?",
+                "text": "#### Thinking\n\nWhen we add 9 + 1, we get ten units, and they become 1 group of ten.\n\nDoes this 1 move to the column on the left?",
                 "source": [],
                 "date_time": null,
                 "isTable": false,
@@ -219,7 +219,7 @@
          ],
          "text": [
             {
-               "text": "#### The Addition Identity\n\nIn the calculation above, we used an important math rule without saying its name. Let us take a closer look.\n\nAn **axiom** is a basic rule we accept as true without needing to prove it. Here is one of the most fundamental axioms of addition:\n\n*There is a number, zero (0), such that when we add it to any number **a**, the result is **a**: a + 0 = a*\n\nThis is called the **addition identity**. Think of it this way: if you have 5 apples and someone gives you 0 apples, you still have 5 apples. Zero does not change anything when you add it.",
+               "text": "#### The Additive Identity\n\nIn the tens column, we added zeros:\n\n**1 + 0 + 0 = 1**\n\nThe zeros did not change anything! This always happens, and this rule has a name.\n\nAn **axiom** is a basic rule that we accept as true without having to prove it. Here is an axiom of addition: when we add zero to any number, the result is that same number.\n\n**a + 0 = a**\n\nThe letter **a** can be any number. This rule is called the **additive identity**.\n\nFor example: you have 5 apples and someone gives you 0 apples. You still have 5 apples!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -256,7 +256,7 @@
          ],
          "text": [
             {
-               "text": "#### Zero in Our Hands\n\nWe can show the addition identity with our hands. The left hand has all fingers down—that is our zero. The right hand shows the numbers 1 through 5 on each finger. When we add zero (left hand) to any number (right hand), the result is just the number on the right hand.",
+               "text": "#### Zero in Our Hands\n\nLet us see the additive identity with our hands. The left hand has no numbers: it is our zero. The right hand has the numbers from 1 to 5, one on each finger.\n\nChoose a number on the right hand and add the zero of the left hand. What changed? Nothing! The result is the number you chose.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -302,7 +302,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusion\n\nIn this class, we discovered how carrying works in addition. When 9 + 1 = 10, the extra value does not disappear—it moves to the next column. That is the carrying action!\n\nWe also learned about the **addition identity**: any number plus zero equals itself. This simple rule is one of the building blocks of all mathematics.\n\nLike learning to walk, we have taken our first steps in understanding how numbers connect. Each +1 is a small step forward. In the next class, we will keep going and take bigger steps!",
+               "text": "#### Conclusion\n\nIn this class, we learned two things:\n\n- **Carrying**: when a column reaches ten, those ten become 1 group, and this 1 moves to the column on the left. That is why 9 + 1 = 10.\n- **Additive identity**: any number plus zero is that same number. For example, 5 + 0 = 5.\n\nThese two ideas will help you with every addition, even the big ones!\n\nIn the next class, we will find out if the order of the numbers changes the result.",
                "source": [],
                "date_time": null,
                "isTable": false,

@@ -22,7 +22,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### El idioma más hablado\n\nPodemos considerar las matemáticas como el idioma de la naturaleza; de esta forma, están presentes en todos los lugares.\n\nA medida que estudiamos matemáticas, pasamos a entender cómo funciona la naturaleza y, con ello, podemos crear, entre otras cosas, el dispositivo electrónico que estás usando para aprender.\n\nEn esta lección, veremos que la humanidad ha estado aprendiendo el idioma de la naturaleza, con errores y aciertos que nos ayudan a entender el universo.",
+               "text": "#### El idioma más hablado\n\nLas matemáticas son como un idioma que habla la naturaleza. Por eso, las encontramos en todos los lugares.\n\nCuando aprendemos matemáticas, entendemos mejor la naturaleza. Con este conocimiento, las personas crearon muchas cosas, como el dispositivo que estás usando ahora.\n\nEn esta lección, buscaremos números en muchos lugares.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -46,7 +46,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### En nosotros\n\nYa hemos visto que podemos usar los números con las manos, pero no solo eso. Mira a continuación: también podemos enumerar diferentes partes de nuestro cuerpo con ellos.",
+               "text": "#### En nosotros\n\nYa usamos los números con las manos. Pero también podemos dar un número a cada parte de nuestro cuerpo, como en la figura de abajo.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -64,7 +64,7 @@
                "PostMention": ""
             },
             {
-               "text": "*Cuerpo humano con sus partes enumeradas.*",
+               "text": "*Cuerpo humano con sus partes numeradas.*",
                "source": [],
                "date_time": [],
                "isTable": false,
@@ -113,7 +113,7 @@
          ],
          "text": [
             {
-               "text": "#### En nuestros textos\n\nUno de los lugares donde los números están presentes son los textos. Por ejemplo, podemos contar las letras y las palabras que estamos leyendo. Además, hay textos que no usan el alfabeto; usan jeroglíficos, como la estela de Copán, Honduras. También podemos contar esos jeroglíficos.",
+               "text": "#### En nuestros textos\n\nPodemos contar las letras y las palabras de un texto.\n\nAlgunos textos no usan letras como las nuestras. Los antiguos mayas escribían con dibujos llamados jeroglíficos. En Copán, Honduras, los grabaron en escaleras y en estelas, que son piedras altas. También podemos contar estos dibujos.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -204,7 +204,7 @@
          ],
          "text": [
             {
-               "text": "#### Edades\n\nNuestro conocimiento sobre el pasado de la humanidad, del planeta y del universo es algo nuevo. Pero esto no significa que, antes, no intentáramos explicarlo de manera poética.\n\nPor ejemplo, en la lista de los reyes sumerios, que contiene reyes reales y otros nunca comprobados, se dice que, en diferentes ciudades, hubo 8 reyes que, juntos, gobernaron 241.200 años, y que uno de ellos gobernó durante 43.200 años.",
+               "text": "#### Edades\n\nLas personas siempre quisieron saber la edad del mundo.\n\nLos sumerios vivieron hace miles de años, donde hoy está Irak. Escribieron una lista de reyes. Algunos de estos reyes existieron, pero de otros no tenemos pruebas.\n\nLa lista dice que 8 reyes gobernaron, en total, 241.200 años. ¡Uno de ellos gobernó 43.200 años!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -283,7 +283,7 @@
          ],
          "text": [
             {
-               "text": "#### Pensando\n\nLa lista de los reyes sumerios atribuye períodos de gobierno de milenios - más de mil años - a algunas personas. A medida que avanzamos en los textos, vemos que ese período se va reduciendo a siglos - períodos de más de 100 años - y, finalmente, llega a los períodos de tiempo que vivimos hoy.\n\n¿Sería posible que las personas vivieran siglos o milenios?",
+               "text": "#### Pensando\n\nUn siglo son 100 años. Un milenio son 1.000 años.\n\nLa lista de los sumerios dice que algunos reyes gobernaron durante muchos milenios. ¿Una persona puede vivir siglos o milenios?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -297,7 +297,7 @@
          "prev": "",
          "jumpTo": "",
          "answer": "no",
-         "score": 1,
+         "score": 2,
          "position": ""
       },
       {
@@ -344,7 +344,7 @@
          ],
          "text": [
             {
-               "text": "#### Equivocados, pero con razón\n\nCuando los sumerios propusieron que unos pocos reyes habían gobernado durante más de 200.000 años, escribieron algo imposible; después de todo, la esperanza de vida de las personas en el pasado no era diferente de la actual.\n\nPor otro lado, aun sin tener el conocimiento necesario, lograron concluir que la humanidad no tiene una historia corta.\n\nEn la actualidad, sabemos que existieron varias especies de humanos y que, posiblemente, otras aún serán descubiertas.",
+               "text": "#### Equivocados, pero con razón\n\nLos sumerios estaban equivocados sobre los reyes. Nadie puede vivir miles de años.\n\nPero tenían razón en una cosa: la historia de los humanos es muy larga.\n\nHoy, sabemos que existieron otras especies, o tipos, de humanos. Tal vez todavía descubramos más.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -398,6 +398,42 @@
             },
             {
                "type": 1,
+               "uuid": "0dd1e30e-f809-5234-9f7c-b8eaab38c39c",
+               "text": "Hublin, J.-J. et al. (2017)",
+               "page": "https://doi.org/10.1038/nature22336",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2017",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "288a2347-8ede-553d-925c-e4679450efc7",
+               "text": "Richter, D. et al. (2017)",
+               "page": "https://doi.org/10.1038/nature22335",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2017",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a7ca8d05-762f-572d-813f-d85cea2bce2d",
+               "text": "Herries, A. I. R. et al. (2020)",
+               "page": "https://doi.org/10.1126/science.aaw7293",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "ab1dda1e-95c2-4087-8299-e851e58bdc6f",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=tree&arg=33c83383-b9b5-43ec-987d-68f027f342b2",
@@ -411,7 +447,7 @@
          ],
          "text": [
             {
-               "text": "#### Especies humanas\n\nEl tiempo de existencia de las especies humanas es un período que va desde miles de años hasta algunos millones de años.\n\nEse tiempo fue determinado por diferentes excavaciones que encontraron esqueletos que sobrevivieron al paso del tiempo, como huesos de *Homo ergaster*, una especie que vivió hace casi 2 millones de años.",
+               "text": "#### Especies humanas\n\nNuestra especie existe desde hace unos 300 mil años. Otras especies humanas son mucho más antiguas. Algunas vivieron hace millones de años.\n\n¿Cómo lo sabemos? Los científicos excavan y encuentran huesos muy antiguos, como los del *Homo ergaster*, que vivió hace casi 2 millones de años.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -478,7 +514,7 @@
          ],
          "text": [
             {
-               "text": "#### La vida y el universo\n\nCuando hablamos de toda la vida, de la creación de los planetas y de las estrellas, los números utilizados para hablar del tiempo son mucho mayores, según nuestras medidas del universo.\n\nNuestras medidas actuales muestran que el universo tiene más de 13.000 millones de años y que el planeta Tierra tiene menos de 5.000 millones de años.",
+               "text": "#### La vida y el universo\n\nEl universo es todo lo que existe: los planetas, las estrellas y nosotros. Para decir su edad, necesitamos números aún más grandes.\n\nEl universo tiene más de 13.000 millones de años. La Tierra tiene menos de 5.000 millones de años. Mil millones se escribe así: 1.000.000.000.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -690,7 +726,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn esta lección, aprendimos algunos lugares donde usamos los números. Vimos que algunos datos fueron solo propuestos - como las vidas milenarias - mientras que otros fueron comprobados - como un universo con miles de millones de años.\n\nEn ninguno de los dos escenarios hay personas vivas hoy que estuvieran presentes cuando algo ocurrió. Aun así, gracias a los estudios y a las pruebas basadas en esos estudios, podemos afirmar si algo es un hecho o un poema.\n\nTodo esto quedará más claro a medida que continúes estudiando.",
+               "text": "#### Conclusión\n\nEn esta lección, encontramos números en nuestro cuerpo, en los textos y en la edad del universo.\n\nTambién vimos que no todo lo que está escrito es verdad. Nadie vivió miles de años, como dice la lista de reyes. Pero los científicos encontraron pruebas de que el universo tiene miles de millones de años.\n\nNadie estaba allí para verlo. Por eso, estudiamos las pruebas, que son las pistas que el pasado nos dejó.",
                "source": [],
                "date_time": null,
                "isTable": false,

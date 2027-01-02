@@ -22,7 +22,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### The Most Spoken Language\n\nWe can think of mathematics as the language of nature; in this way, it is present everywhere.\n\nAs we study mathematics, we come to understand how nature works. With this knowledge, we can create, among other things, the electronic device you are using to learn.\n\nIn this lesson, we will see that humanity has been learning the language of nature, with mistakes and successes that help us understand the universe.",
+               "text": "#### The Most Spoken Language\n\nMathematics is like a language that nature speaks. That is why we find it everywhere.\n\nWhen we learn mathematics, we understand nature better. With this knowledge, people created many things, such as the device you are using now.\n\nIn this lesson, we will look for numbers in many places.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -46,7 +46,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### In Us\n\nWe have already seen that we can use numbers with our hands, but not only that. Look below: we can also use numbers to label different parts of our body.",
+               "text": "#### In Us\n\nWe already used numbers with our hands. But we can also give a number to each part of our body, as in the picture below.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -113,7 +113,7 @@
          ],
          "text": [
             {
-               "text": "#### In Our Texts\n\nOne of the places where numbers are present is in texts. For example, we can count the letters and the words we are reading. Moreover, there are texts that do not use the alphabet; they use hieroglyphs, like the stela at Copán, Honduras. We can also count these hieroglyphs.",
+               "text": "#### In Our Texts\n\nWe can count the letters and words of a text.\n\nSome texts do not use letters like ours. The ancient Maya wrote with drawings called hieroglyphs. In Copán, Honduras, they carved them on stairs and on stelae, which are tall stones. We can count these drawings too.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -204,7 +204,7 @@
          ],
          "text": [
             {
-               "text": "#### Ages\n\nWhat we know about the past of humanity, the planet, and the universe is relatively recent. But people have always tried to explain it, even if only poetically.\n\nFor example, the Sumerian King List, which contains real kings and others never proven to have existed, says that, in different cities, there were 8 kings who, together, ruled for 241,200 years, with one of them ruling for 43,200 years.",
+               "text": "#### Ages\n\nPeople have always wanted to know how old the world is.\n\nThe Sumerians lived thousands of years ago, where Iraq is today. They wrote a list of kings. Some of these kings were real, but we have no proof of others.\n\nThe list says that 8 kings ruled for 241,200 years in total. One of them ruled for 43,200 years!",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -283,7 +283,7 @@
          ],
          "text": [
             {
-               "text": "#### Thinking\n\nThe Sumerian King List attributes reigns lasting millennia - more than a thousand years - to some people. As we move through the texts, we see that this period gradually reduces to centuries - periods of more than 100 years - and, finally, reaches the lifespans we know today.\n\nWould it be possible for people to live for centuries or millennia?",
+               "text": "#### Thinking\n\nA century is 100 years. A millennium is 1,000 years.\n\nThe list of the Sumerians says that some kings ruled for many millennia. Can a person live for centuries or millennia?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -297,7 +297,7 @@
          "prev": "",
          "jumpTo": "",
          "answer": "no",
-         "score": 1,
+         "score": 2,
          "position": ""
       },
       {
@@ -344,7 +344,7 @@
          ],
          "text": [
             {
-               "text": "#### Wrong, but Right\n\nWhen the Sumerians proposed that a few kings had ruled for more than 200,000 years, they wrote something impossible; after all, the lifespan of people in the past was not different from today's.\n\nOn the other hand, even without having the necessary knowledge, they managed to conclude that humanity does not have a short history.\n\nToday, we know that several human species existed and that, possibly, others are still to be discovered.",
+               "text": "#### Wrong, but Right\n\nThe Sumerians were wrong about the kings. Nobody can live for thousands of years.\n\nBut they were right about one thing: the history of humans is very long.\n\nToday, we know that there were other species, or types, of humans. Maybe we will still discover more.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -398,6 +398,42 @@
             },
             {
                "type": 1,
+               "uuid": "0dd1e30e-f809-5234-9f7c-b8eaab38c39c",
+               "text": "Hublin, J.-J. et al. (2017)",
+               "page": "https://doi.org/10.1038/nature22336",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2017",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "288a2347-8ede-553d-925c-e4679450efc7",
+               "text": "Richter, D. et al. (2017)",
+               "page": "https://doi.org/10.1038/nature22335",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2017",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a7ca8d05-762f-572d-813f-d85cea2bce2d",
+               "text": "Herries, A. I. R. et al. (2020)",
+               "page": "https://doi.org/10.1126/science.aaw7293",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "ab1dda1e-95c2-4087-8299-e851e58bdc6f",
                "text": "Original Text",
                "page": "https://www.historytracers.org/index.html?page=tree&arg=33c83383-b9b5-43ec-987d-68f027f342b2",
@@ -411,7 +447,7 @@
          ],
          "text": [
             {
-               "text": "#### Human Species\n\nThe existence of human species spans a period that ranges from thousands of years up to a few million years.\n\nThis timeline was established through various excavations that found skeletons preserved over time, such as bones of *Homo ergaster*, a species that lived almost 2 million years ago.",
+               "text": "#### Human Species\n\nOur species has existed for about 300 thousand years. Other human species are much older. Some lived millions of years ago.\n\nHow do we know? Scientists dig and find very old bones, such as those of *Homo ergaster*, who lived almost 2 million years ago.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -478,7 +514,7 @@
          ],
          "text": [
             {
-               "text": "#### Life and the Universe\n\nWhen we talk about all life, about the creation of planets and stars, the numbers used to talk about time become much larger, according to our measurements of the universe.\n\nOur current measurements show that the universe is more than 13 billion years old, and that planet Earth is less than 5 billion years old.",
+               "text": "#### Life and the Universe\n\nThe universe is everything that exists: the planets, the stars, and us. To tell its age, we need even bigger numbers.\n\nThe universe is more than 13 billion years old. Earth is less than 5 billion years old. One billion is a thousand millions: 1,000,000,000.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -690,7 +726,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusion\n\nIn this lesson, we learned some places where we use numbers. We saw that some information was only proposed - such as lives lasting millennia - while other information was proven - such as a universe with billions of years.\n\nIn neither of the two scenarios are there people alive today who were present when something happened. Even so, thanks to the studies and to the evidence based on these studies, we can state whether something is a historical fact or a poetic invention.\n\nAll of this will become clearer as you continue studying.",
+               "text": "#### Conclusion\n\nIn this lesson, we found numbers in our body, in texts, and in the age of the universe.\n\nWe also saw that not everything written is true. Nobody lived for thousands of years, as the list of kings says. But scientists found evidence that the universe is billions of years old.\n\nNobody was there to see it. That is why we study the evidence, the clues that the past left us.",
                "source": [],
                "date_time": null,
                "isTable": false,

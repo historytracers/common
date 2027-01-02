@@ -1,5 +1,5 @@
 {
-   "title": "Yo te represento",
+   "title": "Yo Te Represento",
    "index": "Another Way to Count",
    "sources": [
       "83f8c143-65ca-4f0e-a271-f6290f96efbf"
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Yo te represento\n\nEmpareja cada número romano de la izquierda con su número indo-arábigo de la derecha. Primero, selecciona uno de cada columna; luego, forma la pareja.",
+               "text": "#### Yo Te Represento\n\nSelecciona un número romano a la izquierda. Después, selecciona el mismo número a la derecha.",
                "source": null,
                "date_time": null,
                "isTable": false,

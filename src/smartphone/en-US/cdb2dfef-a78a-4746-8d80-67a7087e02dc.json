@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introduction\n\nUntil now, we have always used the same group of numbers. Because of this, we might think that our way of counting is the only one that exists, and that humanity has never created any other numerical system.\n\nIn this class, we will begin studying other counting systems created by humanity that are no longer used today.",
+               "text": "#### Introduction\n\nWe always use the same numbers: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. But people around the world have created other ways to count.\n\nIn this lesson, we will start to meet some of them.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -97,7 +97,7 @@
          ],
          "text": [
             {
-               "text": "#### One of the First\n\nWhen they were digging at the archaeological site of Caral, in Peru, researchers found what may be one of the oldest counting systems created by humanity: the quipus.",
+               "text": "#### One of the First\n\nCaral is a very old city in Peru. When researchers dug there, they found what may be one of the oldest tools for recording numbers: the **quipu**, made of strings and knots.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -163,11 +163,23 @@
                   "month": "05",
                   "day": "08"
                }
+            },
+            {
+               "type": 1,
+               "uuid": "12635d57-a14e-5330-8eaf-761c6b1fbd0f",
+               "text": "Urton, G., & Brezine, C. J. (2005)",
+               "page": "https://doi.org/10.1126/science.1113426",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2005",
+                  "month": "",
+                  "day": ""
+               }
             }
          ],
          "text": [
             {
-               "text": "#### How Does It Work?\n\nA quipu has a main horizontal string. From it hang vertical strings with knots that represent numbers.\n\nBesides numbers, quipus also used colors. This allowed the quipumakers to record even more precise information.\n\nIn our classes, we will represent the quipus' knots with circles.",
+               "text": "#### How Does It Work?\n\nA quipu has one main string. Other strings hang from it, and the knots on them show numbers. The colors of the strings also recorded information.\n\nThe people who made and read quipus were called **quipucamayocs**.\n\nIn our lessons, we draw each knot as a circle.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -225,7 +237,7 @@
          ],
          "text": [
             {
-               "text": "#### Small Numbers\n\nFor numbers between 1 and 9, we simply count the number of knots on the string. Each knot represents one unit.\n\nWhen a string has no knots, it represents the number zero.",
+               "text": "#### Small Numbers\n\nFor the numbers from 1 to 9, we just count the knots on the string. Each knot is worth one.\n\nA string with no knots shows that there is nothing to count.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -295,7 +307,7 @@
          ],
          "text": [
             {
-               "text": "#### Large Numbers\n\nFor larger numbers, the quipumakers used levels of knots. In the two quipus below, we represent the numbers 12 and 21.\n\nNotice that the quipus are aligned: the units are always the knots at the bottom, and the tens are the next group above.",
+               "text": "#### Large Numbers\n\nFor larger numbers, the knots are placed in groups. The group at the bottom shows the units. The group above it shows the tens.\n\nLook at the two quipus below. They show 12 and 21.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -328,7 +340,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Thinking\n\nA quipu records numbers using knots placed in different orders.\n\n**Can a quipu represent any number?**",
+               "text": "#### Thinking\n\nOn a quipu, we can always add another group of knots higher up: units, tens, hundreds, thousands...\n\n**Can a quipu show very large numbers?**",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -389,7 +401,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusion\n\nIn this class, we learned about the quipu, a decimal numerical system that was used in the Andes, possibly for thousands of years.\n\nLike the numbers we use every day, a quipu can represent any number. But instead of adding digits to the left, the quipumakers continued adding knots on top.",
+               "text": "#### Conclusion\n\nIn this lesson, we learned that the quipu shows numbers with knots. It was used in the Andes, the great mountains of South America, perhaps for thousands of years.\n\nWhen our numbers grow, we add digits on the left. On a quipu, we add knots higher up.",
                "source": null,
                "date_time": null,
                "isTable": false,

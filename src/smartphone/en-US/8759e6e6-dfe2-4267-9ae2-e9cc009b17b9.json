@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Sequence Game (Orders)\n\nIn this game you will connect each number to its order name. Select a number on the left, then its name on the right.",
+               "text": "#### Sequence Game (Orders)\n\nThe order of a number depends on how many digits it has. One digit: units. Two digits: tens. Three digits: hundreds.\n\nSelect a number on the left, then the name of its order on the right.",
                "source": null,
                "date_time": null,
                "isTable": false,

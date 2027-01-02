@@ -60,7 +60,7 @@
          ],
          "text": [
             {
-               "text": "#### Introducción\n\nCada persona tiene su propia forma de escribir. Imponer una sola forma para todos limitaría la creatividad de cada uno.\n\nAl escribir números etrusco-romanos y mesoamericanos, los escritores tenían libertad para elegir la forma que les pareciera más significativa — o incluso más bella.",
+               "text": "#### Introducción\n\nCada persona tiene su forma de escribir. En el pasado, las personas también podían elegir cómo escribir algunos números.\n\nEn esta lección, veremos el mismo número escrito de formas diferentes.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -121,7 +121,7 @@
          ],
          "text": [
             {
-               "text": "#### El Número Antes\n\nHasta ahora, vimos que los números etrusco-romanos aumentan al añadir símbolos a la derecha. Pero algunos números también pueden representarse colocando un símbolo antes de otro — en vez de después.",
+               "text": "#### El Número Antes\n\nHasta ahora, pusimos símbolos a la derecha: VI es 5 + 1.\n\nPero también podemos escribir un símbolo más pequeño **antes** de uno más grande. Entonces, en vez de sumar, restamos.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -182,7 +182,7 @@
          ],
          "text": [
             {
-               "text": "#### El Número 4\n\nEl número 4, por ejemplo, puede representarse de dos formas diferentes. Puedes escribir cuatro unidades (IIII) o escribir una unidad antes de la representación de cinco (IV).",
+               "text": "#### El Número 4\n\nEl número 4 se puede escribir de dos formas:\n- IIII: cuatro unidades.\n- IV: uno antes del cinco, que es 5 − 1.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -252,7 +252,7 @@
          ],
          "text": [
             {
-               "text": "#### El 9 También\n\nEl mismo principio se aplica al 9: colocamos la unidad antes del 10 (X):",
+               "text": "#### El 9 También\n\nCon el 9 es igual. Podemos escribir uno antes del diez (IX), que es 10 − 1:",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -285,7 +285,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nLos números mesoamericanos tenían una idea parecida para los números del 1 al 10. ¿Significa esto que también podemos colocar un símbolo antes del 5 y del 10 para representar 4 y 9?",
+               "text": "#### Pensando\n\nEn los números mesoamericanos, un círculo vale 1, y una barra vale 5.\n\n¿También podemos poner un círculo antes de la barra para restar y escribir 4?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -346,7 +346,7 @@
          ],
          "text": [
             {
-               "text": "#### Todo Hacia Arriba o Hacia Abajo\n\nLos números mesoamericanos son diferentes: las barras y los círculos pueden escribirse en horizontal o en vertical.",
+               "text": "#### Todo Hacia Arriba o Hacia Abajo\n\nNo. En los números mesoamericanos, siempre sumamos los círculos y las barras.\n\nPero las personas también podían elegir: escribían estos números en horizontal o en vertical.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -416,7 +416,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn esta clase, aprendimos que los pueblos etrusco-romano y mesoamericano tenían libertad para escribir números, pero el grado de libertad era diferente — lo que refuerza la idea de que llegaron a sus números por caminos independientes.",
+               "text": "#### Conclusión\n\nEn esta lección, vimos que los dos pueblos tenían más de una forma de escribir un número:\n- Números etrusco-romanos: un símbolo antes o después de otro.\n- Números mesoamericanos: en horizontal o en vertical.\n\nCada pueblo encontró su propio camino.",
                "source": null,
                "date_time": null,
                "isTable": false,

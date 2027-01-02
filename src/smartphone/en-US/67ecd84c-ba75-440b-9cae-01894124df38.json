@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introduction\n\nIn previous classes, we learned that we cannot write a number greater than 9 in a single position. When that happens, we need a new order — a new place in the number family — to hold the number.\n\nIn this class, we look at the same idea from another angle: the complement and the limits of a position.",
+               "text": "#### Introduction\n\nWe already know that only one digit, from 0 to 9, fits in each column of a number. When we go beyond 9, we need the next column on the left.\n\nEach column is also called an order: the order of the units, the order of the tens, the order of the hundreds...\n\nIn this class, we will learn to find out, before adding, if we will need the next order. What helps us is called the complement.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### Complement of 10\n\nBefore adding two numbers, it helps to check whether the result will stay inside the limit of a position.\n\nSince a position cannot hold more than 9, we look at the complement to 10: the number we can add without passing 10.",
+               "text": "#### Complement to 10\n\nThe complement is how many are missing to reach 10.\n\nThink of a box with room for 10 eggs. There are 7 eggs inside. How many are missing to fill the box? 3! So the complement of 7 is 3.\n\nNow let us put more eggs in the box:\n\n- With fewer than 3, the box is not full yet.\n- With exactly 3, the box is full: we have 10.\n- With more than 3, some eggs do not fit: we need another box.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -110,7 +110,7 @@
          ],
          "text": [
             {
-               "text": "#### Ourselves\n\nLet us start with ourselves. Each hand has 5 fingers. Add 4 more and we reach 9 — still short of 10. But with 5 or more, the result reaches or passes the limit of the position, as Calculation 1 shows:",
+               "text": "#### Ourselves\n\nOpen one hand: it has 5 fingers. How many are missing to reach 10? Another 5, the fingers of the other hand! So the complement of 5 is 5.\n\nIf we add 4 to these 5 fingers, we get 9: we do not reach 10. But if we add 5 or more, we reach 10 or go beyond it. Look at Calculation 1:",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -119,7 +119,7 @@
                "PostMention": ""
             },
             {
-               "text": "<center><div class=\"first_steps_reflection\" style=\"background-color:#FFFFFF;\"><p class=\"center_notation\" style=\"font-size:1.6em; line-height:1.6;\">5 + 5 = 10<br />6 + 5 = 11<br />7 + 5 = 12<br />8 + 5 = 13<br />9 + 5 = 14</p><p class=\"desc\"><b>Calculation 1</b>: Adding 5 to 5, 6, 7, 8 and 9. In every case the result is 10 or more, so a new order is needed.</p></div></center>",
+               "text": "<center><div class=\"first_steps_reflection\" style=\"background-color:#FFFFFF;\"><p class=\"center_notation\" style=\"font-size:1.6em; line-height:1.6;\">5 + 5 = 10<br />6 + 5 = 11<br />7 + 5 = 12<br />8 + 5 = 13<br />9 + 5 = 14</p><p class=\"desc\"><b>Calculation 1</b>: The numbers 5, 6, 7, 8 and 9, each one plus 5. The result is always 10 or more, so we always need the next order.</p></div></center>",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -156,7 +156,7 @@
          ],
          "text": [
             {
-               "text": "#### My Complement, My Limit\n\nThe complement of a number to 10 is the number you must add to reach 10. With 6, its complement is 4, because 6 + 4 = 10.\n\nLet us draw it to make it even clearer:",
+               "text": "#### My Complement, My Limit\n\nLet us see the complement in a drawing. There is room for 10 squares, and 6 of them are blue. How many are missing to reach 10? The 4 yellow ones!\n\nSo the complement of 6 is 4, because 6 + 4 = 10. The complement is also our limit: if we add more than 4, we go beyond 10.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -165,7 +165,7 @@
                "PostMention": ""
             },
             {
-               "text": "<p class=\"desc\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 632 56\" width=\"100%\" style=\"max-width:632px; display:block; margin:0 auto;\" role=\"img\" aria-label=\"Six light blue squares followed by four light yellow squares\"><title>Six light blue squares and four light yellow squares, ten in all</title><rect x=\"0\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"64\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"128\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"192\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"256\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"320\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"384\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightyellow\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"448\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightyellow\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"512\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightyellow\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"576\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightyellow\" stroke=\"#333333\" stroke-width=\"2\"/></svg></p><p class=\"desc\"><b>Figure 1</b>: The number 6 (blue) and its complement 4 (yellow). Together they fill the ten squares.</p>",
+               "text": "<p class=\"desc\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 632 56\" width=\"100%\" style=\"max-width:632px; display:block; margin:0 auto;\" role=\"img\" aria-label=\"Six light blue squares followed by four light yellow squares\"><title>Six light blue squares and four light yellow squares, ten in all</title><rect x=\"0\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"64\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"128\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"192\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"256\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"320\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightblue\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"384\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightyellow\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"448\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightyellow\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"512\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightyellow\" stroke=\"#333333\" stroke-width=\"2\"/><rect x=\"576\" y=\"0\" width=\"56\" height=\"56\" rx=\"4\" fill=\"lightyellow\" stroke=\"#333333\" stroke-width=\"2\"/></svg></p><p class=\"desc\"><b>Figure 1</b>: The number 6 (blue) and its complement, 4 (yellow). Together they make ten squares.</p>",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -202,7 +202,7 @@
          ],
          "text": [
             {
-               "text": "#### Exercising\n\nUse the arrows to change the number added to 6 and watch when the result advances to the next order.\n\nBelow the complement, the result stays in the units order. At the complement or above it, the result advances to the next order.",
+               "text": "#### Exercising\n\nNow it is your turn! We start with 6, and its complement is 4. Tap the arrows to choose the number that we add to 6.\n\nWhat happens with less than 4? And with exactly 4? And with more than 4?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -239,7 +239,7 @@
          ],
          "text": [
             {
-               "text": "#### Thinking\n\nIf a value is smaller than the complement of 10, does the column carry a number?",
+               "text": "#### Let Us Think!\n\nWe have 7, and its complement is 3. We add 2, which is less than the complement.\n\nDo we carry 1 to the next order?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -276,7 +276,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusion\n\nIn this class, we learned that, before adding another number, we must check the complement of the first number to 10.\n\nAdd less than the complement and the column carries nothing. Add the complement or more and the column carries 1 to the next order.\n\nIn the next class, we will practice all that we have learned.",
+               "text": "#### Conclusion\n\nIn this class, we learned that the complement is how many are missing to reach 10. Before adding, look at the complement of the first number:\n\n- If you add less than the complement, you do not carry. For example, 6 + 3 = 9.\n- If you add the complement or more, you carry 1. For example, 6 + 4 = 10 and 6 + 7 = 13.\n\nIn the next class, we will practice what we learned.",
                "source": [],
                "date_time": null,
                "isTable": false,

@@ -35,7 +35,7 @@
          ],
          "text": [
             {
-               "text": "#### Nosotros y ellos\n\nPodemos dar nombre a nuestros dedos. Pero para escribir un nombre, primero tenemos que hablar ese nombre.\n\nLa voz es muy antigua. No surgió con nosotros.\n\nEn esta lección, veremos la diferencia entre nuestra voz y la voz de otros animales.",
+               "text": "#### Nosotros y ellos\n\nDimos nombre a nuestros dedos. Para compartir un nombre, podemos decirlo con la voz. También podemos escribirlo o usar señas.\n\nLa voz es muy antigua. No surgió con nosotros.\n\nEn esta lección, veremos la diferencia entre nuestra voz y la voz de otros animales.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -196,6 +196,18 @@
             },
             {
                "type": 1,
+               "uuid": "4726c734-122e-5a73-8db6-c499a0be6170",
+               "text": "Zuberbühler, K. (2020)",
+               "page": "https://doi.org/10.1098/rstb.2019.0062",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "80ae0cca-8a79-4be3-a359-f1dd8700110b",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=f6587eb2-c0db-4ce0-bed7-901835116466",
@@ -209,7 +221,7 @@
          ],
          "text": [
             {
-               "text": "#### Iguales, pero diferentes\n\nMuchos animales tienen voz. Pero, hasta donde sabemos, solo los humanos hablan con sonidos diferentes.\n\nEsto nos permite dar nombre a nuestros dedos y a nosotros mismos. Dar nombres no es lo único que podemos hacer con el habla.\n\nEl habla también nos permite compartir conocimientos con otras personas.",
+               "text": "#### Iguales, pero diferentes\n\nMuchos animales usan la voz para avisar, llamar o pedir algo. Pero, hasta donde sabemos, solo los humanos unen sonidos para formar tantas palabras y frases.\n\nEsto nos permite dar nombre a nuestros dedos y a nosotros mismos. También nos permite compartir lo que sabemos con otras personas.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -232,7 +244,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn esta lección, aprendimos que no somos los únicos animales que tienen voz. También vimos la diferencia entre nuestra voz y la voz de otros animales.\n\nTodavía estamos en las primeras lecciones, así que por ahora no estudiamos las razones por las que tenemos un tipo de habla que otros animales no tienen. Lo aprenderemos a medida que crezca nuestro conocimiento.",
+               "text": "#### Conclusión\n\nEn esta lección, aprendimos que no somos los únicos animales que tienen voz. También vimos qué tiene de especial la nuestra: unimos sonidos para formar palabras y frases.\n\n¿Por qué podemos hablar así? Aprenderemos más sobre esto en otras lecciones.",
                "source": [],
                "date_time": null,
                "isTable": false,

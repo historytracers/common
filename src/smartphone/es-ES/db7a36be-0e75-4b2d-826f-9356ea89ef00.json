@@ -35,7 +35,7 @@
          ],
          "text": [
             {
-               "text": "#### El número cero\n\nHoy, cuando hablamos de un número que muestra lo que no tenemos, o el vacío, usamos el cero (0). Pero no siempre fue así. Puede parecer extraño, pero durante mucho tiempo esta idea no existió.\n\nEn esta lección, estudiaremos cómo creció este conocimiento. También estudiaremos por qué necesitábamos un número para mostrar lo que no tenemos.",
+               "text": "#### El número cero\n\nHoy, usamos el cero (0) para mostrar que no hay nada. Pero no siempre fue así. Durante mucho tiempo, muchos pueblos sabían qué era \"nada\", pero no tenían un símbolo para eso.\n\nEn esta lección, veremos cómo el cero se convirtió en un número.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -83,7 +83,7 @@
          ],
          "text": [
             {
-               "text": "#### ¿Qué es un cero?\n\nLa pregunta puede parecer extraña. Las personas pueden pensar que el cero solo significa no tener algo. Pero el cero es mucho más que eso.\n\nSegún el Doctor Auwalu Musa, existe más de un tipo de cero. En esta lección, hablaremos de dos de ellos:\n- Intuitivo\n- Numeral\n\nVamos a conocerlos mejor.",
+               "text": "#### ¿Qué es un cero?\n\nPuede parecer que el cero solo quiere decir \"nada\". Pero el cero es mucho más que eso.\n\nSegún el doctor Auwalu Musa, existe más de un tipo de cero. Vamos a conocer dos de ellos:\n- Intuitivo: la idea de no tener nada\n- Numeral: el símbolo que escribimos",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -131,7 +131,7 @@
          ],
          "text": [
             {
-               "text": "#### Intuitivo\n\nEste es el tipo más común de cero. Incluso los pueblos antiguos conocían este cero, y nunca crearon un símbolo para él.\n\nPor ejemplo, si bajamos todos los dedos de la mano, ningún dedo queda levantado. Entonces tenemos cero (0) dedos levantados.\n\nEste cero intuitivo no necesita un símbolo para escribirse. Lo más importante aquí es la idea.",
+               "text": "#### Intuitivo\n\nIntuitivo es algo que entendemos sin que nadie lo explique.\n\nCierra la mano. ¿Cuántos dedos están levantados? ¡Ninguno! Tienes cero (0) dedos levantados.\n\nLos pueblos antiguos también entendían esta idea. No necesitamos escribir un símbolo para entenderla.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -166,6 +166,18 @@
             },
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "648fb7b4-ba73-452e-980b-6d68d57d16b9",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=b88b8566-9b25-4cef-adeb-0e5c8697f81a",
@@ -179,7 +191,7 @@
          ],
          "text": [
             {
-               "text": "#### El número\n\nEl número cero también era conocido por muchos pueblos en el pasado. Por ejemplo, el cero maya se dibujaba como una concha.",
+               "text": "#### El número\n\nAlgunos pueblos antiguos también crearon un símbolo para el cero. Por ejemplo, los mayas dibujaban una concha.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -220,7 +232,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nComo el cero (0) es un número que representa \"no tener algo\", ¿debería ser el primero de los números?",
+               "text": "#### Pensando\n\nEl cero (0) muestra que todavía no tenemos nada. Entonces, ¿el cero debe ir antes del uno (1)?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -243,7 +255,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn esta lección, aprendimos sobre el número cero. Vimos que existe más de un tipo de cero. También vimos que la idea del cero existía antes de que diferentes pueblos crearan un símbolo para él.\n\nAdemás, vimos que el cero tiene la idea de \"no tener algo\". Por eso, tiene sentido que el cero sea el primer número que usamos.",
+               "text": "#### Conclusión\n\nEn esta lección, aprendimos que existe más de un tipo de cero. Primero surgió la idea de no tener nada. Después, algunos pueblos crearon un símbolo para ella.\n\nEl cero va antes del uno. Por eso, empezaremos por él: 0, 1, 2, 3...",
                "source": [],
                "date_time": null,
                "isTable": false,
