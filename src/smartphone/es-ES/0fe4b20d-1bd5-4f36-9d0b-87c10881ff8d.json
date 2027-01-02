@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introducción\n\nYa conocemos una comparación: la igualdad (=). Dos cosas son iguales cuando un cambio en un lado se compensa con el mismo cambio en el otro.\n\nAhora añadimos dos más: mayor y menor.",
+               "text": "#### Introducción\n\nEn una clase anterior, aprendimos el signo igual (=). Muestra que dos lados son iguales.\n\n¡Pero muchas cosas no son iguales! Un árbol puede ser más alto que otro, y una bolsa puede tener más naranjas que otra.\n\nEn esta clase, aprenderemos dos signos nuevos: uno quiere decir **mayor** y el otro quiere decir **menor**.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,11 +73,11 @@
          ],
          "text": [
             {
-               "text": "#### Una Regla\n\nUna regla es una tira con marcas. Las marcas largas muestran 0, 10, 20 … hasta 100. Las marcas cortas muestran los valores intermedios.\n\nObserva: cada marca está siempre a la misma distancia de la siguiente.",
+               "text": "#### Una Regla\n\nUna **regla** es una tira con marcas. Lee sus números de izquierda a derecha: 0, 10, 20 y así sucesivamente, hasta 100.\n\nLas marcas largas tienen un número. Las marcas cortas entre ellas son de los otros números, como 1, 2 y 3.\n\nMira con atención: cada marca está siempre a la misma distancia de la siguiente.",
                "source": null,
                "date_time": null,
                "isTable": false,
-               "imgdesc": "Una escala centesimal, es decir, una regla con marcas de 0 a 100.",
+               "imgdesc": "Una regla con marcas de 0 a 100.",
                "format": "markdown",
                "PostMention": ""
             },
@@ -86,12 +86,12 @@
                "source": null,
                "date_time": null,
                "isTable": false,
-               "imgdesc": "Una escala centesimal, es decir, una regla con marcas de 0 a 100.",
+               "imgdesc": "Una regla con marcas de 0 a 100.",
                "format": "html",
                "PostMention": ""
             },
             {
-               "text": "*Figura 1: Una escala centesimal. Las marcas largas indican las decenas, y las marcas más cortas representan los valores intermedios.*",
+               "text": "*Figura 1: Una regla con marcas de 0 a 100.*",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -140,7 +140,7 @@
          ],
          "text": [
             {
-               "text": "#### Un Número Que Viene Después Es Mayor\n\nEn la regla, un número que viene después de otro es mayor. Usamos el símbolo (>), así **21 > 20** significa “21 es mayor que 20”.",
+               "text": "#### Un Número Que Viene Después Es Mayor\n\nImagina que caminas sobre la regla. Empiezas en el 0 y vas hacia la derecha. ¡Los números son cada vez mayores!\n\nEntonces, un número que viene **después** de otro es **mayor**. Por ejemplo, el 21 viene después del 20. Escribimos:\n\n**21 > 20**\n\nLo leemos así: \"21 es mayor que 20\".",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -189,7 +189,7 @@
          ],
          "text": [
             {
-               "text": "#### Un Número Que Viene Antes Es Menor\n\nEn la regla, un número que viene antes de otro es menor. Usamos el símbolo (<), así **20 < 21** significa “20 es menor que 21”.",
+               "text": "#### Un Número Que Viene Antes Es Menor\n\nAhora camina de vuelta, hacia el 0. Los números son cada vez menores.\n\nEntonces, un número que viene **antes** de otro es **menor**. Por ejemplo, el 20 viene antes del 21. Escribimos:\n\n**20 < 21**\n\nLo leemos así: \"20 es menor que 21\".\n\n¿Te diste cuenta? Es el mismo dibujo del otro signo, girado hacia el otro lado.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -213,7 +213,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nEn la regla, el 100 viene después del 20.\n\n¿Significa esto que 100 es mayor que 20?",
+               "text": "#### Pensando\n\nRecuerda la caminata sobre la regla. Primero pasamos por el 20 y solo mucho después llegamos al 100.\n\n¿El 100 es mayor que el 20?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -262,7 +262,7 @@
          ],
          "text": [
             {
-               "text": "#### La Misma Lógica\n\nUn número después de otro es siempre mayor; un número antes de otro es siempre menor — sin importar la distancia.\n\nCuando la diferencia es enorme, la matemática ofrece un atajo: ≫ se lee “mucho mayor que”, como en **1000000 ≫ 20**, y ≪ se lee “mucho menor que”, como en **20 ≪ 1000000**.",
+               "text": "#### La Misma Lógica\n\nNo importa si dos números están cerca o lejos uno del otro. El que viene después es siempre mayor, y el que viene antes es siempre menor.\n\nCuando los números están muy lejos uno del otro, podemos usar signos dobles:\n\n- **≫** quiere decir \"mucho mayor que\": **1.000.000 ≫ 20**\n\n- **≪** quiere decir \"mucho menor que\": **20 ≪ 1.000.000**",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -323,7 +323,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn una regla, las marcas están igualmente espaciadas. Un número después de otro es mayor; un número antes de otro es menor.\n\n**Consejo:** el lado abierto de > o < siempre mira hacia el número mayor. En **21 > 20**, la abertura mira hacia 21.",
+               "text": "#### Conclusión\n\nLa regla nos ayudó a comparar números:\n\n- El número que viene después es mayor: **21 > 20**\n\n- El número que viene antes es menor: **20 < 21**\n\n**Consejo:** el lado abierto del signo es como una boca que quiere comerse el número mayor. Mira los dos ejemplos: ¡la boca está siempre abierta hacia el 21!",
                "source": null,
                "date_time": null,
                "isTable": false,

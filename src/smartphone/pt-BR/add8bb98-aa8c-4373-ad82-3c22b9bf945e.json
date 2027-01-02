@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introdução\n\nNa aula anterior medimos o comprimento de um objeto em uma única direção: ao longo da régua horizontal.\n\nMas objetos, pessoas e plantas não são linhas. Eles também têm altura.\n\nNesta aula vamos medir em duas direções: horizontal e vertical.",
+               "text": "#### Introdução\n\nNa aula anterior, medimos em uma direção: de um lado para o outro.\n\nMas pessoas, plantas e portas também têm **altura**: quanto medem de baixo para cima.\n\nNesta aula, vamos medir em **duas direções**:\n\n- **Horizontal:** de um lado para o outro, como uma pessoa deitada.\n\n- **Vertical:** de baixo para cima, como uma pessoa em pé.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### Passo a Passo\n\nVocê já conhece o método. Medir com uma régua na vertical segue os mesmos três passos:\n\n- Coloque a régua junto à borda do objeto, com uma extremidade na marca 0.\n- Mantenha o objeto reto, sem inclinar.\n- Leia a marca da outra extremidade: esse número é a altura.",
+               "text": "#### Passo a Passo\n\nPara medir a altura, colocamos a régua em pé. Os passos são os mesmos que você já conhece:\n\n- **Passo 1:** coloque a régua ao lado do objeto, com o 0 embaixo, onde o objeto começa.\n\n- **Passo 2:** mantenha o objeto reto, sem inclinar.\n\n- **Passo 3:** olhe o topo do objeto. O número que está ali é a altura!",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -110,7 +110,7 @@
          ],
          "text": [
             {
-               "text": "#### Exemplo\n\nObserve o quadrado ao lado da régua vertical: ele começa em 0 e chega à marca 5, então sua altura é 5.\n\nA régua vai de 0 a 10, e o quadrado ocupa as 5 primeiras marcas, de baixo para cima.",
+               "text": "#### Exemplo\n\nAgora a régua está em pé. O quadrado azul começa no 0, embaixo, e o topo dele chega ao 5.\n\nEntão, a altura do quadrado é **5**.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -134,7 +134,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nUma única direção conta apenas parte da história.\n\nPodemos medir nas duas direções, horizontal e vertical, para comparar melhor dois objetos?",
+               "text": "#### Pensando\n\nImagine duas caixas com a mesma altura. Uma é estreita, e a outra é muito larga. Só a altura não nos conta tudo.\n\nSe medirmos nas duas direções, horizontal e vertical, podemos comparar melhor as caixas?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -171,7 +171,7 @@
          ],
          "text": [
             {
-               "text": "#### Comparando\n\nDois retângulos são exatamente iguais apenas quando têm a mesma largura e a mesma altura.\n\nAs réguas de cima e de baixo mostram a largura. A régua ao lado de cada retângulo mostra a altura.\n\nNa próxima tela você vai testar isso com o aplicativo.",
+               "text": "#### Comparando\n\nVamos comparar **retângulos**: figuras com quatro lados e cantos retos, como uma porta ou uma folha de papel. Precisamos de duas medidas:\n\n- **Largura:** quanto mede de um lado para o outro.\n\n- **Altura:** quanto mede de baixo para cima.\n\nDois retângulos só têm o mesmo tamanho quando as duas medidas são iguais. Na próxima tela, você vai experimentar!",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -208,7 +208,7 @@
          ],
          "text": [
             {
-               "text": "#### Prática\n\nAperte os botões de mais e menos para mudar a largura e a altura de cada retângulo.\n\nLeia a frase abaixo. Depois, tente deixar o retângulo 1 igual ao retângulo 2.",
+               "text": "#### Prática\n\nToque em **+** e **−** para mudar a largura e a altura. Você consegue deixar os dois retângulos iguais?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -245,7 +245,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusão\n\nNesta aula medimos com uma régua em duas direções: horizontal e vertical. Isso nos ajuda a ver se dois objetos têm a mesma largura e a mesma altura.\n\nA comparação ainda não está completa: dois objetos podem ter as duas medidas iguais e ainda diferir em outros aspectos, como cor ou forma.",
+               "text": "#### Conclusão\n\nAgora sabemos medir em duas direções:\n\n- **Largura:** de um lado para o outro.\n\n- **Altura:** de baixo para cima.\n\nCom duas medidas, comparamos melhor os objetos. Mas lembre-se: dois objetos podem ter a mesma largura e a mesma altura e ainda ser diferentes em outras coisas, como a cor ou a forma.",
                "source": null,
                "date_time": null,
                "isTable": false,

@@ -22,7 +22,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Totalmente iguales\n\nEn la clase anterior vimos que los objetos pueden ser iguales, incluso con algunas diferencias.\n\nAhora vamos a aprender qué son los objetos totalmente iguales y cómo permanecen iguales con el tiempo.",
+               "text": "#### Totalmente iguales\n\nEn la clase anterior, vimos que dos círculos pueden ser la misma figura, aunque tengan colores diferentes.\n\nAhora hablaremos de cosas **totalmente iguales**: nada es diferente entre ellas.\n\nTambién aprenderemos a mantener dos lados iguales cuando algo cambia.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -46,7 +46,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\n¿Existe alguna señal para mostrar que dos cosas son realmente iguales?",
+               "text": "#### Pensando\n\nUna señal puede dar un mensaje sin usar palabras. Por ejemplo, la luz roja del semáforo nos dice que paremos.\n\n¿Existe una señal para mostrar que dos cosas son iguales?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -83,7 +83,7 @@
          ],
          "text": [
             {
-               "text": "#### Una señal, un mensaje\n\nPara decir que algo es igual, usamos el símbolo \"=\". Mira un ejemplo con dos números:",
+               "text": "#### Una señal, un mensaje\n\n¡Sí! Es el **signo igual**: dos rayitas, una encima de la otra. Mira un ejemplo con dos números:",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -101,7 +101,7 @@
                "PostMention": ""
             },
             {
-               "text": "Importante: cuando se define una igualdad, se debe mantener. Si cambiamos algo de un lado, el otro lado también debe cambiar de la misma manera.",
+               "text": "Lo leemos así: \"cero es igual a cero\".\n\nPiensa en un balancín con el mismo peso en los dos lados: se queda recto. Si ponemos algo en un solo lado, se inclina.\n\nCon el signo igual pasa algo parecido: si cambiamos un lado, debemos hacer el mismo cambio en el otro.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -138,7 +138,7 @@
          ],
          "text": [
             {
-               "text": "#### Ejercicio con Flechas\n\nVeamos un ejercicio con números y manos, usando flechas. Observa que, a medida que cambiamos un lado, el otro también cambia.",
+               "text": "#### Ejercicio con Flechas\n\n¡Ahora te toca a ti! Toca las flechas y observa los números y las manos:\n\n- **Flecha hacia arriba:** cuenta un dedo más en cada mano.\n\n- **Flecha hacia abajo:** cuenta un dedo menos en cada mano.\n\nLos dos lados cambian juntos. Por eso siguen siendo iguales.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -147,7 +147,7 @@
                "PostMention": ""
             },
             {
-               "text": "<p><table id=\"yupana0\" class=\"tawapukllay\"><tr><th colspan=\"4\"><i>Ecuación</i></th><th>Mano izquierda</th><th>Mano derecha</th><th>Flechas</th></tr> <tr id=\"tf1\"><td id=\"tc1f1\"><span class=\"text_to_paint\" id=\"leftnum\">0</span></td> <td id=\"tc2f1\" colspan=\"2\"><span class=\"text_to_paint\">=</span></td> <td id=\"tc4f1\"><span class=\"text_to_paint\" id=\"rightnum\">0</span></td><td id=\"tc5f1\" style=\"background-color:white;\"><img id=\"leftHandImg\" onclick=\"htImageZoom('leftHandImg', '0%')\"  /></td><td id=\"tc6f1\"><img id=\"rightHandImg\" onclick=\"htImageZoom('rightHandImg', '0%')\"  /></td><td id=\"tc7f1\"><i class=\"fa-solid fa-caret-up upArrowWithFA\" id=\"traineeUp0\"></i>  <i class=\"fa-solid fa-caret-down downArrowWithFA\" style=\"font-size:4em;color:#00f;\" id=\"traineeDown0\"></i></td></tr></table><p class=\"desc\"><b>Tabla 1</b>: Manteniendo la igualdad.</p>",
+               "text": "<p><table id=\"yupana0\" class=\"tawapukllay\"><tr><th colspan=\"4\"><i>Ecuación</i></th><th>Mano izquierda</th><th>Mano derecha</th><th>Flechas</th></tr> <tr id=\"tf1\"><td id=\"tc1f1\"><span class=\"text_to_paint\" id=\"leftnum\">0</span></td> <td id=\"tc2f1\" colspan=\"2\"><span class=\"text_to_paint\">=</span></td> <td id=\"tc4f1\"><span class=\"text_to_paint\" id=\"rightnum\">0</span></td><td id=\"tc5f1\" style=\"background-color:white;\"><img id=\"leftHandImg\" onclick=\"htImageZoom('leftHandImg', '0%')\"  /></td><td id=\"tc6f1\"><img id=\"rightHandImg\" onclick=\"htImageZoom('rightHandImg', '0%')\"  /></td><td id=\"tc7f1\"><i class=\"fa-solid fa-caret-up upArrowWithFA\" id=\"traineeUp0\"></i>  <i class=\"fa-solid fa-caret-down downArrowWithFA\" style=\"font-size:4em;color:#00f;\" id=\"traineeDown0\"></i></td></tr></table><p class=\"desc\">El número de la izquierda es el mismo que el de la derecha.</p>",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -171,7 +171,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusión\n\nAprendimos que existe un signo de igualdad (=). Cuando está presente, cualquier cambio en un lado debe repetirse en el otro para mantener la igualdad.",
+               "text": "#### Conclusión\n\nAprendimos a usar el signo igual (=). Nos dice que los dos lados son iguales.\n\nRecuerda el balancín: cuando cambiamos un lado, debemos hacer el mismo cambio en el otro. Así los dos lados siguen siendo iguales.",
                "source": [],
                "date_time": null,
                "isTable": false,

@@ -1,5 +1,5 @@
 {
-   "title": "Historical Equality (Metates)",
+   "title": "Historical Equality",
    "index": "Equality",
    "sources": [
       "ba31be57-9c2b-484f-ad79-3e3f39ee41ae"
@@ -22,7 +22,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Historical Equality\n\nComparing isn't just about math. We do it all the time — to make decisions or to understand the past.\n\nLet us look at one example and learn how to compare historical evidence.",
+               "text": "#### Historical Equality\n\nWe do not compare only in math. We compare all the time: to choose a fruit at the market, for example, or to understand the past.\n\nWhen we compare things that people made long ago, we want to know: are they really equal? Who made them?\n\nLet us learn how to do this with an example.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -71,7 +71,7 @@
          ],
          "text": [
             {
-               "text": "#### Mapping\n\nThere is a region that today covers several countries. In the past, its borders were different, but the peoples shared several cultural traits.\n\nIt is called Mesoamerica. See the map:",
+               "text": "#### A Region on the Map\n\nOur example comes from a region called **Mesoamerica**. Today, there are several countries there.\n\nIn the past, the borders were different. But the peoples who lived there had many things in common in their culture, that is, in their way of life.\n\nFind this region on the map:",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -80,7 +80,7 @@
                "PostMention": ""
             },
             {
-               "text": "<p class=\"desc\"><img id=\"imgGeo14\" onclick=\"htImageZoom('imgGeo14', '0%')\" src=\"\" class=\"imgcenter\"/><b>Figure 1</b>: In this map, the continent is highlighted © Mapswire (<htcite0>)</p>",
+               "text": "<p class=\"desc\"><img id=\"imgGeo14\" onclick=\"htImageZoom('imgGeo14', '0%')\" src=\"\" class=\"imgcenter\"/><b>Figure 1</b>: Mesoamerica is shown in green © Mapswire (<htcite0>)</p>",
                "source": [
                   {
                      "type": 1,
@@ -142,7 +142,7 @@
          ],
          "text": [
             {
-               "text": "#### Objects\n\nIn this region, several museums hold metates like the one in the photo. They are stones used to grind corn.",
+               "text": "#### A Stone to Grind Corn\n\nThis is a **metate**: a stone used to grind corn, that is, to crush the corn into powder.\n\nThis metate looks like a jaguar, a big wild cat. Can you find the head and the tail? Several museums in the region have metates like this one.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -160,7 +160,7 @@
                "PostMention": ""
             },
             {
-               "text": "*Photo taken in <htdate0></span>, during a visit to the Museum of Anthropology, San José, Costa Rica*",
+               "text": "*Photo taken on <htdate0></span>, during a visit to the Museum of Anthropology, San José, Costa Rica*",
                "source": [],
                "date_time": [
                   {
@@ -191,7 +191,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Thinking\n\nThese objects may have been made by a single people and taken to other regions, rather than created separately by different peoples.\n\n**Can we tell which of these is the case?**",
+               "text": "#### Thinking\n\nWe find metates that look alike in different places. How did this happen? There are two ideas:\n\n- One people made them, and then they were carried to other places.\n\n- Different peoples made them, each one in its own place.\n\n**Can we find out which idea is right?**",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -240,7 +240,7 @@
          ],
          "text": [
             {
-               "text": "#### Beyond Appearances\n\nJust comparing height and width is not enough. We also need to check the age of the object — or of other objects found in the same place.\n\nFor the metates, other evidence shows they were made in Costa Rica, where most examples are found.",
+               "text": "#### Looking for Clues\n\nTo find out, we work like detectives: we look for clues.\n\nComparing the height and the width is not enough. We also need to know how old the object is, or how old the other objects found in the same place are.\n\nFor these metates, the clues show that they were made in Costa Rica. Most of them are found there.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -264,7 +264,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusion\n\nTo tell if two things are equal, looking at appearance alone is not enough. You need to look at the context — what is around them.\n\nWe saw this in practice with a Mesoamerican metate.",
+               "text": "#### Conclusion\n\nTwo things can look alike, but looking is not enough to know if they are equal.\n\nWe also need to study the **context**, that is, what is around them: where they were found, how old they are, and what was near them.\n\nThat is how we learned where the metates came from.",
                "source": [],
                "date_time": null,
                "isTable": false,

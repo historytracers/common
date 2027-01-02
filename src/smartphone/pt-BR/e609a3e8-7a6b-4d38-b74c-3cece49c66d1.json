@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introdução\n\nJá sabemos que uma régua pode medir objetos. Agora vamos aprender a usá-la.\n\nNesta aula damos os primeiros passos: medir comprimento em uma única direção.",
+               "text": "#### Introdução\n\nQual é o tamanho do seu lápis? Para descobrir, podemos **medir** com uma régua. Medir é encontrar o tamanho de alguma coisa usando números.\n\nNesta aula, vamos medir o **comprimento**: quanto uma coisa mede, de uma ponta até a outra.\n\nVamos só de um lado para o outro. Por isso dizemos que medimos em **uma direção**.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### Passo a Passo\n\nPara medir um objeto com uma régua, siga estes passos:\n\n- Coloque-o ao longo da borda, com uma extremidade na marca 0.\n- Mantenha-o reto, sem inclinar. Observe a marca sob a outra extremidade.\n- Esse número é a medida: o comprimento do objeto na direção que você escolheu.",
+               "text": "#### Passo a Passo\n\nPara medir um objeto com uma régua:\n\n- **Passo 1:** coloque o objeto ao lado da régua, com uma ponta no 0.\n\n- **Passo 2:** mantenha o objeto reto, sem inclinar.\n\n- **Passo 3:** olhe a outra ponta. O número que está ali é o comprimento!\n\n**Cuidado:** comece sempre no 0. Se você começar em outra marca, o número do final não será o comprimento.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -110,7 +110,7 @@
          ],
          "text": [
             {
-               "text": "#### Exemplo\n\nOlhe para o barbante sobre a régua abaixo. Ele começa em 0 e termina na marca 5, então seu comprimento é 5.",
+               "text": "#### Exemplo\n\nOlhe o barbante vermelho acima da régua. Uma ponta está no 0, e a outra ponta está no 5.\n\nEntão, o comprimento do barbante é **5**. Conte os espaços entre o 0 e o 5 para conferir!",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -134,7 +134,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nMedir nos diz o comprimento de um objeto.\n\nPodemos usar isso para verificar se dois objetos são iguais?",
+               "text": "#### Pensando\n\nImagine dois barbantes em uma mesa. Eles parecem iguais, mas você não tem certeza. Aí você se lembra de que tem uma régua!\n\nMedir pode nos ajudar a descobrir se dois objetos são iguais?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -171,7 +171,7 @@
          ],
          "text": [
             {
-               "text": "#### Comparando\n\nUse o aplicativo abaixo para verificar sua ideia. Aperte os botões de mais e menos para mudar o comprimento dos barbantes e observe o que ele diz.",
+               "text": "#### Comparando\n\nAqui estão três barbantes: A, B e C. Toque em **+** para aumentar um barbante e em **−** para diminuir.\n\nTente deixar dois barbantes iguais. Leia as frases abaixo: só o comprimento importa?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -208,7 +208,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusão\n\nAprendemos a medir com a régua e a verificar se os objetos têm o mesmo comprimento.\n\nO mesmo comprimento é apenas o primeiro passo: com os três barbantes, dois objetos só são totalmente iguais quando coincidem em todas as características que comparamos — comprimento e cor juntos.",
+               "text": "#### Conclusão\n\nAgora sabemos medir um comprimento: começamos no 0 e lemos o número na outra ponta.\n\nTambém vimos que ter o mesmo comprimento é só o primeiro passo. Os barbantes A e C podem ter o mesmo comprimento, mas um é vermelho e o outro é azul.\n\nDois objetos só são totalmente iguais quando tudo o que comparamos é igual: aqui, o comprimento **e** a cor.",
                "source": null,
                "date_time": null,
                "isTable": false,

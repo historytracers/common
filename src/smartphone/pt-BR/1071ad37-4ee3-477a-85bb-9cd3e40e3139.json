@@ -1,5 +1,5 @@
 {
-   "title": "Ao Redor do Mundo (Contagem)",
+   "title": "Ao redor do mundo (Contando)",
    "index": "Around the World",
    "sources": [
       "1071ad37-4ee3-477a-85bb-9cd3e40e3139"
@@ -48,7 +48,7 @@
          ],
          "text": [
             {
-               "text": "#### Introdução\n\nA humanidade se espalhou pelo mundo ao longo de quase 2 milhões de anos. No entanto, se considerarmos apenas um grupo de *Homo* — a nossa própria espécie, *Homo sapiens* —, esse período de expansão se torna muito menor: menos de 300.000 anos. O gráfico abaixo mostra a linha do tempo dos nossos parentes mais próximos.",
+               "text": "#### Introdução\n\nAs pessoas se espalharam pelo mundo pouco a pouco, ao longo de quase 2 milhões de anos. Há muito tempo, existiam também outros tipos de humanos, não só o nosso.\n\nO nosso tipo, ou **espécie**, se chama *Homo sapiens*. A sua jornada é muito mais curta: menos de 300.000 anos.\n\nO gráfico mostra os nossos parentes mais próximos, chamados **hominínios**. Os mais antigos estão embaixo:",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -57,7 +57,7 @@
                "PostMention": ""
             },
             {
-               "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;height:auto\" viewBox=\"0 0 600 340\" class=\"circle-draw\" id=\"svgcirctri0\">  <defs> <marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"3\" markerHeight=\"3\" orient=\"auto-start-reverse\"> <path d=\"M 0 0 L 10 5 L 0 10 z\" /></marker> </defs>  <line x1=\"130\" y1=\"19\" x2=\"130\" y2=\"369\" stroke=\"black\" stroke-width=\"3\" style=\"stroke: black;\" marker-start=\"url(#arrow)\" />  <text x=\"82\" y=\"57\" font-size=\"14\" font-weight=\"bold\">Hoje</text> <text x=\"112\" y=\"96\" font-size=\"14\" font-weight=\"bold\">1</text> <text x=\"112\" y=\"135\" font-size=\"14\" font-weight=\"bold\">2</text> <text x=\"112\" y=\"174\" font-size=\"14\" font-weight=\"bold\">3</text> <text x=\"112\" y=\"213\" font-size=\"14\" font-weight=\"bold\">4</text> <text x=\"112\" y=\"252\" font-size=\"14\" font-weight=\"bold\">5</text> <text x=\"112\" y=\"291\" font-size=\"14\" font-weight=\"bold\">6</text> <text x=\"112\" y=\"328\" font-size=\"14\" font-weight=\"bold\">7</text> <text x=\"2\" y=\"19\" font-size=\"18\" font-weight=\"bold\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tempo</text> <text x=\"2\" y=\"33\" font-size=\"13\" font-weight=\"bold\">(milhões de anos)</text> <text x=\"242\" y=\"310\" font-size=\"14\" font-style=\"italic\">Sahelanthropus tchadensis</text> <text x=\"200\" y=\"280\" font-size=\"14\" font-style=\"italic\">Orrorin tugenensis</text> <text x=\"180\" y=\"260\" font-size=\"14\" font-style=\"italic\">Ardipithecus kadabba</text> <text x=\"320\" y=\"260\" font-size=\"14\" font-weight=\"bold\">PRIMEIROS HOMENÍDEOS</text> <text x=\"180\" y=\"233\" font-size=\"14\" font-style=\"italic\">Ardipithecus ramidus</text> <text x=\"393\" y=\"209\" font-size=\"14\" font-style=\"italic\">Australopithecus anamensis</text> <text x=\"272\" y=\"194\" font-size=\"14\" font-style=\"italic\">Kenyanthropus platyops</text> <text x=\"432\" y=\"194\" font-size=\"14\" font-style=\"italic\">Australopithecus afarensis</text> <text x=\"225\" y=\"154\" font-size=\"14\" font-weight=\"bold\">HUMANOS</text> <text x=\"175\" y=\"130\" font-size=\"14\" font-style=\"italic\">Homo rudolfensis</text> <text x=\"295\" y=\"130\" font-size=\"14\" font-style=\"italic\">Homo habilis</text> <text x=\"215\" y=\"114\" font-size=\"14\" font-style=\"italic\">Homo erectus</text> <text x=\"320\" y=\"112\" font-size=\"14\" font-style=\"italic\">Homo naledi</text> <text x=\"250\" y=\"94\" font-size=\"14\" font-style=\"italic\">Homo antecessor</text> <text x=\"150\" y=\"82\" font-size=\"14\" font-style=\"italic\">Homo neanderthalensis</text> <text x=\"350\" y=\"82\" font-size=\"14\" font-style=\"italic\">Homo heidelbergensis</text> <text x=\"225\" y=\"69\" font-size=\"14\" font-style=\"italic\">Homo sapiens</text> <text x=\"140\" y=\"69\" font-size=\"14\">Denisovan</text> <text x=\"390\" y=\"69\" font-size=\"14\" font-style=\"italic\">Homo floresiensis</text> <rect x=\"132\" y=\"291\" width=\"460\" height=\"39\" fill=\"rgba(255,249,73,0.2)\" /> <rect x=\"132\" y=\"213\" width=\"460\" height=\"39\" fill=\"rgba(255,249,73,0.2)\" /> <rect x=\"132\" y=\"135\" width=\"460\" height=\"39\" fill=\"rgba(255,249,73,0.2)\" /> <rect x=\"132\" y=\"57\" width=\"460\" height=\"39\" fill=\"rgba(255,249,73,0.2)\" /> <line x1=\"300\" y1=\"332\" x2=\"240\" y2=\"314\" stroke=\"black\" /> <line x1=\"300\" y1=\"332\" x2=\"360\" y2=\"314\" stroke=\"black\" /> <line x1=\"460\" y1=\"248\" x2=\"360\" y2=\"213\" stroke=\"black\" /> <line x1=\"460\" y1=\"248\" x2=\"540\" y2=\"213\" stroke=\"black\" /> <line x1=\"250\" y1=\"174\" x2=\"160\" y2=\"135\" stroke=\"black\" /> <line x1=\"250\" y1=\"174\" x2=\"340\" y2=\"135\" stroke=\"black\" /></svg>",
+               "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;height:auto\" viewBox=\"0 0 600 340\" class=\"circle-draw\" id=\"svgcirctri0\">  <defs> <marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"3\" markerHeight=\"3\" orient=\"auto-start-reverse\"> <path d=\"M 0 0 L 10 5 L 0 10 z\" /></marker> </defs>  <line x1=\"130\" y1=\"19\" x2=\"130\" y2=\"369\" stroke=\"black\" stroke-width=\"3\" style=\"stroke: black;\" marker-start=\"url(#arrow)\" />  <text x=\"82\" y=\"57\" font-size=\"14\" font-weight=\"bold\">Hoje</text> <text x=\"112\" y=\"96\" font-size=\"14\" font-weight=\"bold\">1</text> <text x=\"112\" y=\"135\" font-size=\"14\" font-weight=\"bold\">2</text> <text x=\"112\" y=\"174\" font-size=\"14\" font-weight=\"bold\">3</text> <text x=\"112\" y=\"213\" font-size=\"14\" font-weight=\"bold\">4</text> <text x=\"112\" y=\"252\" font-size=\"14\" font-weight=\"bold\">5</text> <text x=\"112\" y=\"291\" font-size=\"14\" font-weight=\"bold\">6</text> <text x=\"112\" y=\"328\" font-size=\"14\" font-weight=\"bold\">7</text> <text x=\"2\" y=\"19\" font-size=\"18\" font-weight=\"bold\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tempo</text> <text x=\"2\" y=\"33\" font-size=\"13\" font-weight=\"bold\">(milhões de anos)</text> <text x=\"242\" y=\"310\" font-size=\"14\" font-style=\"italic\">Sahelanthropus tchadensis</text> <text x=\"200\" y=\"280\" font-size=\"14\" font-style=\"italic\">Orrorin tugenensis</text> <text x=\"180\" y=\"260\" font-size=\"14\" font-style=\"italic\">Ardipithecus kadabba</text> <text x=\"320\" y=\"260\" font-size=\"14\" font-weight=\"bold\">PRIMEIROS HOMINÍNIOS</text> <text x=\"180\" y=\"233\" font-size=\"14\" font-style=\"italic\">Ardipithecus ramidus</text> <text x=\"393\" y=\"209\" font-size=\"14\" font-style=\"italic\">Australopithecus anamensis</text> <text x=\"272\" y=\"194\" font-size=\"14\" font-style=\"italic\">Kenyanthropus platyops</text> <text x=\"432\" y=\"194\" font-size=\"14\" font-style=\"italic\">Australopithecus afarensis</text> <text x=\"225\" y=\"154\" font-size=\"14\" font-weight=\"bold\">HUMANOS</text> <text x=\"175\" y=\"130\" font-size=\"14\" font-style=\"italic\">Homo rudolfensis</text> <text x=\"295\" y=\"130\" font-size=\"14\" font-style=\"italic\">Homo habilis</text> <text x=\"215\" y=\"114\" font-size=\"14\" font-style=\"italic\">Homo erectus</text> <text x=\"320\" y=\"112\" font-size=\"14\" font-style=\"italic\">Homo naledi</text> <text x=\"250\" y=\"94\" font-size=\"14\" font-style=\"italic\">Homo antecessor</text> <text x=\"150\" y=\"82\" font-size=\"14\" font-style=\"italic\">Homo neanderthalensis</text> <text x=\"350\" y=\"82\" font-size=\"14\" font-style=\"italic\">Homo heidelbergensis</text> <text x=\"225\" y=\"69\" font-size=\"14\" font-style=\"italic\">Homo sapiens</text> <text x=\"140\" y=\"69\" font-size=\"14\">Denisovan</text> <text x=\"390\" y=\"69\" font-size=\"14\" font-style=\"italic\">Homo floresiensis</text> <rect x=\"132\" y=\"291\" width=\"460\" height=\"39\" fill=\"rgba(255,249,73,0.2)\" /> <rect x=\"132\" y=\"213\" width=\"460\" height=\"39\" fill=\"rgba(255,249,73,0.2)\" /> <rect x=\"132\" y=\"135\" width=\"460\" height=\"39\" fill=\"rgba(255,249,73,0.2)\" /> <rect x=\"132\" y=\"57\" width=\"460\" height=\"39\" fill=\"rgba(255,249,73,0.2)\" /> <line x1=\"300\" y1=\"332\" x2=\"240\" y2=\"314\" stroke=\"black\" /> <line x1=\"300\" y1=\"332\" x2=\"360\" y2=\"314\" stroke=\"black\" /> <line x1=\"460\" y1=\"248\" x2=\"360\" y2=\"213\" stroke=\"black\" /> <line x1=\"460\" y1=\"248\" x2=\"540\" y2=\"213\" stroke=\"black\" /> <line x1=\"250\" y1=\"174\" x2=\"160\" y2=\"135\" stroke=\"black\" /> <line x1=\"250\" y1=\"174\" x2=\"340\" y2=\"135\" stroke=\"black\" /></svg>",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -66,7 +66,7 @@
                "PostMention": ""
             },
             {
-               "text": "*Gráfico 1: Linha do tempo da evolução dos hominínios.*",
+               "text": "*Gráfico 1: Quando cada hominínio viveu.*",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -199,7 +199,7 @@
          ],
          "text": [
             {
-               "text": "#### A Evolução da Matemática\n\nO conhecimento matemático se desenvolveu de forma independente em diferentes lugares e só foi unificado ao longo do tempo pela nossa espécie — e já estudamos essas ideias em aulas anteriores.\n\nNesta aula, faremos um passeio que destaca mapas e os períodos aproximados em que cada sistema numérico surgiu, de acordo com o nosso entendimento atual. O mapa abaixo mostra a jornada da nossa espécie pelo mundo.",
+               "text": "#### Muitos lugares, muitas formas de contar\n\nA matemática não começou em um só lugar. Povos que viviam longe uns dos outros tiveram as suas próprias ideias. Só com o tempo essas ideias se juntaram.\n\nNesta aula, vamos viajar pelo mundo. Em cada parada, você vai conhecer uma forma de mostrar números, ver quando ela surgiu e experimentar!\n\nAs linhas do mapa mostram a jornada da nossa espécie:",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -278,7 +278,7 @@
          ],
          "text": [
             {
-               "text": "#### Na África: Contando com Ossos\n\nO primeiro sistema de contagem que conhecemos surgiu na África há cerca de 37.000 anos. Ele foi inspirado nas nossas mãos e registrado com marcas feitas em ossos. Estudiosos como Francisco A. González Redondo estudam essas marcas para entender quando a contagem começou.",
+               "text": "#### Na África: Contando com Ossos\n\nA nossa primeira parada é a África. A forma de contar mais antiga que conhecemos surgiu lá, há cerca de 37.000 anos.\n\nAs pessoas faziam marcas em ossos para contar. A ideia veio das nossas próprias mãos.\n\nPesquisadores, como Francisco A. González Redondo, estudam essas marcas para descobrir quando as pessoas começaram a contar.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -345,7 +345,7 @@
          ],
          "text": [
             {
-               "text": "#### Na África: Praticando com Ossos\n\nCada marca gravada no osso representa uma contagem. Use os botões para adicionar ou remover marcas até que o osso mostre o número proposto.",
+               "text": "#### Na África: Praticando com Ossos\n\nCada marca no osso vale 1.\n\nToque na seta verde para adicionar uma marca. Toque na seta azul para tirar uma. Pare quando o osso mostrar o número abaixo.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -406,7 +406,7 @@
          ],
          "text": [
             {
-               "text": "#### Na América: Os Quipus\n\nO segundo sistema de contagem que estudamos não surgiu perto do primeiro. As evidências mais antigas datam de cerca de 5.000 anos atrás. Embora alguns pesquisadores ainda duvidem da idade dos quipus, aqui seguimos os pesquisadores que defendem que eles já estavam presentes em Caral, Peru, a menos que novas pesquisas provem o contrário.",
+               "text": "#### Na América: Os Quipus\n\nA nossa segunda parada fica longe da primeira: a América do Sul.\n\nO **quipu** é uma ferramenta feita de cordões. Os nós nos cordões mostram números.\n\nOs sinais mais antigos do quipu podem ter cerca de 5.000 anos. Eles vêm de Caral, uma cidade muito antiga do Peru. Alguns pesquisadores têm dúvidas sobre essa idade, e novos estudos podem mudá-la.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -473,7 +473,7 @@
          ],
          "text": [
             {
-               "text": "#### Na América: Praticando com Quipu\n\nO quipu é lido nos cordões verticais que pendem do cordão horizontal principal, e cada nó representa uma contagem. Adicione nós até que o cordão mostre o número proposto.\n\nRepresente o número proposto com o quipu.",
+               "text": "#### Na América: Praticando com o Quipu\n\nO quipu tem um cordão principal no alto, e outros cordões ficam pendurados nele. Aqui, usamos só um deles. Cada nó vale 1.\n\nToque na seta verde para adicionar um nó e na seta azul para tirar um.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -546,12 +546,18 @@
          ],
          "text": [
             {
-               "text": "#### Na América: Os Números Mesoamericanos\n\nPesquisas recentes sugerem que um sistema numérico começou a se desenvolver na Mesoamérica por volta de <htdate0>. Isso pode ampliar o nosso entendimento anterior, que situava o seu uso por volta de 300 A.E.C.",
+               "text": "#### Na América: Os Números Mesoamericanos\n\nAgora vamos à **Mesoamérica**, a região em verde no mapa.\n\nEstudos recentes sugerem que os povos de lá começaram a criar os seus números por volta de <htdate0>. Antes desses estudos, pensávamos que tinha sido por volta de <htdate1>.\n\nA.E.C. quer dizer \"antes da era comum\". Nessas datas, quanto maior o número, mais antiga é a data.",
                "source": [],
                "date_time": [
                   {
                      "type": "gregory",
                      "year": "-600",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "-300",
                      "month": "",
                      "day": ""
                   }
@@ -632,7 +638,7 @@
          ],
          "text": [
             {
-               "text": "#### Na América: Praticando com os Números Mesoamericanos\n\nNo sistema mesoamericano, um ponto vale 1 e uma barra vale 5. Use os botões para construir o número proposto com pontos e barras.",
+               "text": "#### Na América: Praticando com os Números Mesoamericanos\n\nAqui, usamos só dois sinais: um **ponto** vale 1 e uma **barra** vale 5.\n\nPor exemplo, uma barra e dois pontos formam o 7. Toque nas setas e veja o número mudar.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -705,7 +711,7 @@
          ],
          "text": [
             {
-               "text": "#### Na Europa: Os Calculi\n\nNão podemos ter certeza de que Caral, no Peru, foi o primeiro lugar a fazer quipus, porque os quipus não se conservam bem com o tempo. O mesmo problema acontece com o ábaco.\n\nPor esse motivo, iniciamos o nosso passeio com os *calculi*, cujo uso os artigos que consultamos datam de por volta de <htdate0>.",
+               "text": "#### Na Europa: Os Calculi\n\nAgora visitamos a Europa. Um **ábaco** é uma ferramenta para contar: movemos pequenas peças para mostrar números.\n\n*Calculi* quer dizer \"pedrinhas\" em latim, a língua dos romanos. Aqui, é o nome de um ábaco antigo. Os artigos que lemos dizem que ele era usado por volta de <htdate0>.\n\nFoi o primeiro ábaco? Não podemos ter certeza, porque ferramentas muito antigas são difíceis de conservar.",
                "source": [],
                "date_time": [
                   {
@@ -791,7 +797,7 @@
          ],
          "text": [
             {
-               "text": "#### Na Europa: Praticando com os Calculi\n\nNos calculi, cada coluna tem um valor posicional diferente. Os marcadores abaixo da barra valem 1 e os marcadores acima da barra valem 5. Mova os marcadores em direção à barra para representar o número proposto.",
+               "text": "#### Na Europa: Praticando com os Calculi\n\nToque nos marcadores para levá-los até a **barra** do meio. Abaixo da barra, cada marcador vale 1. Acima dela, o marcador vale 5.\n\nComece na primeira coluna da direita. Na coluna seguinte, cada marcador de baixo vale 10.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -852,7 +858,7 @@
          ],
          "text": [
             {
-               "text": "#### Na Ásia (Índia): Os Numerais Indo-Arábicos\n\nNão podemos ter certeza de quando os numerais indo-arábicos surgiram: os sistemas de escrita chegaram à Índia há apenas cerca de 2.300 anos, embora os números possam ter existido antes disso.\n\nPor esse motivo, incluímos aqui os numerais indianos: eles aparecem nas inscrições de Ashoka datadas de <htdate0> e <htdate1>.",
+               "text": "#### Na Ásia (Índia): Os Numerais Indo-Arábicos\n\nOs números que usamos todos os dias, como 1, 2 e 3, se chamam **numerais indo-arábicos**.\n\nNão podemos ter certeza de quando eles surgiram. A escrita chegou à Índia há apenas cerca de 2.300 anos, mas os números podem ser mais antigos.\n\nEncontramos números nas inscrições de Ashoka, que são textos gravados muito antigos. Elas são datadas de <htdate0> e <htdate1>.",
                "source": [],
                "date_time": [
                   {
@@ -932,7 +938,7 @@
          ],
          "text": [
             {
-               "text": "#### Na Ásia: Praticando com os Números Indo-Arábicos\n\nEm uma sequência, cada número segue o anterior por um passo fixo. Observe a sequência e escolha o número que está faltando.",
+               "text": "#### Na Ásia: Praticando com os Números Indo-Arábicos\n\nUma **sequência** é uma fila de números que segue uma regra. Aqui, a regra é: cada número tem 1 a mais que o número anterior.\n\nUm número está escondido atrás do ponto de interrogação. Qual é? Toque nele nas linhas de baixo.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -954,6 +960,18 @@
          "audio": "",
          "smile": "happy",
          "source_menu": [
+            {
+               "type": 1,
+               "uuid": "72006769-30b4-4e12-9c9b-f29483082425",
+               "text": "Ang Tian Se (2008)",
+               "page": "https://doi.org/10.1007/978-1-4020-4425-0_9083",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2008",
+                  "month": "",
+                  "day": ""
+               }
+            },
             {
                "type": 0,
                "uuid": "68dfe292-3021-4586-9016-c001cdfdd9d7",
@@ -1029,12 +1047,12 @@
          ],
          "text": [
             {
-               "text": "#### Na Ásia (China): O Suanpan\n\nPor volta de <htdate0>, temos a primeira informação sobre o *suanpan* (算盤), o ábaco chinês. Esse ábaco difere dos *calculi* porque tem um número diferente de contas.",
+               "text": "#### Na Ásia (China): O Suanpan\n\nAgora estamos na China. O **suanpan** (算盤) é o ábaco chinês. A primeira informação que temos sobre ele pode ser de por volta de <htdate0>, já na era comum.\n\nEle tem mais contas que os *calculi*. Em cada coluna, há 2 contas acima da barra e 5 contas abaixo dela.",
                "source": [],
                "date_time": [
                   {
                      "type": "gregory",
-                     "year": "-190",
+                     "year": "190",
                      "month": "",
                      "day": ""
                   }
@@ -1139,7 +1157,7 @@
          ],
          "text": [
             {
-               "text": "#### Na Ásia (China): Praticando com o Suanpan\n\nEscreva o número proposto no suanpan movendo as contas.",
+               "text": "#### Na China: Praticando com o Suanpan\n\nToque nas contas para levá-las até a **barra** do meio. Abaixo da barra, cada conta vale 1. Acima dela, cada conta vale 5.\n\nComece na primeira coluna da direita. Na coluna seguinte, cada conta de baixo vale 10.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -1212,7 +1230,7 @@
          ],
          "text": [
             {
-               "text": "#### Na América: A Yupana\n\nVoltando à América (Abya Yala), sabemos que os incas — durante os séculos XV e XVI, segundo o calendário gregoriano — criaram uma ferramenta para fazer matemática. Mais do que isso, temos evidências de que a *yupana* era usada junto com os *quipus*.\n\nNeste aplicativo, exploramos o método Yupana Inka Tawa Pukllay, desenvolvido por Dhavit Prem, para aprender a usar essa ferramenta ancestral.",
+               "text": "#### Na América: A Yupana\n\nVamos voltar à América, que muitos povos indígenas chamam de *Abya Yala*.\n\nNos séculos XV e XVI (de 1401 a 1600 no calendário gregoriano), os incas criaram a **yupana**, uma ferramenta para fazer matemática. Há sinais de que ela era usada junto com os quipus.\n\nNeste aplicativo, usamos a yupana com um método criado por Dhavit Prem, chamado Yupana Inka Tawa Pukllay.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -1225,12 +1243,12 @@
                "source": [],
                "date_time": null,
                "isTable": false,
-               "imgdesc": "*Figura: A América do Sul (Tawantinsuyu) no mapa.*",
+               "imgdesc": "*Figura: Tawantinsuyu, a terra dos incas, em verde.*",
                "format": "html",
                "PostMention": ""
             },
             {
-               "text": "*Figura: A América do Sul (Tawantinsuyu) no mapa.*",
+               "text": "*Figura: Tawantinsuyu, a terra dos incas, em verde.*",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -1291,7 +1309,7 @@
          ],
          "text": [
             {
-               "text": "#### Na América: Praticando com a Yupana\n\nNa yupana, cada linha representa um algarismo, e as sementes são colocadas nas células. Use os botões para representar o número proposto na linha.",
+               "text": "#### Na América: Praticando com a Yupana\n\nConte os pontinhos desenhados em cada célula: eles mostram quanto ela vale, 5, 3, 2 ou 1. Somamos as células que têm uma semente vermelha.\n\nA linha de baixo mostra as unidades, até 9. Na linha de cima, cada valor é dez vezes maior.\n\nToque nas setas e observe as sementes.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -1388,7 +1406,7 @@
          ],
          "text": [
             {
-               "text": "#### Na Ásia (Japão): O Soroban\n\nDurante o século XVI, segundo o calendário gregoriano, o *suanpan* (算盤) chegou ao Japão, onde passou a ser conhecido como *soroban* (算盤). Esse soroban é a aproximação mais próxima dos *calculi* romanos que vimos antes nesta aula.",
+               "text": "#### Na Ásia (Japão): O Soroban\n\nNo século XVI (de 1501 a 1600 no calendário gregoriano), o suanpan chegou ao Japão. Lá, ele passou a ser conhecido como **soroban** (算盤).\n\nEm cada coluna, o soroban tem 1 conta acima da barra e 4 contas abaixo dela. Você se lembra dos *calculi*? Este é o ábaco que mais se parece com eles.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -1491,7 +1509,7 @@
          ],
          "text": [
             {
-               "text": "#### Na Ásia (Japão): Praticando com o Soroban\n\nEscreva o número proposto no soroban movendo as contas.",
+               "text": "#### No Japão: Praticando com o Soroban\n\nToque nas contas para levá-las até a **barra** do meio. Abaixo da barra, cada conta vale 1. Acima dela, cada conta vale 5.\n\nComece na primeira coluna da direita. Na coluna seguinte, cada conta de baixo vale 10.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -1513,6 +1531,18 @@
          "audio": "",
          "smile": "thinking",
          "source_menu": [
+            {
+               "type": 1,
+               "uuid": "f96b12ad-f25e-555d-b7cb-21f6d6af20c1",
+               "text": "Sokolov, V. et al. (2022)",
+               "page": "https://doi.org/10.1177/10323732221132005",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2022",
+                  "month": "",
+                  "day": ""
+               }
+            },
             {
                "type": 0,
                "uuid": "fd0438ef-781b-498f-9f8d-fd7fbfb9c458",
@@ -1588,7 +1618,7 @@
          ],
          "text": [
             {
-               "text": "#### Na Rússia: O Schyoty\n\nPor volta de <htdate0>, na Rússia, foi desenvolvida outra ferramenta usada para representar números. Embora algumas pessoas a chamem de ábaco, não podemos avaliar possíveis conexões entre ela e os ábacos anteriores que estudamos aqui.",
+               "text": "#### Na Rússia: O Schyoty\n\nA nossa última parada é a Rússia. No século XVI (de 1501 a 1600 no calendário gregoriano), foi criada lá outra ferramenta para mostrar números: o **schyoty** (счёты). Por volta de <htdate0>, um viajante provavelmente levou um deles para outro país.\n\nEle é diferente dos outros: não tem barra, e as suas contas se movem para os lados.\n\nAlgumas pessoas também o chamam de ábaco. Mas não sabemos se a ideia veio dos outros ábacos desta aula.",
                "source": [],
                "date_time": [
                   {
@@ -1698,7 +1728,7 @@
          ],
          "text": [
             {
-               "text": "#### Na Rússia: Praticando com o Schyoty\n\nEscreva o número proposto no schyoty movendo as contas.",
+               "text": "#### Na Rússia: Praticando com o Schyoty\n\nToque nas contas para levá-las para a esquerda. Só valem as contas que estão à esquerda.\n\nComece na linha de baixo: nela, cada conta vale 1. Na linha logo acima, cada conta vale 10.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -1735,7 +1765,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusão\n\nNesta aula, revisamos diferentes sistemas numéricos e observamos que a época em que foram criados não segue o caminho da ocupação humana pelo mundo.\n\nComo resultado, podemos chegar a algumas conclusões:\n- Somos todos humanos, e o conhecimento não surgiu em um único lugar para depois se espalhar pelo mundo.\n- A base da matemática sempre esteve em toda parte.\n- Podemos chegar às mesmas conclusões representando os números de maneiras diferentes.\n\nNas próximas aulas, aprenderemos a trabalhar com esses números.",
+               "text": "#### Conclusão\n\nViajamos pelo mundo e conhecemos muitas formas de mostrar números. Elas não surgiram na mesma ordem em que as pessoas chegaram a cada lugar.\n\nO que aprendemos?\n\n- Somos todos humanos, e o conhecimento não nasceu em um só lugar.\n\n- A base da matemática sempre esteve em toda parte.\n\n- Podemos mostrar o mesmo número de maneiras diferentes.\n\nNas próximas aulas, vamos aprender a trabalhar com esses números.",
                "source": [],
                "date_time": null,
                "isTable": false,

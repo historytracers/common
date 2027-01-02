@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introduction\n\nWe already know one comparison: equality (=). Two things are equal when a change on one side is matched by the same change on the other.\n\nNow we add two more: greater and smaller.",
+               "text": "#### Introduction\n\nIn an earlier class, we learned the equal sign (=). It shows that two sides are equal.\n\nBut many things are not equal! One tree can be taller than another, and one bag can have more oranges than another.\n\nIn this class, we will learn two new signs: one means **greater** and the other means **smaller**.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,11 +73,11 @@
          ],
          "text": [
             {
-               "text": "#### A Ruler\n\nA ruler is a strip with marks. The long marks show 0, 10, 20 … up to 100. The short marks show the values in between.\n\nLook closely: every mark is the same distance from the next.",
+               "text": "#### A Ruler\n\nA **ruler** is a strip with marks. Read its numbers from left to right: 0, 10, 20, and so on, up to 100.\n\nThe long marks have a number. The short marks between them are for the other numbers, such as 1, 2 and 3.\n\nLook closely: each mark is always at the same distance from the next one.",
                "source": null,
                "date_time": null,
                "isTable": false,
-               "imgdesc": "A centesimal scale, that is, a ruler with marks from 0 to 100.",
+               "imgdesc": "A ruler with marks from 0 to 100.",
                "format": "markdown",
                "PostMention": ""
             },
@@ -86,12 +86,12 @@
                "source": null,
                "date_time": null,
                "isTable": false,
-               "imgdesc": "A centesimal scale, that is, a ruler with marks from 0 to 100.",
+               "imgdesc": "A ruler with marks from 0 to 100.",
                "format": "html",
                "PostMention": ""
             },
             {
-               "text": "*Figure 1: A centesimal scale. The long marks carry the tens, and the shorter marks stand for the values in between.*",
+               "text": "*Figure 1: A ruler with marks from 0 to 100.*",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -140,7 +140,7 @@
          ],
          "text": [
             {
-               "text": "#### A Number That Comes After Is Greater\n\nOn the ruler, a number that comes after another is greater. We use the symbol (>), so **21 > 20** means “21 is greater than 20”.",
+               "text": "#### A Number That Comes After Is Greater\n\nImagine that you walk along the ruler. You start at 0 and go to the right. The numbers get larger and larger!\n\nSo, a number that comes **after** another is **greater**. For example, 21 comes after 20. We write:\n\n**21 > 20**\n\nWe read: \"21 is greater than 20\".",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -189,7 +189,7 @@
          ],
          "text": [
             {
-               "text": "#### A Number That Comes Before Is Smaller\n\nThe opposite is also true: a number that comes before another is smaller. We use the symbol (<), so **20 < 21** means “20 is smaller than 21”.",
+               "text": "#### A Number That Comes Before Is Smaller\n\nNow walk back, toward 0. The numbers get smaller and smaller.\n\nSo, a number that comes **before** another is **smaller**. For example, 20 comes before 21. We write:\n\n**20 < 21**\n\nWe read: \"20 is smaller than 21\".\n\nDid you notice? It is the same drawing as the other sign, turned to the other side.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -213,7 +213,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Thinking\n\nOn the ruler, 100 comes after 20.\n\nDoes that mean 100 is greater than 20?",
+               "text": "#### Thinking\n\nRemember the walk along the ruler. We pass 20 first, and we reach 100 only much later.\n\nIs 100 greater than 20?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -262,7 +262,7 @@
          ],
          "text": [
             {
-               "text": "#### The Same Logic\n\nA number after another is always greater; a number before another is always smaller — however far apart they are.\n\nWhen the gap is huge, math offers a shortcut: ≫ means “much greater than”, as in **1000000 ≫ 20**, and ≪ means “much less than”, as in **20 ≪ 1000000**.",
+               "text": "#### The Same Logic\n\nIt does not matter if two numbers are near or far from each other. The one that comes after is always greater, and the one that comes before is always smaller.\n\nWhen the numbers are very far apart, we can use double signs:\n\n- **≫** means \"much greater than\": **1,000,000 ≫ 20**\n\n- **≪** means \"much smaller than\": **20 ≪ 1,000,000**",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -323,7 +323,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusion\n\nOn a ruler, marks are equally spaced. A number after another is greater; a number before another is smaller.\n\n**Tip:** the open side of > or < always faces the larger number. In **21 > 20**, the opening faces 21.",
+               "text": "#### Conclusion\n\nThe ruler helped us compare numbers:\n\n- The number that comes after is greater: **21 > 20**\n\n- The number that comes before is smaller: **20 < 21**\n\n**Tip:** the open side of the sign is like a mouth that wants to eat the larger number. Look at the two examples: the mouth is always open toward 21!",
                "source": null,
                "date_time": null,
                "isTable": false,

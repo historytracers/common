@@ -22,7 +22,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Las pirámides se parecen, pero...\n\nEn la clase anterior hablamos de metates y cómo podemos confirmar que un pueblo mesoamericano fue responsable de crear metates con apariencia de jaguar.\n\nPor otro lado, hay comparaciones que no son tan simples y requieren más investigaciones.\n\nEn esta clase, estudiaremos el caso de las pirámides.",
+               "text": "#### Las pirámides se parecen, pero...\n\nEn la clase anterior, buscamos pistas y descubrimos dónde se hicieron los metates con forma de jaguar.\n\nPero algunas comparaciones son más difíciles. Necesitamos mirar con más cuidado y estudiar más.\n\nEn esta clase, compararemos pirámides. ¿Serán todas la misma cosa?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -70,7 +70,7 @@
          ],
          "text": [
             {
-               "text": "#### La definición\n\nPara comparar pirámides, primero necesitamos definir qué es una pirámide.\n\nPara ello, utilizaremos la definición de Eric W. Weisstein: las pirámides *son una figura geométrica con una base cerrada y cuyas caras laterales son triángulos que se encuentran en un punto común en la cima, llamado ápice*",
+               "text": "#### ¿Qué es una pirámide?\n\nAntes de comparar, necesitamos una definición. En una **pirámide**:\n\n- la base, que es la parte de abajo, es una figura cerrada, como un cuadrado;\n\n- los lados son triángulos;\n\n- todos los triángulos se encuentran en un punto en la cima, llamado **ápice**.\n\nEncuentra esas partes en el dibujo:",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -88,7 +88,7 @@
                "PostMention": ""
             },
             {
-               "text": "*Pirámide de Base Pentagonal según la definición matemática*",
+               "text": "*La base de esta pirámide es un pentágono, una figura de cinco lados*",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -136,7 +136,7 @@
          ],
          "text": [
             {
-               "text": "#### En Mesoamérica\n\nAhora, veamos una construcción conocida por sus constructores como *Witz* — una montaña sagrada.",
+               "text": "#### Una montaña sagrada\n\nAhora visitemos otra vez Mesoamérica. El pueblo que hizo esta construcción la llamaba *Witz*: una montaña sagrada. Sagrado es algo muy especial en las creencias de un pueblo.\n\nMira con atención la escalera, los lados y la cima:",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -175,7 +175,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\n¿El Witz de Xunantunich, Belice, tiene exactamente la forma de una pirámide?",
+               "text": "#### Pensando\n\nRecuerda: los lados de una pirámide son triángulos, y se encuentran en un punto en la cima.\n\n¿El *Witz* de la foto tiene exactamente esa forma?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -198,7 +198,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Parece, pero no es\n\nA menudo simplificamos las definiciones para compararlas con algo que ya conocemos, haciendo que sea lo que no es.\n\nSi simplificamos demasiado el concepto de pirámides, dejando los lados como triángulos que se encuentran en la cima, tal vez podríamos llamar pirámide al Witz de Xunantunich.\n\nPero, como no es posible extraer estas características de ella, lo mejor sería mantenerla como una montaña sagrada.",
+               "text": "#### Parece, pero no es\n\nEl *Witz* se parece un poco a una pirámide: es ancho abajo y estrecho arriba. Pero sus lados no son triángulos y no se encuentran en un punto.\n\nA veces cambiamos una definición solo para que encaje con algo que ya conocemos. Entonces llamamos a una cosa lo que no es.\n\nEs mejor llamar al *Witz* lo que es: una montaña sagrada.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -219,18 +219,18 @@
          "audio": "",
          "smile": "thinking",
          "source_menu": [
-                  {
-                     "type": 1,
-                     "uuid": "160fb48c-1711-491e-a1aa-e1257e7889af",
-                     "text": "Porto-Gonçalves, Carlos Walter",
-                     "page": "https://www.ceapedi.com.ar/Imagenes/Biblioteca/libreria/298.pdf",
-                     "date_time": {
-                        "type": "gregory",
-                        "year": "2011",
-                        "month": "",
-                        "day": ""
-                     }
-                  },
+            {
+               "type": 1,
+               "uuid": "160fb48c-1711-491e-a1aa-e1257e7889af",
+               "text": "Porto-Gonçalves, Carlos Walter",
+               "page": "https://www.ceapedi.com.ar/Imagenes/Biblioteca/libreria/298.pdf",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2011",
+                  "month": "",
+                  "day": ""
+               }
+            },
             {
                "type": 1,
                "uuid": "ffffd208-eb09-4da3-b516-f8bc695758dd",
@@ -246,7 +246,7 @@
          ],
          "text": [
             {
-               "text": "#### Sobre precisión\n\nCuando trabajamos con definiciones precisas, además de mejorar nuestra comprensión de las cosas, podemos evitar errores como afirmar que las pirámides construidas en Egipto son las mismas que se hicieron en América (*Abya Yala*).\n\nPero esto no es una barrera definitiva. Si habláramos de construcciones que se parecen a pirámides, tal vez sería posible agruparlas, pero aun así, no podríamos hablar de los mismos orígenes.",
+               "text": "#### Elegir las palabras correctas\n\nUna definición **precisa** dice exactamente qué es una cosa. Nos ayuda a evitar errores, como decir que las pirámides de Egipto son las mismas que se construyeron en América, que muchos pueblos indígenas llaman *Abya Yala*.\n\nPodríamos ponerlas todas en un grupo: \"construcciones que se parecen a pirámides\". Pero, aun en el mismo grupo, no tendrían el mismo origen, es decir, el mismo comienzo.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -269,7 +269,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn esta clase aprendimos que no todo lo que parece ser es igual, e incluso cuando hacemos simplificaciones para intentar agrupar cosas, aún no cambiaríamos sus orígenes.\n\nPor este motivo, al hacer comparaciones, debemos tener cuidado de no cometer equivocaciones.",
+               "text": "#### Conclusión\n\nLas cosas parecidas no siempre son la misma cosa.\n\nPodemos poner cosas parecidas en un grupo. Pero eso no cambia de dónde vino cada una.\n\nPor eso, al comparar, mira con cuidado y no decidas demasiado rápido.",
                "source": [],
                "date_time": null,
                "isTable": false,

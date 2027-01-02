@@ -48,7 +48,7 @@
          ],
          "text": [
             {
-               "text": "#### Introduction\n\nHumanity spread across the world over almost 2 million years. However, if we consider only one group of *Homo* — our own species, *Homo sapiens* — this period of expansion becomes much shorter: less than 300,000 years. The chart below shows the timeline of our closest relatives.",
+               "text": "#### Introduction\n\nPeople spread across the world little by little, over almost 2 million years. Long ago, there were other kinds of humans too, not only ours.\n\nOur kind, or **species**, is called *Homo sapiens*. Its journey is much shorter: less than 300,000 years.\n\nThe chart shows our closest relatives, called **hominins**. The oldest ones are at the bottom:",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -66,7 +66,7 @@
                "PostMention": ""
             },
             {
-               "text": "*Chart 1: Timeline of the evolution of hominins.*",
+               "text": "*Chart 1: When each hominin lived.*",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -199,7 +199,7 @@
          ],
          "text": [
             {
-               "text": "#### The Evolution of Mathematics\n\nMathematical knowledge developed independently in different places, and it was only unified over time by our species — and we have already studied these ideas in earlier classes.\n\nIn this class, we will take a tour that highlights maps and the approximate periods when each numerical system appeared, according to our current understanding. The map below shows the journey of our species across the world.",
+               "text": "#### Many Places, Many Ways to Count\n\nMathematics did not begin in only one place. Peoples who lived far from each other had their own ideas. Only with time did these ideas come together.\n\nIn this class, we will travel around the world. At each stop, you will meet a way to show numbers, see when it appeared, and try it yourself!\n\nThe lines on the map show the journey of our species:",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -278,7 +278,7 @@
          ],
          "text": [
             {
-               "text": "#### In Africa: Counting with Bones\n\nThe first counting system we know of arose in Africa about 37,000 years ago. It was inspired by our hands and was recorded with marks made on bones. Scholars such as Francisco A. González Redondo study these marks to understand when counting began.",
+               "text": "#### In Africa: Counting with Bones\n\nOur first stop is Africa. The oldest way of counting that we know appeared there, about 37,000 years ago.\n\nPeople made marks on bones to count. The idea came from our own hands.\n\nResearchers, such as Francisco A. González Redondo, study these marks to find out when people began to count.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -345,7 +345,7 @@
          ],
          "text": [
             {
-               "text": "#### In Africa: Practicing with Bones\n\nEach mark carved on the bone represents one count. Use the buttons to add or remove marks until the bone shows the proposed number.",
+               "text": "#### In Africa: Practicing with Bones\n\nEach mark on the bone is worth 1.\n\nTap the green arrow to add a mark. Tap the blue arrow to remove one. Stop when the bone shows the number below.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -406,7 +406,7 @@
          ],
          "text": [
             {
-               "text": "#### In America: The Quipus\n\nThe second counting system we learn about did not arise near the first one. The earliest evidence dates from about 5,000 years ago. Although some researchers still doubt how old the quipus are, here we follow the researchers who argue that they were already present in Caral, Peru, unless new research proves otherwise.",
+               "text": "#### In America: The Quipus\n\nOur second stop is far from the first one: South America.\n\nThe **quipu** is a tool made of strings. The knots on the strings show numbers.\n\nThe oldest quipu signs may be about 5,000 years old. They come from Caral, a very old city in Peru. Some researchers are not sure about this age, and new studies may change it.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -473,7 +473,7 @@
          ],
          "text": [
             {
-               "text": "#### In America: Practice with Quipu\n\nThe quipu is read on the vertical cords that hang from the main horizontal cord, and each knot represents a count. Add knots until the cord shows the proposed number.\n\nRepresent the proposed number with the quipu.",
+               "text": "#### In America: Practicing with the Quipu\n\nA quipu has a main string at the top, and other strings hang from it. Here, we use only one of them. Each knot is worth 1.\n\nTap the green arrow to add a knot and the blue arrow to remove one.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -546,12 +546,18 @@
          ],
          "text": [
             {
-               "text": "#### In America: The Mesoamerican Numbers\n\nRecent research suggests that a numerical system began to develop in Mesoamerica around <htdate0>. This may extend our earlier understanding, which placed their use around 300 BCE.",
+               "text": "#### In America: The Mesoamerican Numbers\n\nNow we go to **Mesoamerica**, the region in green on the map.\n\nRecent studies suggest that people there began to create their numbers around <htdate0>. Before these studies, we thought that it was around <htdate1>.\n\nBCE means \"before the common era\". In these dates, the larger the number, the older the date.",
                "source": [],
                "date_time": [
                   {
                      "type": "gregory",
                      "year": "-600",
+                     "month": "",
+                     "day": ""
+                  },
+                  {
+                     "type": "gregory",
+                     "year": "-300",
                      "month": "",
                      "day": ""
                   }
@@ -632,7 +638,7 @@
          ],
          "text": [
             {
-               "text": "#### In America: Practicing with Mesoamerican Numbers\n\nIn the Mesoamerican system, a dot is worth 1 and a bar is worth 5. Use the buttons to build the proposed number with dots and bars.",
+               "text": "#### In America: Practicing with Mesoamerican Numbers\n\nHere, we use only two signs: a **dot** is worth 1 and a **bar** is worth 5.\n\nFor example, one bar and two dots make 7. Tap the arrows and watch the number change.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -705,7 +711,7 @@
          ],
          "text": [
             {
-               "text": "#### In Europe: The Calculi\n\nWe cannot be sure that Caral, Peru, was the first place to make quipus, because quipus are not easy to preserve over time. The same issue happens with the abacus.\n\nFor this reason, we start our tour with the *calculi*, whose use the papers we consulted date to around <htdate0>.",
+               "text": "#### In Europe: The Calculi\n\nNow we visit Europe. An **abacus** is a tool for counting: we move small pieces to show numbers.\n\n*Calculi* means \"small stones\" in Latin, the language of the Romans. Here, it is the name of an old abacus. The papers we read say that it was used around <htdate0>.\n\nWas it the first abacus? We cannot be sure, because very old tools are hard to preserve.",
                "source": [],
                "date_time": [
                   {
@@ -791,7 +797,7 @@
          ],
          "text": [
             {
-               "text": "#### In Europe: Practice with Calculi\n\nOn the calculi, each column has a different place value. Markers below the bar are worth 1 and markers above the bar are worth 5. Move the markers toward the bar to represent the proposed number.",
+               "text": "#### In Europe: Practicing with the Calculi\n\nTap the markers to move them to the **bar** in the middle. Below the bar, each marker is worth 1. Above it, the marker is worth 5.\n\nStart in the first column on the right. In the next column, each marker below the bar is worth 10.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -852,7 +858,7 @@
          ],
          "text": [
             {
-               "text": "#### In Asia (India): The Indo-Arabic Numerals\n\nWe cannot be sure when the Indo-Arabic numerals first arose: writing systems reached India only about 2,300 years ago, though numbers may have existed before that.\n\nFor this reason, we include Hindu numerals here: they appear in the Ashoka inscriptions dated to <htdate0> and <htdate1>.",
+               "text": "#### In Asia (India): The Indo-Arabic Numerals\n\nThe numbers we use every day, such as 1, 2 and 3, are called **Indo-Arabic numerals**.\n\nWe cannot be sure when they appeared. Writing reached India only about 2,300 years ago, but numbers may be older than that.\n\nWe find numbers in the Ashoka inscriptions, which are very old carved texts. They are dated to <htdate0> and <htdate1>.",
                "source": [],
                "date_time": [
                   {
@@ -932,7 +938,7 @@
          ],
          "text": [
             {
-               "text": "#### In Asia: Practicing Indo-Arabic\n\nIn a sequence, each number follows the one before it by a fixed step. Look at the sequence and choose the number that is missing.",
+               "text": "#### In Asia: Practicing with Indo-Arabic Numerals\n\nA **sequence** is a line of numbers that follows a rule. Here, the rule is: each number is 1 more than the number before it.\n\nOne number is hidden behind the question mark. Which one is it? Tap it in the rows below.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -954,6 +960,18 @@
          "audio": "",
          "smile": "happy",
          "source_menu": [
+            {
+               "type": 1,
+               "uuid": "72006769-30b4-4e12-9c9b-f29483082425",
+               "text": "Ang Tian Se (2008)",
+               "page": "https://doi.org/10.1007/978-1-4020-4425-0_9083",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2008",
+                  "month": "",
+                  "day": ""
+               }
+            },
             {
                "type": 0,
                "uuid": "68dfe292-3021-4586-9016-c001cdfdd9d7",
@@ -1029,12 +1047,12 @@
          ],
          "text": [
             {
-               "text": "#### In Asia (China): The Suanpan\n\nAround <htdate0>, we have the first information about the *suanpan* (算盤), the Chinese abacus. This abacus differs from the *calculi* because it has a different number of beads.",
+               "text": "#### In Asia (China): The Suanpan\n\nNow we are in China. The **suanpan** (算盤) is the Chinese abacus. The first information we have about it may be from around <htdate0>, already in the common era.\n\nIt has more beads than the *calculi*. In each column, there are 2 beads above the bar and 5 beads below it.",
                "source": [],
                "date_time": [
                   {
                      "type": "gregory",
-                     "year": "-190",
+                     "year": "190",
                      "month": "",
                      "day": ""
                   }
@@ -1139,7 +1157,7 @@
          ],
          "text": [
             {
-               "text": "#### In Asia (China): Practicing Suanpan\n\nWrite the proposed number on the suanpan by moving the beads.",
+               "text": "#### In China: Practicing with the Suanpan\n\nTap the beads to move them to the **bar** in the middle. Below the bar, each bead is worth 1. Above it, each bead is worth 5.\n\nStart in the first column on the right. In the next column, each bead below the bar is worth 10.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -1212,7 +1230,7 @@
          ],
          "text": [
             {
-               "text": "#### In America: The Yupana\n\nReturning to America (Abya Yala), we know that the Incas — during the 15th and 16th centuries according to the Gregorian calendar — created a tool to do mathematics. More than that, we have evidence that the *yupana* was used together with the *quipus*.\n\nIn this app, we explore the Yupana Inka Tawa Pukllay method, developed by Dhavit Prem, to learn how to use this ancient tool.",
+               "text": "#### In America: The Yupana\n\nLet us go back to America, which many Indigenous peoples call *Abya Yala*.\n\nIn the 15th and 16th centuries (from 1401 to 1600 in the Gregorian calendar), the Incas created the **yupana**, a tool for doing mathematics. There are signs that it was used together with the quipus.\n\nIn this app, we use the yupana with a method created by Dhavit Prem, called Yupana Inka Tawa Pukllay.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -1225,12 +1243,12 @@
                "source": [],
                "date_time": null,
                "isTable": false,
-               "imgdesc": "*Figure: South America (Tawantinsuyu) on the map.*",
+               "imgdesc": "*Figure: Tawantinsuyu, the land of the Incas, in green.*",
                "format": "html",
                "PostMention": ""
             },
             {
-               "text": "*Figure: South America (Tawantinsuyu) on the map.*",
+               "text": "*Figure: Tawantinsuyu, the land of the Incas, in green.*",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -1291,7 +1309,7 @@
          ],
          "text": [
             {
-               "text": "#### In America: Practicing with Yupana\n\nOn the yupana, each row holds one digit, and the seeds are placed in the cells. Use the buttons to represent the proposed number on the row.",
+               "text": "#### In America: Practicing with the Yupana\n\nCount the small dots drawn in each cell: they show how much the cell is worth, 5, 3, 2 or 1. We add the cells that have a red seed.\n\nThe bottom row shows the units, up to 9. In the top row, each value is ten times larger.\n\nTap the arrows and watch the seeds.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -1388,7 +1406,7 @@
          ],
          "text": [
             {
-               "text": "#### In Asia (Japan): The Soroban\n\nDuring the 16th century, according to the Gregorian calendar, the *suanpan* (算盤) reached Japan, where it became known as the *soroban* (算盤). This soroban is the closest approximation to the Roman *calculi* we saw earlier in this class.",
+               "text": "#### In Asia (Japan): The Soroban\n\nIn the 16th century (from 1501 to 1600 in the Gregorian calendar), the suanpan reached Japan. There, it became known as the **soroban** (算盤).\n\nIn each column, the soroban has 1 bead above the bar and 4 beads below it. Do you remember the *calculi*? This is the abacus that looks most like them.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -1491,7 +1509,7 @@
          ],
          "text": [
             {
-               "text": "#### In Asia (Japan): Practicing Soroban\n\nWrite the proposed number on the soroban by moving the beads.",
+               "text": "#### In Japan: Practicing with the Soroban\n\nTap the beads to move them to the **bar** in the middle. Below the bar, each bead is worth 1. Above it, each bead is worth 5.\n\nStart in the first column on the right. In the next column, each bead below the bar is worth 10.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -1513,6 +1531,18 @@
          "audio": "",
          "smile": "thinking",
          "source_menu": [
+            {
+               "type": 1,
+               "uuid": "f96b12ad-f25e-555d-b7cb-21f6d6af20c1",
+               "text": "Sokolov, V. et al. (2022)",
+               "page": "https://doi.org/10.1177/10323732221132005",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2022",
+                  "month": "",
+                  "day": ""
+               }
+            },
             {
                "type": 0,
                "uuid": "fd0438ef-781b-498f-9f8d-fd7fbfb9c458",
@@ -1588,7 +1618,7 @@
          ],
          "text": [
             {
-               "text": "#### In Russia: The Schyoty\n\nAround <htdate0>, in Russia, another tool used to represent numbers was developed. Although some people call it an abacus, we cannot evaluate possible connections between it and the earlier abacuses we studied here.",
+               "text": "#### In Russia: The Schyoty\n\nOur last stop is Russia. In the 16th century (from 1501 to 1600 in the Gregorian calendar), another tool to show numbers was created there: the **schyoty** (счёты). Around <htdate0>, a traveler probably took one of them to another country.\n\nIt is different from the others: it has no bar, and its beads move sideways.\n\nSome people call it an abacus too. But we do not know if the idea came from the other abacuses of this class.",
                "source": [],
                "date_time": [
                   {
@@ -1698,7 +1728,7 @@
          ],
          "text": [
             {
-               "text": "#### In Russia: Practicing Schyoty\n\nWrite the proposed number on the schyoty by moving the beads.",
+               "text": "#### In Russia: Practicing with the Schyoty\n\nTap the beads to move them to the left. Only the beads on the left count.\n\nStart in the bottom row: each bead there is worth 1. In the row above it, each bead is worth 10.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -1735,7 +1765,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusion\n\nIn this class, we reviewed different numerical systems and observed that the time when they were created does not follow the path of human occupation of the world.\n\nAs a result, we can reach some conclusions:\n- We are all human, and knowledge did not arise in one place and then spread around the world.\n- The basis of mathematics was always everywhere.\n- We can reach the same conclusions by representing numbers in different ways.\n\nIn the next classes, we will learn how to work with these numbers.",
+               "text": "#### Conclusion\n\nWe traveled around the world and met many ways to show numbers. They did not appear in the same order in which people reached each place.\n\nWhat did we learn?\n\n- We are all human, and knowledge was not born in only one place.\n\n- The basis of mathematics was always everywhere.\n\n- We can show the same number in different ways.\n\nIn the next classes, we will learn to work with these numbers.",
                "source": [],
                "date_time": null,
                "isTable": false,

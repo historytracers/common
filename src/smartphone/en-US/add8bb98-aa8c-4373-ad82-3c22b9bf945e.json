@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introduction\n\nIn the last class we measured the length of an object in one direction: along a horizontal ruler.\n\nBut objects, people and plants are not lines. They also have height.\n\nIn this class we will measure in two directions: horizontal and vertical.",
+               "text": "#### Introduction\n\nIn the last class, we measured in one direction: from side to side.\n\nBut people, plants and doors also have **height**: how much they measure from bottom to top.\n\nIn this class, we will measure in **two directions**:\n\n- **Horizontal:** from side to side, like a person lying down.\n\n- **Vertical:** from bottom to top, like a person standing up.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### Step by Step\n\nYou already know the method. Measuring with a vertical ruler follows the same three steps:\n\n- Place the ruler along the edge of the object, with one end at the 0 mark.\n- Keep the object straight, without tilting it.\n- Read the mark at the other end: that number is the height.",
+               "text": "#### Step by Step\n\nTo measure the height, we stand the ruler up. The steps are the same ones you already know:\n\n- **Step 1:** put the ruler beside the object, with the 0 at the bottom, where the object begins.\n\n- **Step 2:** keep the object straight, without tilting it.\n\n- **Step 3:** look at the top of the object. The number there is the height!",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -110,7 +110,7 @@
          ],
          "text": [
             {
-               "text": "#### Example\n\nLook at the square beside the vertical ruler: it starts at 0 and reaches mark 5, so its height is 5.\n\nThe ruler goes from 0 to 10, and the square fills the first 5 marks, from the bottom up.",
+               "text": "#### Example\n\nNow the ruler is standing up. The blue square begins at 0, at the bottom, and its top reaches 5.\n\nSo, the height of the square is **5**.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -134,7 +134,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Thinking\n\nOne direction tells us only part of the story.\n\nCan we measure in both directions, horizontal and vertical, to compare two objects better?",
+               "text": "#### Thinking\n\nImagine two boxes with the same height. One is narrow, and the other is very wide. The height alone does not tell us everything.\n\nIf we measure in both directions, horizontal and vertical, can we compare the boxes better?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -171,7 +171,7 @@
          ],
          "text": [
             {
-               "text": "#### Comparing\n\nTwo rectangles are exactly equal only when their width and their height are the same.\n\nThe rulers at the top and at the bottom show the width. The ruler beside each rectangle shows the height.\n\nOn the next screen you will try this with the app.",
+               "text": "#### Comparing\n\nLet us compare **rectangles**: figures with four sides and straight corners, like a door or a sheet of paper. We need two measures:\n\n- **Width:** how much it measures from side to side.\n\n- **Height:** how much it measures from bottom to top.\n\nTwo rectangles have the same size only when both measures are equal. On the next screen, you will try it!",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -208,7 +208,7 @@
          ],
          "text": [
             {
-               "text": "#### Practice\n\nPress the plus and minus buttons to change the width and the height of each rectangle.\n\nRead the sentence below. Then try to make rectangle 1 equal to rectangle 2.",
+               "text": "#### Practice\n\nTap **+** and **−** to change the width and the height. Can you make the two rectangles equal?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -245,7 +245,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusion\n\nIn this class we measured with a ruler in two directions: horizontal and vertical. This helps us see whether two objects have the same width and the same height.\n\nThe comparison is not complete yet: two objects can match in both and still differ in other ways, such as color or shape.",
+               "text": "#### Conclusion\n\nNow we can measure in two directions:\n\n- **Width:** from side to side.\n\n- **Height:** from bottom to top.\n\nWith two measures, we compare objects better. But remember: two objects can have the same width and the same height and still be different in other things, such as the color or the shape.",
                "source": null,
                "date_time": null,
                "isTable": false,

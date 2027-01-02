@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### How to Play\n\nTwo numbers appear: A on the left and B on the right. Is B greater than A?\n\n**Tip:** the open side of the comparison symbol always faces the larger number.\n\nIn the last two levels the gap is huge, so we use ≫ (much greater) and ≪ (much less).",
+               "text": "#### How to Play\n\nThe sign **<** says that A is smaller than B. But sometimes the game is wrong! Is B really greater than A?\n\nIf yes, tap **In order**. If not, tap **Not in order**.\n\n**Tip:** the larger number must be on the open side of the sign.\n\nIn levels 3 and 4, we use **≪** (much smaller).",
                "source": [],
                "date_time": null,
                "isTable": false,
