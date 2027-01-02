@@ -166,6 +166,18 @@
             },
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "648fb7b4-ba73-452e-980b-6d68d57d16b9",
                "text": "Original Text",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=b88b8566-9b25-4cef-adeb-0e5c8697f81a",

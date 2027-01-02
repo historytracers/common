@@ -196,6 +196,18 @@
             },
             {
                "type": 1,
+               "uuid": "4726c734-122e-5a73-8db6-c499a0be6170",
+               "text": "Zuberbühler, K. (2020)",
+               "page": "https://doi.org/10.1098/rstb.2019.0062",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "80ae0cca-8a79-4be3-a359-f1dd8700110b",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=f6587eb2-c0db-4ce0-bed7-901835116466",

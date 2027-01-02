@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Escrevendo no Suanpan\n\nEste é o primeiro de uma série de textos sobre o uso do Suanpan (算盤). Neste, você aprende a representar os números de 0 a 9; os próximos ensinam usos mais amplos. Por enquanto, trabalhe apenas com a primeira coluna da direita.\n\nOs marcadores superiores (vermelhos) valem 5 cada; os inferiores (azuis) valem 1 cada. Defina os valores pedidos na caixa amarela perto da caixa \"Valor\".",
+               "text": "#### Escrevendo no Suanpan\n\nVamos escrever os números de 0 a 9 no Suanpan (算盤). Use apenas a primeira coluna da direita.\n\nCada marcador vermelho, acima da barra, vale 5. Cada marcador azul, abaixo da barra, vale 1.\n\nForme o número mostrado na caixa amarela.",
                "source": null,
                "date_time": null,
                "isTable": false,

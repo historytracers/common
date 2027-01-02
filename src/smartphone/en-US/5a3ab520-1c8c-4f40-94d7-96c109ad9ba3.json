@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introduction\n\nIn **First Steps (Counting)**, we saw that in Mesoamerica the Indigenous peoples used their own bodies — especially their hands — to create a numerical system that was used for more than a thousand years.\n\nBut that is not the only remarkable feature of these numbers. In this class, we will discover more about them.",
+               "text": "#### Introduction\n\nIn **First Steps (Counting)**, we saw that peoples of Mesoamerica used dots and bars that remind us of our hands.\n\nIn this lesson, we will learn to write their numbers.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -60,6 +60,18 @@
          "source_menu": [
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "87b260d5-4992-4ec2-8ba2-96a8dfa16c89",
                "text": "Original Text",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=87b260d5-4992-4ec2-8ba2-96a8dfa16c89",
@@ -73,7 +85,7 @@
          ],
          "text": [
             {
-               "text": "#### The Numerical System\n\nThe peoples who lived in Mesoamerica created symbols to count, mainly to record time, as we can see on the stelae that have been discovered.\n\nOne important characteristic of these symbols is that they are **not decimal** like the Hindu-Arabic numbers we use today: they are **vigesimal**, which means they have 20 different numbers representing values between 0 and 19.",
+               "text": "#### The Numerical System\n\nOur numbers are organized in groups of 10. We use ten digits, from 0 to 9.\n\nThe numbers of Mesoamerica are organized in groups of 20. This is called a **vigesimal** system. It has 20 different numbers, from 0 to 19.\n\nThese numbers were used mainly to record dates on stones.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -121,6 +133,18 @@
             },
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "87b260d5-4992-4ec2-8ba2-96a8dfa16c89",
                "text": "Original Text",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=87b260d5-4992-4ec2-8ba2-96a8dfa16c89",
@@ -134,7 +158,7 @@
          ],
          "text": [
             {
-               "text": "#### 19 or 3 Symbols?\n\nTo build the numbers they used for counting, they combined just **three different symbols** to produce the first 20 numbers: zero, one and five.",
+               "text": "#### 20 Numbers, 3 Symbols\n\nTo write these 20 numbers, they needed only **three symbols**: zero, one, and five.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -167,6 +191,18 @@
          "source_menu": [
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "87b260d5-4992-4ec2-8ba2-96a8dfa16c89",
                "text": "Original Text",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=87b260d5-4992-4ec2-8ba2-96a8dfa16c89",
@@ -180,7 +216,7 @@
          ],
          "text": [
             {
-               "text": "#### Did They Discover the Zero?\n\nAs we explained in another class in **First Steps (Counting)** — *We Have Zero* — there are different concepts of zero. There is no doubt that the Maya had a symbol for zero; however, until today we have not been able to find a use of zero like the one in our current numerical systems.",
+               "text": "#### Did They Discover the Zero?\n\nIn the lesson **The Zero**, we saw that the Maya drew a shell for zero.\n\nThey used it to show an empty place in a number. We do the same today: in the number 10, the zero shows that there are no units.\n\nOther peoples also created a zero, in other places and at other times.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -228,6 +264,18 @@
             },
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "87b260d5-4992-4ec2-8ba2-96a8dfa16c89",
                "text": "Original Text",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=87b260d5-4992-4ec2-8ba2-96a8dfa16c89",
@@ -241,7 +289,7 @@
          ],
          "text": [
             {
-               "text": "#### How to Write Numbers?\n\nWhen we write the numbers from 0 to 5, we always use one symbol per line:",
+               "text": "#### How to Write Numbers?\n\nZero is a shell, and five is a bar. From 1 to 4, we draw circles on the same line:",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -311,7 +359,7 @@
          ],
          "text": [
             {
-               "text": "#### Vertical, Not Horizontal\n\nTo make Mesoamerican numbers grow, we write values on another line, and not to the left. Below, we write the numbers from 6 to 10.",
+               "text": "#### Vertical, Not Horizontal\n\nAfter 5, the numbers grow upwards. The bar stays at the bottom, and the circles go on a line above it.\n\nLook at the numbers from 6 to 10. The number 10 is two bars.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -344,7 +392,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Thinking\n\nWe have already written the numbers from 0 to 10. For values between 0 and 5, we used only one line — the same values we can represent with one hand.\n\nTo write numbers between 6 and 10, did we put other values to the left?",
+               "text": "#### Thinking\n\nTo write 7, we used a bar (5) and two circles (2).\n\nDid we put the circles to the left of the bar?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -381,7 +429,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusion\n\nIn this class, we learned how to write the first Mesoamerican numbers using the three symbols they created.\n\nWe also learned that these are not the only numbers used in Mesoamerica. In the next class, we will continue learning about Mesoamerican numbers.",
+               "text": "#### Conclusion\n\nIn this lesson, we learned to write the numbers from 0 to 10 with three symbols: the shell, the circle, and the bar.\n\nIn the next lesson, we will continue up to 19.",
                "source": null,
                "date_time": null,
                "isTable": false,

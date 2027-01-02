@@ -60,7 +60,7 @@
          ],
          "text": [
             {
-               "text": "#### Introducción\n\nLos números etrusco-romanos usan 7 símbolos para representar números, pero estos símbolos no son consecutivos.\n\nEn esta clase, continuamos estudiando los números etrusco-romanos y vemos cómo los números mesoamericanos siguen una lógica análoga.",
+               "text": "#### Introducción\n\nLos números etrusco-romanos usan 7 símbolos: I (1), V (5), X (10), L (50), C (100), D (500) y M (1.000).\n\nPero ¿cómo escribimos los números que faltan, como 2, 3 o 7? Vamos a descubrirlo en esta lección.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -145,7 +145,7 @@
          ],
          "text": [
             {
-               "text": "#### Uno a Uno\n\nAl igual que los números mesoamericanos, los números etrusco-romanos también usan un símbolo para las unidades (I). Usamos la misma lógica para escribir los cuatro primeros números:",
+               "text": "#### Uno a Uno\n\nPor cada unidad, escribimos una I. Es la misma idea que los círculos de los números mesoamericanos.\n\nMira los números del 1 al 4:",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -163,7 +163,7 @@
                "PostMention": ""
             },
             {
-               "text": "*Tabla 1: Comparación entre los números etrusco-romanos, indoárabes y mesoamericanos del 1 al 4.*",
+               "text": "*Tabla 1: Comparación entre los números etrusco-romanos, indoarábigos y mesoamericanos del 1 al 4.*",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -224,7 +224,7 @@
          ],
          "text": [
             {
-               "text": "#### Símbolos Diferentes, el Mismo Número\n\nAl llegar al 5, ambos pueblos tenían un símbolo propio. Los etrusco-romanos usaban la mitad de su símbolo del 10 (X); los mesoamericanos usaban una barra que, suponemos, representa los dedos juntos.",
+               "text": "#### Símbolos Diferentes, el Mismo Número\n\nLos dos sistemas tienen un símbolo especial para el número 5. Los números etrusco-romanos usan la V, que es la mitad de la X (10). Los mesoamericanos usan una barra, que puede representar cinco dedos juntos.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -318,7 +318,7 @@
          ],
          "text": [
             {
-               "text": "#### Los Números Siguientes\n\nCon los números mesoamericanos, vimos que conservaban la barra (5) y añadían más unidades encima para formar los siguientes cuatro. La misma lógica aparece en los números etrusco-romanos.",
+               "text": "#### Los Números Siguientes\n\nDespués del 5, mantenemos el símbolo del 5 y ponemos más unidades. En los números etrusco-romanos, las unidades van a la derecha. En los mesoamericanos, van encima de la barra.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -336,7 +336,7 @@
                "PostMention": ""
             },
             {
-               "text": "*Tabla 2: Comparación entre los números etrusco-romanos, indoárabes y mesoamericanos del 5 al 9.*",
+               "text": "*Tabla 2: Comparación entre los números etrusco-romanos, indoarábigos y mesoamericanos del 5 al 9.*",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -360,7 +360,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nLa lógica de los primeros números es la misma para los sistemas etrusco-romano y mesoamericano. ¿Significa esto que un pueblo tomó prestada la idea del otro?",
+               "text": "#### Pensando\n\nLos dos sistemas escriben los primeros números de una forma parecida.\n\n¿Esto prueba que un pueblo aprendió del otro?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -397,7 +397,7 @@
          ],
          "text": [
             {
-               "text": "#### Falta de Evidencias\n\nEsta pregunta plantea la idea de conexiones entre pueblos, algo que ya descartamos en una clase anterior.\n\nQue los números se construyan igual no significa que los pueblos tuvieran contacto.\n\nAdemás, la lógica de los numerales etrusco-romanos cambia para los números grandes.",
+               "text": "#### Falta de Evidencias\n\nNo. Un pueblo vivía en Europa y el otro en América, con un océano entre ellos. No tenemos pruebas de que se encontraran.\n\nLas personas que viven lejos pueden tener ideas parecidas. Después de todo, ¡la mayoría contamos con cinco dedos en cada mano!",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -458,7 +458,7 @@
          ],
          "text": [
             {
-               "text": "#### El Número 10\n\nComo vimos antes, el número 10 (X) ya era la base para el número 5 (V). Los números mesoamericanos, en cambio, continúan con la misma lógica de los números del 1 al 5.",
+               "text": "#### El Número 10\n\nAquí, los dos sistemas son diferentes. Los números etrusco-romanos tienen un símbolo especial para el 10: la X. Los mesoamericanos usan dos barras: 5 + 5.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -504,7 +504,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn esta clase, aprendimos que los números etrusco-romanos seguían una lógica parecida a la de los números mesoamericanos, pero no hay evidencia de que un pueblo tomara prestados los números de otro, aunque eran contemporáneos.",
+               "text": "#### Conclusión\n\nEn esta lección, aprendimos a escribir los números etrusco-romanos del 1 al 10. Se parecen a los mesoamericanos, pero no tenemos pruebas de que un pueblo aprendiera del otro.",
                "source": null,
                "date_time": null,
                "isTable": false,

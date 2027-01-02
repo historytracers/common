@@ -177,6 +177,18 @@
             },
             {
                "type": 1,
+               "uuid": "15193f0f-e1b5-551c-b305-0b1402dd1efc",
+               "text": "Waterhouse, L. (2006)",
+               "page": "https://doi.org/10.1207/s15326985ep4104_1",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2006",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "81e9393b-d5b6-4b04-91bd-417e943d3e97",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=2a2cbd69-7f09-4a58-aff1-6fbff8c5bda5",
@@ -219,7 +231,20 @@
          "id": "e37d3d2d-a7c8-47d6-9940-f40ce3573b17",
          "audio": "",
          "smile": "happy",
-         "source_menu": [],
+         "source_menu": [
+            {
+               "type": 1,
+               "uuid": "15193f0f-e1b5-551c-b305-0b1402dd1efc",
+               "text": "Waterhouse, L. (2006)",
+               "page": "https://doi.org/10.1207/s15326985ep4104_1",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2006",
+                  "month": "",
+                  "day": ""
+               }
+            }
+         ],
          "text": [
             {
                "text": "#### Entendendo o gráfico\n\nCada cor é um tipo de inteligência. Todos nós temos um pouco de cada um.\n\nAlgumas pessoas gostam de ler. Outras gostam de desenhar ou dançar. Algumas gostam de aprender com companhia, e outras gostam de aprender sozinhas.\n\nOs cientistas ainda discutem a ideia de Gardner. Mas ver a mesma coisa de formas diferentes pode ajudar todos nós a aprender.\n\nPor isso, este app tomou uma decisão...",

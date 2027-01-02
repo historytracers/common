@@ -1,5 +1,5 @@
 {
-   "title": "Writing to Soroban",
+   "title": "Writing on the Soroban",
    "index": "Another Way to Count",
    "sources": [
       "e434ae19-4f25-4880-8227-0970cd27ccb6"
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Writing to Soroban\n\nThis is the first text in a series that teaches how to use the Soroban (算盤). In this text you will represent numbers from 0 to 9. Work only with the first column from the right; later texts will use the whole abacus.\n\nThe marker on top (red) has value 5, and the marker below (blue) has value 1. Set the values requested in the yellow box near the 'Value' box.",
+               "text": "#### Writing on the Soroban\n\nLet us write the numbers from 0 to 9 on the Soroban (算盤). Use only the first column on the right.\n\nThe red marker, above the bar, is worth 5. Each blue marker, below the bar, is worth 1.\n\nMake the number shown in the yellow box.",
                "source": null,
                "date_time": null,
                "isTable": false,

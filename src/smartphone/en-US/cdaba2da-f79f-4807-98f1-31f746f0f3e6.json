@@ -1,5 +1,5 @@
 {
-   "title": "Writing to Suanpan",
+   "title": "Writing on the Suanpan",
    "index": "Another Way to Count",
    "sources": [
       "716d6fe5-78cc-4fef-85da-11daff12399d"
@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Writing to Suanpan\n\nThis is the first text in a series that teaches how to use the Suanpan (算盤). In this text you will represent numbers from 0 to 9. Work only with the first column from the right; later texts will use the whole abacus.\n\nThe markers on top (red) have value 5 each, and the markers below (blue) have value 1 each. Set the values requested in the yellow box near the 'Value' box.",
+               "text": "#### Writing on the Suanpan\n\nLet us write the numbers from 0 to 9 on the Suanpan (算盤). Use only the first column on the right.\n\nEach red marker, above the bar, is worth 5. Each blue marker, below the bar, is worth 1.\n\nMake the number shown in the yellow box.",
                "source": null,
                "date_time": null,
                "isTable": false,

@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introdução\n\nEm **Primeiros Passos (Contando)**, vimos que, na Mesoamérica, os povos indígenas usaram o próprio corpo — especialmente as mãos — para criar um sistema numérico usado por mais de mil anos.\n\nMas essa não é a única característica marcante desses números. Nesta aula, vamos descobrir mais sobre eles.",
+               "text": "#### Introdução\n\nEm **Primeiros Passos (Contando)**, vimos que povos da Mesoamérica usavam pontos e barras que lembram as nossas mãos.\n\nNesta aula, vamos aprender a escrever os números deles.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -60,6 +60,18 @@
          "source_menu": [
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "87b260d5-4992-4ec2-8ba2-96a8dfa16c89",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=87b260d5-4992-4ec2-8ba2-96a8dfa16c89",
@@ -73,7 +85,7 @@
          ],
          "text": [
             {
-               "text": "#### O Sistema Numérico\n\nOs povos que viveram na Mesoamérica criaram símbolos para contar, principalmente para registrar o tempo, como mostram as estelas que foram descobertas.\n\nUma característica importante desses símbolos é que eles **não são decimais** como os números indo-arábicos que usamos hoje: eles são **vigesimais**, ou seja, possuem 20 números diferentes que representam valores entre 0 e 19.",
+               "text": "#### O Sistema Numérico\n\nOs nossos números são organizados em grupos de 10. Usamos dez algarismos, de 0 a 9.\n\nOs números da Mesoamérica são organizados em grupos de 20. Isso se chama sistema **vigesimal**. Ele tem 20 números diferentes, de 0 a 19.\n\nEsses números eram usados principalmente para registrar datas em pedras.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -121,6 +133,18 @@
             },
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "87b260d5-4992-4ec2-8ba2-96a8dfa16c89",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=87b260d5-4992-4ec2-8ba2-96a8dfa16c89",
@@ -134,7 +158,7 @@
          ],
          "text": [
             {
-               "text": "#### 19 ou 3 Símbolos?\n\nPara construir os números que usavam para contar, eles combinavam apenas **três símbolos diferentes** para formar os 20 primeiros números: zero, um e cinco.",
+               "text": "#### 20 Números, 3 Símbolos\n\nPara escrever esses 20 números, eles precisavam de apenas **três símbolos**: zero, um e cinco.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -167,6 +191,18 @@
          "source_menu": [
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "87b260d5-4992-4ec2-8ba2-96a8dfa16c89",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=87b260d5-4992-4ec2-8ba2-96a8dfa16c89",
@@ -180,7 +216,7 @@
          ],
          "text": [
             {
-               "text": "#### Eles Descobriram o Zero?\n\nComo explicamos em outra aula de **Primeiros Passos (Contando)** — *Nós Temos Zero* — existem diferentes conceitos de zero. Não há dúvida de que os maias tinham um símbolo para o zero; no entanto, até hoje não conseguimos encontrar um uso do zero como o dos nossos sistemas numéricos atuais.",
+               "text": "#### Eles Descobriram o Zero?\n\nNa aula **O zero**, vimos que os maias desenhavam uma concha para o zero.\n\nEles a usavam para mostrar um lugar vazio em um número. Hoje fazemos o mesmo: no número 10, o zero mostra que não há unidades.\n\nOutros povos também criaram um zero, em outros lugares e em outras épocas.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -228,6 +264,18 @@
             },
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "87b260d5-4992-4ec2-8ba2-96a8dfa16c89",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=87b260d5-4992-4ec2-8ba2-96a8dfa16c89",
@@ -241,7 +289,7 @@
          ],
          "text": [
             {
-               "text": "#### Como Escrever os Números?\n\nQuando escrevemos os números de 0 a 5, usamos sempre um símbolo por linha:",
+               "text": "#### Como Escrever os Números?\n\nO zero é uma concha, e o cinco é uma barra. De 1 a 4, desenhamos círculos na mesma linha:",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -311,7 +359,7 @@
          ],
          "text": [
             {
-               "text": "#### Vertical, Não Horizontal\n\nPara aumentar os números mesoamericanos, escrevemos valores em outra linha, e não à esquerda. Abaixo, escrevemos os números de 6 a 10.",
+               "text": "#### Vertical, Não Horizontal\n\nDepois do 5, os números crescem para cima. A barra fica embaixo, e os círculos vão em uma linha acima dela.\n\nVeja os números de 6 a 10. O número 10 são duas barras.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -344,7 +392,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nJá escrevemos os números de 0 a 10. Para valores entre 0 e 5, usamos apenas uma linha — os mesmos valores que conseguimos representar com uma mão.\n\nPara escrever números entre 6 e 10, colocamos outros valores à esquerda?",
+               "text": "#### Pensando\n\nPara escrever 7, usamos uma barra (5) e dois círculos (2).\n\nColocamos os círculos à esquerda da barra?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -381,7 +429,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusão\n\nNesta aula, aprendemos a escrever os primeiros números mesoamericanos com os três símbolos que eles criaram.\n\nTambém aprendemos que esses não são os únicos números usados na Mesoamérica. Na próxima aula, vamos continuar aprendendo sobre os números mesoamericanos.",
+               "text": "#### Conclusão\n\nNesta aula, aprendemos a escrever os números de 0 a 10 com três símbolos: a concha, o círculo e a barra.\n\nNa próxima aula, vamos continuar até o 19.",
                "source": null,
                "date_time": null,
                "isTable": false,

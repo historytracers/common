@@ -72,7 +72,7 @@
          ],
          "text": [
             {
-               "text": "#### Introducción\n\nTodavía tenemos dos símbolos etrusco-romanos que no hemos estudiado: el símbolo para 500 (D) y el símbolo para 1000 (M).\n\nAdemás, ya aprendimos la lógica para usar los símbolos que conocemos. Por lo tanto, vamos a aplicar lo que aprendimos antes para escribir aún más números.",
+               "text": "#### Introducción\n\nTodavía faltan dos símbolos etrusco-romanos: D (500) y M (1.000).\n\nEn esta lección, los usaremos para escribir números aún más grandes. Las reglas son las que ya conocemos.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -145,7 +145,7 @@
          ],
          "text": [
             {
-               "text": "#### Vamos a Añadir\n\nAl igual que con los números indoárabes, cuando trabajamos con números etrusco-romanos y pasamos a las centenas, también añadimos símbolos delante de las decenas y de las unidades. Todo lo que aprendimos antes sigue siendo válido.\n\nLa diferencia entre los números etrusco-romanos y los números indoárabes es que vamos a usar un nuevo grupo de símbolos (C, D y M) en lugar de reutilizar únicamente los símbolos anteriores (I, V, X y L) en posiciones diferentes.",
+               "text": "#### Vamos a Añadir\n\nPara escribir un número, empezamos por las centenas. Después, escribimos las decenas y, al final, las unidades.\n\nMira el número 123:\n- 100 es C\n- 20 es XX\n- 3 es III\n\nJuntos, forman CXXIII.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -218,7 +218,7 @@
          ],
          "text": [
             {
-               "text": "#### Los Nuevos Órdenes\n\nLos cinco primeros valores de las centenas usan el símbolo que representa 100 (C) y el símbolo que representa 500 (D), de la misma forma en que escribimos los valores entre 10 (X) y 50 (L).\n\nLa tabla de abajo muestra las decenas arriba y las centenas abajo. Presta atención: en esta tabla solo mostramos los valores entre 100 y 500.",
+               "text": "#### Los Nuevos Órdenes\n\nEscribimos las centenas de la misma forma que las decenas. Solo cambiamos los símbolos: la X pasa a ser C, y la L pasa a ser D.\n\nLa tabla muestra las decenas arriba y las centenas abajo, de 100 a 500.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -260,7 +260,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nEscribimos las cinco primeras centenas cambiando solo los símbolos que usamos en las cinco primeras decenas: X, XX, XXX, XL y L se convirtieron en C, CC, CCC, CD y D.\n\n¿Podemos continuar usando la misma lógica con los grupos restantes (600 a 1000)?",
+               "text": "#### Pensando\n\nPara escribir las primeras centenas, solo cambiamos los símbolos: X, XX, XXX, XL y L pasaron a ser C, CC, CCC, CD y D.\n\n¿Podemos usar la misma idea para escribir de 600 a 1.000?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -333,7 +333,7 @@
          ],
          "text": [
             {
-               "text": "#### Vamos a Continuar\n\nLa lógica es exactamente la misma. Vamos a continuar escribiendo la tabla de las centenas junto con las decenas para reforzar lo aprendido.\n\nLa tabla de abajo muestra las decenas arriba y las centenas abajo. Presta atención: en esta tabla solo mostramos los valores entre 600 y 1000.",
+               "text": "#### Vamos a Continuar\n\n¡Sí! Por ejemplo, 600 es DC (500 + 100), y 900 es CM (1.000 − 100).\n\nLa tabla muestra las decenas arriba y las centenas abajo, de 600 a 1.000.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -424,7 +424,7 @@
          ],
          "text": [
             {
-               "text": "#### Modificando la Lógica\n\nCuando llegamos a los millares, podemos continuar escribiendo el símbolo M, pero, como consecuencia, tendríamos que escribir números muy largos.\n\nPor ejemplo, mira el número 3456: MMMCDLVI.\n\nPor eso, vamos a usar otra forma de representar los números: una barra dibujada encima de los símbolos.",
+               "text": "#### Modificando la Lógica\n\nPara escribir millares, podemos repetir la M. Por ejemplo, 3.456 es MMMCDLVI.\n\n¡Pero el número queda muy largo! Por eso, existe otra forma: dibujamos una barra encima de los símbolos.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -497,7 +497,7 @@
          ],
          "text": [
             {
-               "text": "#### Bienvenida, Nueva Vieja Lógica\n\nPara usar la barra, tomamos los números que ya aprendimos y dibujamos una barra encima de ellos para indicar que representan millares.\n\nLa tabla de abajo repite los números etrusco-romanos y los números indoárabes, con cuatro columnas en cada fila.",
+               "text": "#### Bienvenida, Nueva Vieja Lógica\n\nLa barra de encima quiere decir \"por mil\". Por ejemplo, V es 5. Con una barra encima, es 5.000.\n\nMira los números de 1.000 a 9.000:",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -588,7 +588,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn esta clase, aprendimos a representar centenas y millares. Observamos que la lógica para escribir las centenas es exactamente la misma que la lógica para escribir las decenas, pero cambiamos los símbolos.\n\nTambién aprendimos que podríamos continuar usando la misma lógica para escribir los millares, pero, como consecuencia, tendríamos que escribir números muy largos. Por eso, adoptamos una barra encima de los símbolos para simplificarlos.",
+               "text": "#### Conclusión\n\nEn esta lección, aprendimos a escribir centenas y millares. Las centenas siguen la misma idea que las decenas, con otros símbolos.\n\nEn los millares, una barra encima de los símbolos hace que los números sean más cortos.",
                "source": null,
                "date_time": null,
                "isTable": false,

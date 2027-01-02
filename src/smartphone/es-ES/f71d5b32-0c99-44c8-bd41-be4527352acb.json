@@ -211,6 +211,18 @@
             },
             {
                "type": 1,
+               "uuid": "a333b2a1-d4e6-5ffe-8108-b06d4fe1bb39",
+               "text": "Johnson, J. A. (2019)",
+               "page": "https://doi.org/10.1126/science.aau9540",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2019",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "ac8121aa-5c0c-47cf-adc8-06a17a05e80a",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=a358881b-26e5-45c8-9d1e-e89a161096c7",

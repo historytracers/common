@@ -265,6 +265,30 @@
             },
             {
                "type": 1,
+               "uuid": "63093810-1f61-5966-a416-1c6d66f1f13b",
+               "text": "d'Errico, F. et al. (2012)",
+               "page": "https://doi.org/10.1073/pnas.1204213109",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2012",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "756e902d-fb1a-5223-b6e7-9293e4d33082",
+               "text": "d'Errico, F. et al. (2018)",
+               "page": "https://doi.org/10.1098/rstb.2016.0518",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2018",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "cc8c1467-a6af-4f9c-ba60-ab6df35aba05",
                "text": "Original Text",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=7fe341a9-420e-4318-be3e-c7c201d821a8",
@@ -278,7 +302,7 @@
          ],
          "text": [
             {
-               "text": "#### What About Hands for Counting?\n\nOther humans also made tools. But, so far, we have not found clues that they used their hands to count.\n\nOur species left clues. Long before writing existed, people made marks on a baboon bone, like the one on this screen. These marks may have been used to count.",
+               "text": "#### What About Hands for Counting?\n\nAncient peoples left marks on bones that may have been used to record numbers. One example is the baboon bone on this screen, found in southern Africa. It is more than 40 thousand years old.\n\nAn even older bone, found in France, also has marks like these. It may have been used by another type of human.\n\nBones can keep marks, but counting on fingers leaves none. That is why we do not know who was the first to count with their hands.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -319,7 +343,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusion\n\nIn this lesson, we learned how scientists dig to find clues from the past. We also learned that other humans made tools.\n\nAs far as we know today, our species was the first to count with its hands. A new discovery may change this.\n\nIn the next lessons, we will also learn about our voice.",
+               "text": "#### Conclusion\n\nIn this lesson, we learned how scientists dig to find clues from the past. We also learned that other humans made tools.\n\nMarks on old bones show that people may have recorded numbers a very long time ago. But we still do not know who was the first to count with their hands.\n\nIn the next lessons, we will also learn about our voice.",
                "source": [],
                "date_time": null,
                "isTable": false,

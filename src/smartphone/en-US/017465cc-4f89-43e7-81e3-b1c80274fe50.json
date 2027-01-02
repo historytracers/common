@@ -116,6 +116,18 @@
             },
             {
                "type": 1,
+               "uuid": "5206e6bd-66c6-5342-9713-0ab417af200a",
+               "text": "Overmann, K. A. (2021)",
+               "page": "https://doi.org/10.3389/fpsyg.2021.723492",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "36dcbdd0-8d4d-48ac-a1cc-57bf9c8beaa4",
                "text": "Original Text",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=590d1c30-1e72-4975-bc00-2011905b3dba",

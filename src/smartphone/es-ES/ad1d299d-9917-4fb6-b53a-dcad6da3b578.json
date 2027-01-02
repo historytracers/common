@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Escribiendo números grandes\n\nEn la próxima pantalla, practicarás la escritura de números grandes (1 a 99.999.999) en tres ábacos: el Soroban (算盤), el Suanpan (算盤) y el Schyoty (счёты). Los tres comparten los mismos valores. Usa las 9 columnas para las unidades, decenas, centenas y así sucesivamente. Toca Siguiente para empezar y luego representa, en cualquiera de los ábacos, el valor que se pide en el cuadro amarillo.",
+               "text": "#### Escribiendo números grandes\n\nAhora escribirás números grandes, hasta 99.999.999. Puedes usar el Soroban (算盤), el Suanpan (算盤) o el Schyoty (счёты).\n\nCada lugar del ábaco es un orden: unidades, decenas, centenas y así sucesivamente.\n\nToca Siguiente para empezar. Después, forma el número que aparece en el cuadro amarillo.",
                "source": null,
                "date_time": null,
                "isTable": false,

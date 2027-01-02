@@ -23,6 +23,18 @@
          "source_menu": [
             {
                "type": 1,
+               "uuid": "5206e6bd-66c6-5342-9713-0ab417af200a",
+               "text": "Overmann, K. A. (2021)",
+               "page": "https://doi.org/10.3389/fpsyg.2021.723492",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "590d1c30-1e72-4975-bc00-2011905b3dba",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=590d1c30-1e72-4975-bc00-2011905b3dba",
@@ -36,7 +48,7 @@
          ],
          "text": [
             {
-               "text": "#### Introdução\n\nJá vimos sistemas de contagem baseados nos dedos das mãos. Mas também temos dedos nos pés, que podem ajudar a criar outro sistema numérico.\n\nOs povos indígenas da Mesoamérica talvez se inspiraram nos dedos dos pés para criar o deles.",
+               "text": "#### Introdução\n\nJá contamos com os dedos das mãos. Mas também temos dedos nos pés!\n\nOs dedos das mãos e dos pés juntos são 20. Talvez por isso os povos da Mesoamérica tenham contado em grupos de 20.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,7 +85,7 @@
          ],
          "text": [
             {
-               "text": "#### Números Anteriores\n\nNa aula anterior, contamos até 10 com números mesoamericanos. Observamos:\n\n- O zero é um símbolo independente.\n- Os números de 1 a 4 usam círculos em uma linha.\n- O cinco é uma barra na primeira linha.\n- Os números de 6 a 10 mantêm a barra e adicionam uma segunda linha com círculos.",
+               "text": "#### Números Anteriores\n\nVamos lembrar o que aprendemos:\n\n- 0 é uma concha.\n- De 1 a 4, desenhamos um círculo para cada unidade.\n- 5 é uma barra.\n- De 6 a 9, desenhamos círculos acima de uma barra.\n- 10 são duas barras.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -97,7 +109,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nAgora queremos representar os números de 11 a 15.\n\nDevemos também adicionar outra linha para representá-los?",
+               "text": "#### Pensando\n\nAgora queremos escrever 11. Já temos duas barras, que valem 10.\n\nDevemos colocar uma linha com um círculo acima delas?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -145,6 +157,18 @@
             },
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "590d1c30-1e72-4975-bc00-2011905b3dba",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=590d1c30-1e72-4975-bc00-2011905b3dba",
@@ -158,7 +182,7 @@
          ],
          "text": [
             {
-               "text": "#### A Lógica Continua\n\nCom duas mãos e dois pés, continuamos usando círculos, barras e linhas. Veja como escrevemos os números de 11 a 15:",
+               "text": "#### A Lógica Continua\n\nSim! De 11 a 14, desenhamos círculos acima de duas barras. O número 15 são três barras:",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -215,6 +239,18 @@
             },
             {
                "type": 1,
+               "uuid": "af6d042a-d2f8-5ddf-a300-4bfcc19789ad",
+               "text": "Rojo-Garibaldi, B. et al. (2021)",
+               "page": "https://doi.org/10.1016/j.heliyon.2021.e06580",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2021",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "590d1c30-1e72-4975-bc00-2011905b3dba",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=590d1c30-1e72-4975-bc00-2011905b3dba",
@@ -228,7 +264,7 @@
          ],
          "text": [
             {
-               "text": "#### O Último Pé\n\nQuase lá! Aqui estão os números de 16 a 19:",
+               "text": "#### O Último Pé\n\nTrês barras são como duas mãos e um pé. Agora usamos o último pé!\n\nDe 16 a 19, desenhamos círculos acima de três barras:",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -274,7 +310,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusão\n\nCompletamos os números mesoamericanos de 10 a 19. Uma única lógica os constrói, e está ligada ao corpo humano: mãos e pés.",
+               "text": "#### Conclusão\n\nNesta aula, aprendemos a escrever os números de 11 a 19. A regra é sempre a mesma: cada círculo vale 1, e cada barra vale 5.\n\nQuando temos cinco círculos, trocamos por uma barra.",
                "source": null,
                "date_time": null,
                "isTable": false,

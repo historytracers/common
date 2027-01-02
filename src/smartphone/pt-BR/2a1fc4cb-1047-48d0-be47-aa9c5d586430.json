@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Introdução\n\nNa Yupana, os números são representados como nos quipus: eles crescem **para cima**, linha por linha, em vez de se espalharem para a esquerda conforme acrescentamos mais algarismos.\n\nNesta aula, vamos ver como representar números grandes com a Yupana.",
+               "text": "#### Introdução\n\nQuando os nossos números crescem, escrevemos mais algarismos à esquerda. Na Yupana, como nos quipus, os números crescem **para cima**, linha por linha.\n\nNesta aula, vamos mostrar números grandes na Yupana.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -73,7 +73,7 @@
          ],
          "text": [
             {
-               "text": "#### Recordando o Quipu\n\nO quipu abaixo mostra o número 45. Observe que ele tem uma linha específica para as unidades e outra para as dezenas.",
+               "text": "#### Recordando o Quipu\n\nO quipu abaixo mostra o número 45. Embaixo, 5 nós mostram as unidades. Acima deles, 4 nós mostram as dezenas.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -106,7 +106,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nEm nossa vida, crescemos na direção vertical. Os quipus também crescem seus números na direção vertical.\n\nA Yupana segue o mesmo padrão?",
+               "text": "#### Pensando\n\nAs crianças crescem para cima, e os números de um quipu também crescem para cima.\n\nOs números da Yupana também crescem para cima?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -167,7 +167,7 @@
          ],
          "text": [
             {
-               "text": "#### Mantendo o Padrão\n\nAssim como nós e como os quipus, a Yupana também cresce os números na direção vertical.\n\nNesta aula, usamos o método **Yupana Inka Tawa Pukllay**, desenvolvido e publicado por Dhavit Prem, para preencher a Yupana.",
+               "text": "#### Mantendo o Padrão\n\nSim! Na Yupana, a linha de baixo mostra as unidades, e a linha acima dela mostra as dezenas.\n\nNesta aula, preenchemos a Yupana com um método chamado **Yupana Inka Tawa Pukllay**, desenvolvido por Dhavit Prem.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -216,7 +216,7 @@
          ],
          "text": [
             {
-               "text": "#### O Aplicativo da Yupana\n\nAgora você pode experimentar. Use as setas para mudar o número e observe como a Yupana se preenche da linha de baixo para a de cima.",
+               "text": "#### O Aplicativo da Yupana\n\nAgora é a sua vez. Use as setas para mudar o número e veja a Yupana se encher da linha de baixo para a linha de cima.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -262,7 +262,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusão\n\nNão precisamos parar em duas linhas. Poderíamos continuar acrescentando mais linhas e representar números ainda maiores com a Yupana — mas, por enquanto, vamos parar aqui.\n\nNesta aula, aprendemos a escrever números com a Yupana e como essa forma de contar está ligada ao nosso corpo.",
+               "text": "#### Conclusão\n\nNesta aula, aprendemos a escrever números na Yupana, com marcas que lembram os nossos dedos.\n\nUsamos duas linhas: unidades e dezenas. Com mais linhas, poderíamos mostrar números ainda maiores.",
                "source": null,
                "date_time": null,
                "isTable": false,

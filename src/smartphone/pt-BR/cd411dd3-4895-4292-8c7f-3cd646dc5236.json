@@ -72,7 +72,7 @@
          ],
          "text": [
             {
-               "text": "#### Introdução\n\nAinda temos dois símbolos etrusco-romanos que não estudamos: o do 500 (D) e o do 1000 (M).\n\nJá aprendemos a lógica dos símbolos que conhecemos. Agora, vamos aplicar o que aprendemos antes para escrever números ainda maiores.",
+               "text": "#### Introdução\n\nAinda faltam dois símbolos etrusco-romanos: D (500) e M (1.000).\n\nNesta aula, vamos usá-los para escrever números ainda maiores. As regras são as que já conhecemos.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -145,7 +145,7 @@
          ],
          "text": [
             {
-               "text": "#### Vamos Acrescentar\n\nAssim como nos números indo-arábicos, ao passar para as centenas, acrescentamos símbolos na frente das dezenas e das unidades. Tudo o que aprendemos antes continua valendo.\n\nA diferença é que os etrusco-romanos usam um novo grupo de símbolos (C, D e M), em vez de reutilizar os anteriores (I, V, X e L) em outras posições.",
+               "text": "#### Vamos Acrescentar\n\nPara escrever um número, começamos pelas centenas. Depois, escrevemos as dezenas e, no fim, as unidades.\n\nVeja o número 123:\n- 100 é C\n- 20 é XX\n- 3 é III\n\nJuntos, eles formam CXXIII.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -218,7 +218,7 @@
          ],
          "text": [
             {
-               "text": "#### As Novas Ordens\n\nOs cinco primeiros valores das centenas usam o símbolo do 100 (C) e o do 500 (D), da mesma forma que escrevemos os valores entre 10 (X) e 50 (L).\n\nA tabela abaixo mostra as dezenas em cima e as centenas embaixo. Ela apresenta apenas os valores de 100 a 500.",
+               "text": "#### As Novas Ordens\n\nEscrevemos as centenas do mesmo jeito que as dezenas. Só mudamos os símbolos: o X vira C, e o L vira D.\n\nA tabela mostra as dezenas em cima e as centenas embaixo, de 100 a 500.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -260,7 +260,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nEscrevemos as cinco primeiras centenas mudando apenas os símbolos que usamos nas cinco primeiras dezenas: X, XX, XXX, XL e L tornaram-se C, CC, CCC, CD e D.\n\nPodemos continuar usando a mesma lógica com os grupos restantes (600 a 1000)?",
+               "text": "#### Pensando\n\nPara escrever as primeiras centenas, só mudamos os símbolos: X, XX, XXX, XL e L viraram C, CC, CCC, CD e D.\n\nPodemos usar a mesma ideia para escrever de 600 a 1.000?",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -333,7 +333,7 @@
          ],
          "text": [
             {
-               "text": "#### Vamos Continuar\n\nA lógica é exatamente a mesma. Vamos continuar a tabela das centenas ao lado das dezenas para reforçar o que já aprendemos.\n\nA tabela abaixo mostra as dezenas em cima e as centenas embaixo. Ela apresenta apenas os valores de 600 a 1000.",
+               "text": "#### Vamos Continuar\n\nSim! Por exemplo, 600 é DC (500 + 100), e 900 é CM (1.000 − 100).\n\nA tabela mostra as dezenas em cima e as centenas embaixo, de 600 a 1.000.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -424,7 +424,7 @@
          ],
          "text": [
             {
-               "text": "#### Modificando a Lógica\n\nQuando chegamos aos milhares, podemos continuar repetindo o símbolo M. Mas teríamos de escrever números muito longos.\n\nPor exemplo, veja o número 3456: MMMCDLVI.\n\nPor isso, passamos a usar outra forma de representar números: uma barra desenhada sobre os símbolos.",
+               "text": "#### Modificando a Lógica\n\nPara escrever milhares, podemos repetir o M. Por exemplo, 3.456 é MMMCDLVI.\n\nMas o número fica muito comprido! Por isso, existe outro jeito: desenhamos uma barra em cima dos símbolos.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -497,7 +497,7 @@
          ],
          "text": [
             {
-               "text": "#### Bem-vinda, Nova Velha Lógica\n\nPara usar a barra, pegamos os números que já aprendemos e desenhamos uma barra sobre eles para indicar que valem milhares.\n\nA tabela abaixo repete os números etrusco-romanos e os indo-arábicos, com quatro colunas em cada linha.",
+               "text": "#### Bem-vinda, Nova Velha Lógica\n\nA barra em cima quer dizer \"vezes mil\". Por exemplo, V é 5. Com uma barra em cima, ele é 5.000.\n\nVeja os números de 1.000 a 9.000:",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -588,7 +588,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusão\n\nNesta aula, aprendemos a representar centenas e milhares. A lógica das centenas é exatamente a mesma das dezenas, mas trocamos os símbolos.\n\nPara os milhares, poderíamos seguir a mesma lógica, mas teríamos de escrever números muito longos. Por isso, usamos uma barra sobre os símbolos para simplificar a escrita.",
+               "text": "#### Conclusão\n\nNesta aula, aprendemos a escrever centenas e milhares. As centenas seguem a mesma ideia das dezenas, com outros símbolos.\n\nNos milhares, uma barra em cima dos símbolos deixa os números mais curtos.",
                "source": null,
                "date_time": null,
                "isTable": false,

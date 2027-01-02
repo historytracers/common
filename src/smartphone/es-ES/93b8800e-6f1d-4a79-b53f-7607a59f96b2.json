@@ -398,6 +398,42 @@
             },
             {
                "type": 1,
+               "uuid": "0dd1e30e-f809-5234-9f7c-b8eaab38c39c",
+               "text": "Hublin, J.-J. et al. (2017)",
+               "page": "https://doi.org/10.1038/nature22336",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2017",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "288a2347-8ede-553d-925c-e4679450efc7",
+               "text": "Richter, D. et al. (2017)",
+               "page": "https://doi.org/10.1038/nature22335",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2017",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "a7ca8d05-762f-572d-813f-d85cea2bce2d",
+               "text": "Herries, A. I. R. et al. (2020)",
+               "page": "https://doi.org/10.1126/science.aaw7293",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2020",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "ab1dda1e-95c2-4087-8299-e851e58bdc6f",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=tree&arg=33c83383-b9b5-43ec-987d-68f027f342b2",

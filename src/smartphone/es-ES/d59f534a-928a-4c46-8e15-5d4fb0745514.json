@@ -36,7 +36,7 @@
          ],
          "text": [
             {
-               "text": "#### Practicando con Quipus\n\nAñade nudos para construir el número que aparece sobre cada cuerda. Cuando completes un orden, el juego salta al orden siguiente.",
+               "text": "#### Practicando con Quipus\n\nPon nudos para construir el número que aparece encima de cada cuerda.\n\nCuando un orden está completo (unidades, decenas o centenas), el juego pasa al siguiente.",
                "source": null,
                "date_time": null,
                "isTable": false,

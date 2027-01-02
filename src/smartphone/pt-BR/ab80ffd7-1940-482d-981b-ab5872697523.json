@@ -265,6 +265,30 @@
             },
             {
                "type": 1,
+               "uuid": "63093810-1f61-5966-a416-1c6d66f1f13b",
+               "text": "d'Errico, F. et al. (2012)",
+               "page": "https://doi.org/10.1073/pnas.1204213109",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2012",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
+               "uuid": "756e902d-fb1a-5223-b6e7-9293e4d33082",
+               "text": "d'Errico, F. et al. (2018)",
+               "page": "https://doi.org/10.1098/rstb.2016.0518",
+               "date_time": {
+                  "type": "gregory",
+                  "year": "2018",
+                  "month": "",
+                  "day": ""
+               }
+            },
+            {
+               "type": 1,
                "uuid": "cc8c1467-a6af-4f9c-ba60-ab6df35aba05",
                "text": "Texto Original",
                "page": "https://www.historytracers.org/index.html?page=class_content&arg=7fe341a9-420e-4318-be3e-c7c201d821a8",
@@ -278,7 +302,7 @@
          ],
          "text": [
             {
-               "text": "#### E as mãos para contar?\n\nOutros humanos também fizeram ferramentas. Mas, até agora, não encontramos pistas de que eles usaram as mãos para contar.\n\nA nossa espécie deixou pistas. Muito antes de existir a escrita, pessoas fizeram marcas em um osso de babuíno, como o desta tela. Essas marcas podem ter sido usadas para contar.",
+               "text": "#### E as mãos para contar?\n\nPovos antigos deixaram marcas em ossos que podem ter sido usadas para registrar números. Um exemplo é o osso de babuíno desta tela, encontrado no sul da África. Ele tem mais de 40 mil anos.\n\nUm osso ainda mais antigo, encontrado na França, também tem marcas assim. Ele pode ter sido usado por outro tipo de humano.\n\nOs ossos guardam marcas, mas contar nos dedos não deixa nenhuma. Por isso, não sabemos quem foi o primeiro a contar com as mãos.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -319,7 +343,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusão\n\nNesta aula, aprendemos como os cientistas cavam para encontrar pistas do passado. Também aprendemos que outros humanos fizeram ferramentas.\n\nPelo que sabemos hoje, a nossa espécie foi a primeira a contar com as mãos. Uma nova descoberta pode mudar isso.\n\nNas próximas aulas, também vamos aprender sobre a nossa voz.",
+               "text": "#### Conclusão\n\nNesta aula, aprendemos como os cientistas cavam para encontrar pistas do passado. Também aprendemos que outros humanos fizeram ferramentas.\n\nMarcas em ossos antigos mostram que as pessoas podem ter registrado números há muito tempo. Mas ainda não sabemos quem foi o primeiro a contar com as mãos.\n\nNas próximas aulas, também vamos aprender sobre a nossa voz.",
                "source": [],
                "date_time": null,
                "isTable": false,
