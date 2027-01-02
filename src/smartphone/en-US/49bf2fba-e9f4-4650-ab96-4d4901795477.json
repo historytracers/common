@@ -48,7 +48,7 @@
          ],
          "text": [
             {
-               "text": "#### Adding Around the World\n\nHumanity created many tools to count: bones, cords with knots, bars and dots, markers, beads and written numerals. Each people organized numbers in its own way, but all of them had to solve the same problem: **what happens when we reach ten?**\n\nIn this class we will use those same tools to add. In every tool we will look at how the group of ten becomes **1 carried to the next order**.\n\n#### What We Will Do\n\nFor each region of the world we will see a short explanation and then practice: add two numbers between 1 and 9 whose result is always 10 or more.",
+               "text": "#### Adding Around the World\n\nIn the class **Around the World (Counting)**, we met many tools to show numbers: bones, strings with knots, bars and dots, markers, beads and written numbers.\n\nNow we will make the same trip, in the same order, to **add**. To add is to put amounts together.\n\nAt each stop, look for the answer to one question: **what happens when we reach ten?**\n\n#### What We Will Do\n\nAt each stop, there is a short explanation and then a game. You will add two numbers from 1 to 9. The result is always 10 or more.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -97,7 +97,7 @@
          ],
          "text": [
             {
-               "text": "#### The Complement and the Carry\n\nBefore we use the tools, let us remember two ideas that make addition work.\n\nThe **complement to 10** of a digit is how much is still missing to reach ten. The complement of 9 is 1, the complement of 6 is 4, and the complement of 5 is 5.\n\nWhen the sum reaches ten, we group those ten units into one unit of the next order. That group is the **carry**, also called *advancing an order*. The digit that stays in the column is what is left outside the group of ten.\n\n**Example: 9 + 3.** The complement of 9 is 1. Because 3 is greater than or equal to 1, the ten can be completed: we take 1 from the 3, carry 1 to the next order, and 2 remain. Therefore, 9 + 3 = 12.",
+               "text": "#### The Complement and the Carry\n\nBefore the trip, let us remember two ideas.\n\nThe **complement to 10** is how many are missing to reach ten. For 9, 1 is missing. For 6, 4 are missing. For 5, 5 are missing.\n\nThe **carry** is the 1 that goes to the next column. When we reach ten, those ten become 1 group, and this group goes to the column of the tens.\n\n**Example: 9 + 3.** The 9 needs 1 to reach ten. We take this 1 from the 3, and 2 are left. So we have 1 group of ten and 2 units: 9 + 3 = 12. Look at the squares:",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -146,7 +146,7 @@
          ],
          "text": [
             {
-               "text": "#### In Africa: Adding with Bones\n\nThe first counting marks we know of were made on bones. To add, people did not need a new tool: they simply kept marking. Thousands of years ago people did not yet use the carry. They made continuous marks in a row along the bone: to add 9 + 3, they made 12 marks, one after another, instead of turning ten marks into a ten of the next order.\n\n#### The Game\n\nAdd the two numbers and place on the bone the total number of marks. Count one mark for each unit of the result.",
+               "text": "#### In Africa: Adding with Bones\n\nThe first counting marks that we know were made on bones.\n\nHow did people add with them? They just made more marks! To add 9 + 3, they made 9 marks and then 3 more, one after another: 12 marks in all.\n\nThousands of years ago, people did not use the carry yet. Ten marks were still ten marks: they did not become a group.\n\n#### The Game\n\nMake one mark on the bone for each unit of the result.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -195,7 +195,7 @@
          ],
          "text": [
             {
-               "text": "#### Adding with Bones\n\nAdd the two numbers and represent the sum with marks on the bone. Use the arrows to add or remove marks.",
+               "text": "#### Adding with Bones\n\nMake the marks of the first number, and then the marks of the second. Tap the green arrow to add a mark and the blue arrow to remove one.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -244,7 +244,7 @@
          ],
          "text": [
             {
-               "text": "#### In America: Adding with Quipus\n\nThe quipu records numbers with knots on a hanging cord: the units are at the bottom and the tens are stacked above. A knot in the units order is worth 1; when that order reaches ten knots, those ten are removed and one knot is placed in the tens order above. The result appears as one knot in the tens order and the remaining knots in the units order.\n\n#### The Game\n\nAdd the two numbers. Place knots in the **Units** order at the bottom of the cord; when that order reaches ten knots, the game removes them and adds one knot to the **Tens** order above.",
+               "text": "#### In America: Adding with Quipus\n\nThe **quipu** is a tool made of strings, and its knots show numbers. Where the knot is matters:\n\n- At the bottom of the string are the **units**: each knot is worth 1.\n- Above them are the **tens**: each knot is worth 10.\n\nWhat happens when there are ten knots in the units? We take them away and make only 1 knot in the tens. It is worth the same!\n\n#### The Game\n\nAdd knots one by one. When you reach ten, watch the knots change place.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -293,7 +293,7 @@
          ],
          "text": [
             {
-               "text": "#### Adding with Quipus\n\nAdd the two numbers and represent the sum with knots. Watch the ten knots in the units turn into one knot in the tens.",
+               "text": "#### Adding with Quipus\n\nTap the green arrow to add a knot. Watch what happens after 9 knots!",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -342,7 +342,7 @@
          ],
          "text": [
             {
-               "text": "#### In America: Adding with Mesoamerican Numbers\n\nIn the Mesoamerican system a dot is worth 1 and a bar is worth 5. To add, write the result with bars and dots: the bars are always horizontal and the dots sit above them. Two bars are worth 10.\n\n#### The Game\n\nAdd the two numbers and represent the result with dots and bars. For example, 9 + 3 = 12 is written with two horizontal bars and two dots above them.",
+               "text": "#### In America: Adding with Mesoamerican Numbers\n\nThese numbers use two signs: a **dot** is worth 1 and a **bar** is worth 5.\n\nTo add, we write the result with them. The bars lie at the bottom, and the dots go above them.\n\nLet us see 9 + 3 = 12. Two bars are worth 10, because 5 + 5 = 10. We still need 2, so we draw two dots above the bars.\n\n#### The Game\n\nShow the result with dots and bars. Five dots always become one bar!",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -391,7 +391,7 @@
          ],
          "text": [
             {
-               "text": "#### Adding with Dots and Bars\n\nAdd the two numbers and represent the sum with dots and bars. Use the arrows to change the value.",
+               "text": "#### Adding with Dots and Bars\n\nA dot is worth 1 and a bar is worth 5. Tap the arrows until the drawing shows the result.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -440,7 +440,7 @@
          ],
          "text": [
             {
-               "text": "#### In Europe: Adding with Calculi\n\nThe *calculi* organize counting by place value. Adding on the *calculi* means placing the total in the correct columns: a marker below the bar is worth 1 and a marker above the bar is worth 5.\n\n#### The Game\n\nAdd the two numbers and follow the steps: start by writing the first number, then add the second number and carry 1 to the tens column. Remember that the units are on the right and the tens to their left.",
+               "text": "#### In Europe: Adding with Calculi\n\nThe **calculi** have columns. The first column on the right is for the units. The next one, to its left, is for the tens.\n\nIn the units column, a marker below the bar is worth 1, and the marker above it is worth 5. So the column shows 9 at most!\n\nWhat if we need more than 9? We carry 1 to the tens column.\n\n#### The Game\n\nThere are two steps: first show one number, and then add the other. The game helps you with the carry.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -489,7 +489,7 @@
          ],
          "text": [
             {
-               "text": "#### Adding with Calculi\n\nAdd the two numbers on the calculi. The units are on the right and the tens on their left; when the units reach ten, carry 1 to the tens column.",
+               "text": "#### Adding with Calculi\n\nUnits are in the column **I**, and tens are in the column **X**. Tap the markers to move them to the bar.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -538,7 +538,7 @@
          ],
          "text": [
             {
-               "text": "#### In Asia (India): Adding with Indo-Arabic Numerals\n\nThe Indo-Arabic numerals let us write the result of an addition with only ten symbols. When a sum reaches ten, the carry moves to the next place and the digit that stays is written in the current place.\n\n#### The Game\n\nAdd the two numbers and write the result in the vertical addition. Type the digit that stays in the units column in the result row, and type 1 in the carry box above the tens column.",
+               "text": "#### In Asia (India): Adding with Indo-Arabic Numerals\n\nThese are the numbers that we use every day. With only ten symbols, from 0 to 9, we can write any result.\n\nOnly one symbol fits in each column. When the sum reaches ten, we write in the units column the digit that stays, and we carry 1 to the tens column.\n\nFor example, 9 + 3 = 12: the 2 stays in the units, and the 1 goes to the tens.\n\n#### The Game\n\nWrite the digit that stays in the units. Then write 1 in the small box above the tens column.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -587,7 +587,7 @@
          ],
          "text": [
             {
-               "text": "#### Adding with Written Numerals",
+               "text": "#### Adding with Written Numerals\n\nWrite the digit of the units below the line, and write 1 in the small box above the tens.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -636,7 +636,7 @@
          ],
          "text": [
             {
-               "text": "#### In Asia (China): Adding with the Suanpan\n\nOn the suanpan, each column represents a place value. To add, move the beads until the columns show the total, carrying one bead to the next column when a column reaches ten.\n\n#### The Game\n\nAdd the two numbers and move the beads: start by writing the first number, then add the second number and carry 1 to the tens column. The suanpan has two beads above the bar and five below it in each column.",
+               "text": "#### In Asia (China): Adding with the Suanpan\n\nThe **suanpan** is the Chinese abacus. Each column has 2 beads above the bar and 5 beads below it.\n\nIn the units column, each bead below the bar is worth 1, and each bead above it is worth 5. In the tens column, they are worth ten times more: 10 and 50.\n\nWhen the units reach ten, we carry 1: we move one bead in the tens column.\n\n#### The Game\n\nThere are two steps: first show one number, and then add the other.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -685,7 +685,7 @@
          ],
          "text": [
             {
-               "text": "#### Adding with the Suanpan\n\nAdd the two numbers on the suanpan. Two beads are above the bar and five below it in each column; carry 1 to the tens column when the units reach ten.",
+               "text": "#### Adding with the Suanpan\n\nTap the beads to move them to the bar. Below the bar, each bead is worth 1. Above it, each bead is worth 5.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -734,7 +734,7 @@
          ],
          "text": [
             {
-               "text": "#### In America: Adding with the Yupana\n\nThe yupana, used together with the quipus, places seeds on a grid where each row is a place value. In this class we use the *Tawa Pukllay* method: the first number is marked in one color, the second in another, and the result in green; when a row reaches ten, one marker moves to the row above.\n\n#### The Game\n\nAdd the two numbers with the yupana. Mark the units row until it reaches ten; then the ten becomes one marker in the tens row above.",
+               "text": "#### In America: Adding with the Yupana\n\nThe **yupana** is a board with cells where we put seeds. It was used together with the quipus. Each row has its place: the units are in the bottom row, and the tens are in the row above.\n\nHere we use a method called *Tawa Pukllay*. Each color has a job:\n\n- Red: the first number.\n- Blue: the second number.\n- Green: the result.\n\nWhen the units reach ten, we carry 1 to the row above.\n\n#### The Game\n\nThere are three steps, one for each color.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -783,7 +783,7 @@
          ],
          "text": [
             {
-               "text": "#### Adding with the Yupana",
+               "text": "#### Adding with the Yupana\n\nIn the bottom row, the cells are worth 5, 3, 2 and 1. Use as few cells as you can: for example, 4 is 3 + 1.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -832,7 +832,7 @@
          ],
          "text": [
             {
-               "text": "#### In Asia (Japan): Adding with the Soroban\n\nThe soroban reached Japan from China and follows the same idea: each column is a place value, and the beads represent the digits of the result.\n\n#### The Game\n\nAdd the two numbers and move the beads: start by writing the first number, then add the second number and carry 1 to the tens column. The soroban has one bead above the bar and four below it in each column.",
+               "text": "#### In Asia (Japan): Adding with the Soroban\n\nThe **soroban** came to Japan from China. It works like the suanpan, but it has fewer beads: 1 bead above the bar and 4 beads below it.\n\nSo each column shows 9 at most: 5 + 4 = 9. Does this remind you of the calculi?\n\nWhen the units go beyond 9, we carry 1: we move one bead in the tens column.\n\n#### The Game\n\nThere are two steps: first show one number, and then add the other.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -881,7 +881,7 @@
          ],
          "text": [
             {
-               "text": "#### Adding with the Soroban\n\nAdd the two numbers on the soroban. One bead is above the bar and four below it in each column; carry 1 to the tens column when the units reach ten.",
+               "text": "#### Adding with the Soroban\n\nTap the beads to move them to the bar. Below the bar, each bead is worth 1. Above it, the bead is worth 5.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -930,7 +930,7 @@
          ],
          "text": [
             {
-               "text": "#### In Russia: Adding with the Schyoty\n\nThe schyoty is a vertical abacus in which each row is a place value. To add, move the beads until the rows show the total.\n\n#### The Game\n\nAdd the two numbers and move the beads: start by writing the first number, then add the second number and carry 1 to the tens row. The schyoty is vertical: each row is a place value and the beads slide horizontally along the wires.",
+               "text": "#### In Russia: Adding with the Schyoty\n\nThe **schyoty** is different: it has rows, not columns, and no bar. Its beads slide sideways along wires.\n\nEach row has its place. In the row of the units, each bead is worth 1. In the row above it, the tens, each bead is worth 10.\n\nOnly the beads on the left count. When the units reach ten, we carry 1: we move one bead in the tens row to the left.\n\n#### The Game\n\nThere are two steps: first show one number, and then add the other.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -979,7 +979,7 @@
          ],
          "text": [
             {
-               "text": "#### Adding with the Schyoty\n\nAdd the two numbers on the schyoty. Each row is a place value: when the units row reaches ten, carry 1 to the tens row above.",
+               "text": "#### Adding with the Schyoty\n\nTap the beads to move them to the left. Units are in the bottom row, and tens are in the row above it.",
                "source": null,
                "date_time": null,
                "isTable": false,
@@ -1028,7 +1028,7 @@
          ],
          "text": [
             {
-               "text": "#### Conclusion\n\nIn this class we reviewed different ways of adding with tools created by cultures around the world, reinforcing how they carried 1 when the sum reached ten or more.",
+               "text": "#### Conclusion\n\nWe went around the world again, and this time we added!\n\n- With **bones**, people just made more marks.\n- With **dots and bars**, five dots become one bar.\n- With the **quipu**, the **written numbers**, the **yupana** and the **abacuses**, ten units become 1 in the tens. This is the carry!\n\nThe tools look different, but the result is always the same: 9 + 3 is 12 with any of them.\n\nWhich tool did you like most? You can come back and add with it again!",
                "source": null,
                "date_time": null,
                "isTable": false,
