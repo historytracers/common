@@ -1,5 +1,5 @@
 {
-   "title": "Dibujando y contando",
+   "title": "Dibujo y Conteo",
    "index": "FirstStepsScreen",
    "sources": [
       "2f710a64-a076-457e-bbd3-138f7475f67f"
@@ -22,7 +22,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Relacionando formas\n\nAl principio usamos nuestro cuerpo para contar. El siguiente paso fue crear formas. Cuando miramos estas formas, nos recuerdan nuestras manos. Así podemos contar.\n\nEn esta lección, veremos cómo algunos pueblos usaron formas que recuerdan al cuerpo humano para contar.",
+               "text": "#### Relacionando formas\n\nAl principio, las personas usaban el cuerpo para contar. Después, empezaron a dibujar formas que recuerdan a nuestras manos.\n\nEn esta lección, veremos cómo algunos pueblos usaron estas formas para contar.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -58,7 +58,7 @@
          ],
          "text": [
             {
-               "text": "#### Círculos\n\nEl primer paso es mirar nuestro cuerpo y encontrar una forma que nos recuerde algo.\n\nPor ejemplo, pon las puntas de los dedos en tinta y presiónalas sobre el papel. Verás algo como círculos.",
+               "text": "#### Círculos\n\nPon las puntas de los dedos en tinta y presiónalas sobre el papel. Verás marcas parecidas a círculos.\n\nCada círculo es un dedo. Por eso, cada círculo vale **uno**.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -103,7 +103,7 @@
          ],
          "text": [
             {
-               "text": "#### Rectángulos\n\nAhora, junta todos tus dedos. Podríamos mostrar esos dedos como un rectángulo.",
+               "text": "#### Rectángulos\n\nAhora, junta los cinco dedos de una mano. Tu mano parece un rectángulo.\n\nEl rectángulo es una mano entera. Por eso, cada rectángulo vale **cinco**.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -184,7 +184,7 @@
          ],
          "text": [
             {
-               "text": "#### Los mesoamericanos\n\nLo que mostramos en esta lección hasta ahora no es algo nuevo que creó *History Tracers*. Hace miles de años, se creó un sistema de conteo, o sistema numérico, en una región conocida como Mesoamérica, como se muestra en la figura.",
+               "text": "#### Los mesoamericanos\n\n*History Tracers* no inventó esta idea. ¡Es muy antigua!\n\nHace miles de años, pueblos que vivían en una región llamada Mesoamérica usaban puntos y barras para escribir números. Hoy, esta región es parte de México y de América Central.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -225,7 +225,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Pensando\n\nVamos a recordar lo que aprendimos.\n\nCon lo que hemos visto hasta ahora: ¿un punto cuenta como un objeto, y un rectángulo cuenta como cinco objetos?",
+               "text": "#### Pensando\n\nVamos a recordar lo que aprendimos.\n\n¿Un círculo vale uno, y un rectángulo vale cinco?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -239,7 +239,7 @@
          "prev": "",
          "jumpTo": "",
          "answer": "yes",
-         "score": 1
+         "score": 2
       },
       {
          "id": "15a8f64e-4fac-4f31-906c-95554cccb36a",
@@ -261,7 +261,7 @@
          ],
          "text": [
             {
-               "text": "#### Ejemplos\n\nLas personas en Mesoamérica usaban números en diferentes contextos, como las fechas.\n\nEn la siguiente imagen, vemos los puntos que mostramos en esta lección. Fueron hechos en una estela construida en el pasado en Oaxaca - México.",
+               "text": "#### Ejemplos\n\nLos pueblos de Mesoamérica usaban los números para muchas cosas, como escribir fechas.\n\nEn la siguiente imagen, vemos los puntos que aprendimos. Están en una estela, que es una piedra alta con dibujos grabados. Fue hecha hace mucho tiempo en Oaxaca, México.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -302,7 +302,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn esta lección, aprendimos cómo contar uniendo imágenes a nuestros dedos. Como ejemplo, usamos los números que se usaron en Mesoamérica durante más de mil años.\n\nEn la próxima lección, empezaremos a estudiar los números que se usan hoy.",
+               "text": "#### Conclusión\n\nEn esta lección, aprendimos a contar con formas que recuerdan a nuestras manos: un punto vale uno, y un rectángulo vale cinco. Pueblos de Mesoamérica escribieron números así durante más de mil años.\n\nEn la próxima lección, empezaremos a estudiar los números que usamos hoy.",
                "source": [],
                "date_time": null,
                "isTable": false,

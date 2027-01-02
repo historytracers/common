@@ -35,7 +35,7 @@
          ],
          "text": [
             {
-               "text": "#### Between Both\n\nWhen we study numbers, we observe that every order (place) has a minimum value (0) and a maximum value (9).\n\nThese two numbers, in fact, tell us much more and are related to the previous lesson, where we learned about infinity (∞).\n\nIn this lesson, we will go a little deeper into this topic.",
+               "text": "#### Between Both\n\nIn each place of a number, the smallest digit is 0 and the largest digit is 9. This is true for the units, the tens, and all the other orders.\n\nThe smallest value is called the **minimum** (min). The largest value is called the **maximum** (max).\n\nIn this lesson, we will see that numbers can move toward one or the other.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -72,7 +72,7 @@
          ],
          "text": [
             {
-               "text": "#### Thinking\n\nIn the previous lesson, we learned that numbers grow forever. Because of this, when we want to say that a number is very large, we say that it tends to infinity (∞), which is not a number.\n\nCould we think this way about small numbers too?",
+               "text": "#### Thinking\n\nIn the previous lesson, we saw that numbers can grow without stopping, toward infinity (∞).\n\nCan we also walk toward a small number, such as zero?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -86,7 +86,7 @@
          "prev": "",
          "jumpTo": "",
          "answer": "yes",
-         "score": 1,
+         "score": 2,
          "position": ""
       },
       {
@@ -109,7 +109,7 @@
         ],
         "text": [
           {
-            "text": "##### Tending Toward the Other Numbers\n\nThe idea of moving toward a number also happens for small numbers, and we have already used it. For example, we know that each digit position can only hold values from 0 to 9 (units, tens...). Because of this, when we get close to 9, we know that we tend to a maximum value, the number 9.\n\nOn the other hand, if we count in reverse order, as the numbers get smaller, we tend to zero, which is the minimum.",
+            "text": "#### Tending Toward the Other Numbers\n\n\"To tend to\" means to move toward something.\n\nWhen we count 5, 6, 7, 8, 9, we tend to 9. It is the largest digit, the maximum.\n\nWhen we count backward, 4, 3, 2, 1, 0, we tend to 0. It is the smallest digit, the minimum.",
             "source": [],
             "date_time": null,
             "isTable": false,
@@ -133,7 +133,7 @@
         "source_menu": [],
         "text": [
           {
-            "text": "#### Tendencies in Practice\n\nWe can see these tendencies using our own hands and feet.\n\nUse the control arrows to see the numbers.",
+            "text": "#### Tendencies in Practice\n\nLet us see this with our hands and feet. Here, the minimum is 0 and the maximum is 20.\n\nUse the arrows to change the number. Are you moving toward the minimum or the maximum?",
             "source": [],
             "date_time": null,
             "isTable": false,
@@ -175,7 +175,7 @@
         "source_menu": [],
         "text": [
           {
-            "text": "#### Conclusion\n\nIn this lesson, we learned that we can also use the idea of limits as if they were values we want to reach. To do this, we use the maximum and minimum values of the decimal system.\n\nBut there is still a question to answer: how does humanity use all the numbers we have seen? The answer to this question will be given in the next lesson.",
+            "text": "#### Conclusion\n\nIn this lesson, we learned that a limit can be a value we move toward. The smallest value is the minimum, and the largest is the maximum.\n\nBut where do we find all these numbers in our lives? We will see it in the next lesson.",
             "source": [],
             "date_time": null,
             "isTable": false,

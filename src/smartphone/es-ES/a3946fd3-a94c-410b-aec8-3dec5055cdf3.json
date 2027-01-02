@@ -35,7 +35,7 @@
          ],
          "text": [
             {
-               "text": "#### Entre ambos\n\nAl estudiar los números, observamos que, para cualquier familia (orden), hay un valor mínimo (0) y un valor máximo (9).\n\nEstos dos números, en realidad, nos informan de mucho más y tienen relación con la clase anterior, en la que aprendimos sobre el infinito (∞).\n\nEn esta clase, profundizaremos un poco más en este tema.",
+               "text": "#### Entre ambos\n\nEn cada lugar de un número, la cifra más pequeña es 0 y la más grande es 9. Esto vale para las unidades, las decenas y todos los demás órdenes.\n\nEl valor más pequeño se llama **mínimo** (mín). El valor más grande se llama **máximo** (máx).\n\nEn esta lección, veremos que los números pueden ir hacia uno o hacia el otro.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -72,7 +72,7 @@
          ],
          "text": [
             {
-               "text": "#### Pensando\n\nEn la clase anterior, aprendimos que los números crecen para siempre. Por eso, cuando queremos decir que un número es muy grande, decimos que tiende al infinito (∞), que no es un número.\n\n¿Sería posible pensar así también para los números pequeños?",
+               "text": "#### Pensando\n\nEn la lección anterior, vimos que los números pueden crecer sin parar, hacia el infinito (∞).\n\n¿También podemos caminar hacia un número pequeño, como el cero?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -86,7 +86,7 @@
          "prev": "",
          "jumpTo": "",
          "answer": "yes",
-         "score": 1,
+         "score": 2,
          "position": ""
       },
       {
@@ -109,7 +109,7 @@
          ],
          "text": [
             {
-               "text": "##### La tendencia de los otros números\n\nLa idea de ir hacia un número también ocurre con los números pequeños, y ya la hemos usado. Por ejemplo, sabemos que los dígitos en cada orden numérico (unidades, decenas...) van solo del cero (0) al nueve (9). Por eso, cuando nos acercamos al 9, sabemos que tendemos a un valor máximo, el 9.\n\nPor otro lado, si contamos en orden inverso, a medida que los números disminuyen, tendemos a cero, que es el mínimo.",
+               "text": "#### La tendencia de los otros números\n\n\"Tender\" quiere decir ir hacia algo.\n\nCuando contamos 5, 6, 7, 8, 9, tendemos al 9. Es la cifra más grande, el máximo.\n\nCuando contamos hacia atrás, 4, 3, 2, 1, 0, tendemos al 0. Es la cifra más pequeña, el mínimo.",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -133,7 +133,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Tendencias en la práctica\n\nPodemos ver estas tendencias utilizando nuestras propias manos y pies.\n\nUsa las flechas de control para visualizar los números.",
+               "text": "#### Tendencias en la práctica\n\nVamos a ver esto con las manos y los pies. Aquí, el mínimo es 0 y el máximo es 20.\n\nUsa las flechas para cambiar el número. ¿Vas hacia el mínimo o hacia el máximo?",
                "source": [],
                "date_time": null,
                "isTable": false,
@@ -175,7 +175,7 @@
          "source_menu": [],
          "text": [
             {
-               "text": "#### Conclusión\n\nEn esta clase, aprendimos que también podemos usar la idea de límites como si fueran valores que deseamos alcanzar. Para ello, utilizamos los valores máximos y mínimos de los sistemas decimales.\n\nPero todavía falta una pregunta por responder: ¿cómo utiliza la humanidad todos los números que vimos? La respuesta a esta pregunta se dará en la próxima clase.",
+               "text": "#### Conclusión\n\nEn esta lección, aprendimos que un límite puede ser un valor hacia el que caminamos. El valor más pequeño es el mínimo, y el más grande es el máximo.\n\nPero ¿dónde encontramos todos estos números en nuestra vida? Lo veremos en la próxima lección.",
                "source": [],
                "date_time": null,
                "isTable": false,
